@@ -1,12 +1,17 @@
 import { buildQuiz, type QuizConfig } from '../core/quiz/engine';
 import { createSession, submitAnswer, type QuizSession } from '../core/quiz/session';
 import type { QuestionTypeId } from '../core/questions/types';
-import { defaultSettings } from '../core/quiz/settings';
+import { defaultSettings, type QuizSettings } from '../core/quiz/settings';
 import { navigate } from './router.svelte';
 
 export type QuizKind = 'capitals' | 'flags' | 'mixed';
 
 export const app = $state<{ session: QuizSession | null }>({ session: null });
+
+/** Settings edited on the config screen (kept while navigating). */
+export const settingsState = $state<{ current: QuizSettings }>({
+  current: structuredClone(defaultSettings),
+});
 
 const TYPES: Record<QuizKind, QuestionTypeId[]> = {
   capitals: ['capital-of', 'country-of-capital'],
@@ -18,10 +23,18 @@ function randomSeed(): string {
   return Array.from(crypto.getRandomValues(new Uint32Array(2)), (n) => n.toString(36)).join('');
 }
 
-export function startQuiz(kind: QuizKind, seed: string = randomSeed()): void {
-  const config: QuizConfig = { ...defaultSettings, seed, typeIds: TYPES[kind] };
-  app.session = createSession(config, buildQuiz(config), Date.now());
+/** Starts a quiz from settings; returns false (and stays put) when no question can be built. */
+export function startQuizWith(settings: QuizSettings, seed: string = randomSeed()): boolean {
+  const config: QuizConfig = { ...settings, seed };
+  const questions = buildQuiz(config);
+  if (questions.length === 0) return false;
+  app.session = createSession(config, questions, Date.now());
   navigate('/quiz');
+  return true;
+}
+
+export function startQuiz(kind: QuizKind, seed: string = randomSeed()): void {
+  startQuizWith({ ...structuredClone(defaultSettings), typeIds: TYPES[kind] }, seed);
 }
 
 export function answer(given: string, ms: number, questionId: string): void {

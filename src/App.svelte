@@ -1,6 +1,7 @@
 <script lang="ts">
   import { isFinished } from './core/quiz/session';
   import { t } from './i18n/locale.svelte';
+  import Config from './ui/Config.svelte';
   import Home from './ui/Home.svelte';
   import LanguageSwitch from './ui/LanguageSwitch.svelte';
   import Quiz from './ui/Quiz.svelte';
@@ -26,7 +27,9 @@
     <LanguageSwitch />
   </header>
 
-  {#if router.path === '/quiz' && app.session}
+  {#if router.path === '/config'}
+    <Config />
+  {:else if router.path === '/quiz' && app.session}
     <Quiz />
   {:else if router.path === '/summary' && app.session && isFinished(app.session)}
     <Summary />

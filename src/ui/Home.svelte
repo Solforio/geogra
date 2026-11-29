@@ -1,5 +1,6 @@
 <script lang="ts">
   import { t } from '../i18n/locale.svelte';
+  import { navigate } from './router.svelte';
   import { startQuiz } from './state.svelte';
 </script>
 
@@ -17,5 +18,6 @@
     <button type="button" class="primary" onclick={() => startQuiz('mixed')}>
       {t('home.mixed')}
     </button>
+    <button type="button" onclick={() => navigate('/config')}>{t('home.custom')}</button>
   </div>
 </section>
