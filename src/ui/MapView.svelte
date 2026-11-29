@@ -275,10 +275,10 @@
       <button type="button" onclick={() => (view = identityView)}>{t('map.reset')}</button>
     </div>
   {/if}
-  <!-- svelte-ignore a11y_no_noninteractive_tabindex, a11y_no_noninteractive_element_interactions -->
+  <!-- svelte-ignore a11y_no_noninteractive_tabindex -->
   <div
     class="map"
-    role="application"
+    role={interactive ? 'application' : 'img'}
     aria-label={t('map.label')}
     aria-describedby="map-help-{uid}"
     tabindex={interactive ? 0 : -1}

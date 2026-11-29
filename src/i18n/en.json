@@ -136,5 +136,6 @@
   "map.retry": "Retry",
   "quiz.shapeAlt": "Shape to identify",
   "preset.europeMap": "Map of Europe",
-  "preset.worldShapes": "World shapes"
+  "preset.worldShapes": "World shapes",
+  "summary.shapeAlt": "Shape of the question"
 }

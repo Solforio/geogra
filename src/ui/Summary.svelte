@@ -5,8 +5,9 @@
   import CountryCard from './CountryCard.svelte';
   import Flag from './Flag.svelte';
   import OptionLabel from './OptionLabel.svelte';
-  import { correctAnswerText, promptFlagId, promptText } from './question-text';
-  import { app, reset } from './state.svelte';
+  import { correctAnswerText, promptFlagId, promptShapeId, promptText } from './question-text';
+  import ShapeView from './ShapeView.svelte';
+  import { app, ensureMap, mapState, reset } from './state.svelte';
 
   const session = $derived(app.session!);
   const result = $derived(score(session));
@@ -19,6 +20,11 @@
   let opener: HTMLElement | null = null;
 
   onMount(() => headingEl?.focus());
+
+  // Silhouette thumbnails need the map; it is only requested when there is a shape question.
+  $effect(() => {
+    if (rows.some((r) => promptShapeId(r.q)) && mapState.status === 'idle') void ensureMap();
+  });
 
   function openCard(id: string, e: MouseEvent) {
     opener = e.currentTarget as HTMLElement;
@@ -62,6 +68,14 @@
         </p>
         {#if flagId}
           <Flag id={flagId} alt="" />
+        {/if}
+        {#if promptShapeId(q) && mapState.world}
+          <ShapeView
+            world={mapState.world}
+            id={promptShapeId(q)!}
+            size={96}
+            label={t('summary.shapeAlt')}
+          />
         {/if}
         <span>
           {t('summary.yourAnswer')}

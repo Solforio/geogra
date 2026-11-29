@@ -99,6 +99,8 @@
       navigate('/summary', { replace: true });
       return;
     }
+    // An earlier failed load (e.g. from a country card) must not block a new map quiz.
+    if (sessionNeedsMap(app.session!) && mapState.status === 'error') void retryMap();
     headingEl?.focus();
   });
 

@@ -4,6 +4,8 @@
   import { countryName } from '../i18n';
   import { localeState, t } from '../i18n/locale.svelte';
   import Flag from './Flag.svelte';
+  import MapView from './MapView.svelte';
+  import { ensureMap, mapState } from './state.svelte';
 
   let { id, onclose }: { id: string; onclose: () => void } = $props();
 
@@ -19,6 +21,7 @@
   onMount(() => {
     dialogEl?.showModal();
     closeEl?.focus();
+    void ensureMap(); // the map is optional: it never blocks the card
   });
 
   function onkeydown(e: KeyboardEvent) {
@@ -42,6 +45,15 @@
   <h3 id="card-title">{countryName(country, locale)}</h3>
   <p class="other-name" lang={other}>{country.names[other]}</p>
   <Flag {id} alt={countryName(country, locale)} />
+  {#if mapState.status === 'ready' && mapState.world}
+    <MapView
+      world={mapState.world}
+      pool={[country]}
+      highlights={{ [id]: 'subject' }}
+      focusId={id}
+      interactive={false}
+    />
+  {/if}
   <dl>
     <dt>{t('card.capitals')}</dt>
     <dd>{country.capitals.map((c) => c.names[locale]).join(', ')}</dd>
