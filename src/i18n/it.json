@@ -69,7 +69,7 @@
   "config.presetName": "Nome del preset",
   "config.presetSave": "Salva impostazioni attuali",
   "config.start": "Inizia",
-  "config.incompatible": "Le domande scelte non supportano il tipo di risposta scelto (la risposta scritta non è disponibile per Stato → bandiera).",
+  "config.incompatible": "Le domande scelte non supportano il tipo di risposta scelto: la risposta scritta non è disponibile per Stato → bandiera, e \"Clic sulla mappa\" funziona solo con la risposta \"Clic sulla mappa\".",
   "config.noQuestions": "Nessuna domanda disponibile con queste impostazioni.",
   "preset.europeCapitals": "Capitali d'Europa",
   "preset.africaFlags": "Bandiere dell'Africa",
@@ -134,5 +134,7 @@
   "map.loading": "Caricamento della mappa…",
   "map.error": "Non riesco a caricare la mappa.",
   "map.retry": "Riprova",
-  "quiz.shapeAlt": "Sagoma da riconoscere"
+  "quiz.shapeAlt": "Sagoma da riconoscere",
+  "preset.europeMap": "Mappa d'Europa",
+  "preset.worldShapes": "Sagome del mondo"
 }

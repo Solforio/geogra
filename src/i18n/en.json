@@ -69,7 +69,7 @@
   "config.presetName": "Preset name",
   "config.presetSave": "Save current settings",
   "config.start": "Start",
-  "config.incompatible": "The chosen questions do not support the chosen answer type (typed answers are not available for Country → flag).",
+  "config.incompatible": "The chosen questions do not support the chosen answer type: typed answers are not available for Country → flag, and \"Click on the map\" only works with the \"Click on the map\" answer type.",
   "config.noQuestions": "No questions available with these settings.",
   "preset.europeCapitals": "Capitals of Europe",
   "preset.africaFlags": "Flags of Africa",
@@ -134,5 +134,7 @@
   "map.loading": "Loading the map…",
   "map.error": "The map could not be loaded.",
   "map.retry": "Retry",
-  "quiz.shapeAlt": "Shape to identify"
+  "quiz.shapeAlt": "Shape to identify",
+  "preset.europeMap": "Map of Europe",
+  "preset.worldShapes": "World shapes"
 }

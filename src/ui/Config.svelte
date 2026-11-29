@@ -19,11 +19,16 @@
     { id: 'country-of-capital', key: 'config.type.countryOfCapital' },
     { id: 'flag-to-country', key: 'config.type.flagToCountry' },
     { id: 'country-to-flag', key: 'config.type.countryToFlag' },
+    { id: 'continent-of', key: 'config.type.continentOf' },
+    { id: 'neighbor-of', key: 'config.type.neighborOf' },
+    { id: 'shape-to-country', key: 'config.type.shapeToCountry' },
+    { id: 'locate-on-map', key: 'config.type.locate' },
   ];
   const MODES: { id: AnswerModeId; key: string }[] = [
     { id: 'mcq', key: 'config.mode.mcq' },
     { id: 'typed', key: 'config.mode.typed' },
     { id: 'boolean', key: 'config.mode.boolean' },
+    { id: 'map', key: 'config.mode.map' },
   ];
   const CONTINENTS: Continent[] = [
     'africa',

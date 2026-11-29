@@ -45,6 +45,29 @@ export const builtInPresets: Preset[] = [
       timer: { mode: 'perQuestion', seconds: 20 },
     },
   },
+  {
+    id: 'europe-map',
+    builtIn: true,
+    nameKey: 'preset.europeMap',
+    settings: {
+      ...defaultSettings,
+      typeIds: ['locate-on-map'],
+      answerModes: ['map'],
+      filter: { ...defaultFilter, continents: ['europe'] },
+      count: 10,
+    },
+  },
+  {
+    id: 'world-shapes',
+    builtIn: true,
+    nameKey: 'preset.worldShapes',
+    settings: {
+      ...defaultSettings,
+      typeIds: ['shape-to-country'],
+      answerModes: ['mcq'],
+      count: 10,
+    },
+  },
 ];
 
 const isObject = (v: unknown): v is Record<string, unknown> => typeof v === 'object' && v !== null;

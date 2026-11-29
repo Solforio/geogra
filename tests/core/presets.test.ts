@@ -12,6 +12,8 @@ describe('built-in presets', () => {
       ['europe-capitals', 'preset.europeCapitals', true],
       ['africa-flags', 'preset.africaFlags', true],
       ['world-challenge', 'preset.worldChallenge', true],
+      ['europe-map', 'preset.europeMap', true],
+      ['world-shapes', 'preset.worldShapes', true],
     ]);
   });
   test('every built-in is already normalized (idempotent)', () => {
@@ -32,6 +34,25 @@ describe('built-in presets', () => {
       expect(['flag-to-country', 'country-to-flag']).toContain(q.typeId);
       expect(getCountry(q.subjectId).continent).toBe('africa');
     }
+  });
+  test('europe-map is a map-click quiz of European countries', () => {
+    const s = preset('europe-map').settings;
+    expect(s.typeIds).toEqual(['locate-on-map']);
+    expect(s.answerModes).toEqual(['map']);
+    const qs = buildQuiz({ ...s, seed: 'p4' });
+    expect(qs).toHaveLength(10);
+    for (const q of qs) {
+      expect(q.mode).toBe('map');
+      expect(getCountry(q.subjectId).continent).toBe('europe');
+    }
+  });
+  test('world-shapes is a silhouette quiz', () => {
+    const s = preset('world-shapes').settings;
+    expect(s.typeIds).toEqual(['shape-to-country']);
+    expect(s.answerModes).toEqual(['mcq']);
+    const qs = buildQuiz({ ...s, seed: 'p5' });
+    expect(qs).toHaveLength(10);
+    for (const q of qs) expect(getCountry(q.subjectId).hasShape).toBe(true);
   });
   test('world-challenge yields 20 questions with a per-question timer of 20 seconds', () => {
     const s = preset('world-challenge').settings;

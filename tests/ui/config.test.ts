@@ -1,13 +1,15 @@
 // @vitest-environment jsdom
-import { cleanup, fireEvent, render, screen } from '@testing-library/svelte';
+import { cleanup, fireEvent, render, screen, within } from '@testing-library/svelte';
 import { tick } from 'svelte';
 import { afterEach, beforeEach, describe, expect, test, vi } from 'vitest';
 import App from '../../src/App.svelte';
 import { defaultFilter, filterPool } from '../../src/core/quiz/filter';
 import { defaultSettings } from '../../src/core/quiz/settings';
 import { getAllCountries } from '../../src/data';
+import { syntheticWorld } from '../fixtures/synthetic-map';
+import { setWorldMapLoader } from '../../src/map/world';
 import { setLocale } from '../../src/i18n/locale.svelte';
-import { app, settingsState } from '../../src/ui/state.svelte';
+import { app, mapState, settingsState } from '../../src/ui/state.svelte';
 
 const goTo = async (hash: string) => {
   location.hash = hash;
@@ -213,5 +215,116 @@ describe('Start requires questions that can actually be built', () => {
     poolLine(2); // Liechtenstein and Monaco, but Monaco's capital has its own name
     expect(start().disabled).toBe(true);
     expect(screen.getByText(/Nessuna domanda disponibile/)).toBeTruthy();
+  });
+});
+
+describe('map question types', () => {
+  const group = (name: string) => within(screen.getByRole('group', { name }));
+  const only = async (typeLabel: string) => {
+    for (const l of [
+      'Stato → capitale',
+      'Capitale → stato',
+      'Bandiera → stato',
+      'Stato → bandiera',
+    ]) {
+      await fireEvent.click(check(l));
+    }
+    await fireEvent.click(group('Tipi di domanda').getByLabelText(typeLabel));
+  };
+
+  test('the new types and the map answer mode are listed', async () => {
+    await openConfig();
+    for (const l of ['Stato → continente', 'Confinanti', 'Sagoma → stato']) {
+      expect(screen.getByLabelText(l)).toBeTruthy();
+    }
+    expect(screen.getAllByLabelText('Clic sulla mappa')).toHaveLength(2);
+  });
+  test('the map type with only multiple choice is incompatible and disables Start', async () => {
+    await openConfig();
+    await only('Clic sulla mappa');
+    expect(screen.getByText(/non supportano il tipo di risposta/)).toBeTruthy();
+    expect(start().disabled).toBe(true);
+  });
+  test('the map type with the map mode enables Start', async () => {
+    await openConfig();
+    await only('Clic sulla mappa');
+    await fireEvent.click(group('Tipo di risposta').getByLabelText('Scelta multipla'));
+    await fireEvent.click(group('Tipo di risposta').getByLabelText('Clic sulla mappa'));
+    expect(start().disabled).toBe(false);
+  });
+  test('the preset list has the five built-ins in order', async () => {
+    await openConfig();
+    const names = screen
+      .getAllByRole('option')
+      .slice(0, 5)
+      .map((o) => o.textContent);
+    expect(names).toEqual([
+      "Capitali d'Europa",
+      "Bandiere dell'Africa",
+      'Sfida mondiale',
+      "Mappa d'Europa",
+      'Sagome del mondo',
+    ]);
+  });
+  test('loading the Europe map preset fills types, mode and continent', async () => {
+    await openConfig();
+    await fireEvent.change(screen.getByLabelText('Preset'), { target: { value: 'europe-map' } });
+    await fireEvent.click(screen.getByRole('button', { name: 'Carica' }));
+    expect(group('Tipi di domanda').getByLabelText('Clic sulla mappa')).toHaveProperty(
+      'checked',
+      true,
+    );
+    expect(group('Tipi di domanda').getByLabelText('Stato → capitale')).toHaveProperty(
+      'checked',
+      false,
+    );
+    expect(group('Tipo di risposta').getByLabelText('Clic sulla mappa')).toHaveProperty(
+      'checked',
+      true,
+    );
+    expect(group('Tipo di risposta').getByLabelText('Scelta multipla')).toHaveProperty(
+      'checked',
+      false,
+    );
+    expect(check('Europa').checked).toBe(true);
+  });
+
+  describe('starting a map quiz', () => {
+    beforeEach(() => {
+      mapState.status = 'idle';
+      mapState.world = null;
+    });
+    afterEach(() => setWorldMapLoader(null));
+
+    test('Start goes to the quiz, which shows the loading state until the map arrives', async () => {
+      let release!: () => void;
+      setWorldMapLoader(
+        () => new Promise((resolve) => (release = () => resolve(syntheticWorld()))),
+      );
+      const { container } = await openConfig();
+      await fireEvent.change(screen.getByLabelText('Preset'), { target: { value: 'europe-map' } });
+      await fireEvent.click(screen.getByRole('button', { name: 'Carica' }));
+      await fireEvent.click(start());
+      expect(location.hash).toBe('#/quiz');
+      expect(screen.getByText('Caricamento della mappa…')).toBeTruthy();
+      release();
+      await new Promise((r) => setTimeout(r, 0));
+      await tick();
+      expect(container.querySelectorAll('path[data-country-id]').length).toBeGreaterThan(0);
+    });
+    test('a failing map shows the error from the quiz screen', async () => {
+      setWorldMapLoader(async () => {
+        throw new Error('offline');
+      });
+      await openConfig();
+      await fireEvent.change(screen.getByLabelText('Preset'), {
+        target: { value: 'world-shapes' },
+      });
+      await fireEvent.click(screen.getByRole('button', { name: 'Carica' }));
+      await fireEvent.click(start());
+      await new Promise((r) => setTimeout(r, 0));
+      await tick();
+      expect(screen.getByText('Non riesco a caricare la mappa.')).toBeTruthy();
+    });
   });
 });
