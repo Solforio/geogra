@@ -112,5 +112,11 @@
   "status.observer": "United Nations observer state",
   "status.partially_recognized": "Partially recognized state",
   "status.dependency": "Dependent territory",
-  "status.de_facto": "De facto entity"
+  "status.de_facto": "De facto entity",
+  "quiz.question.continentOf": "Which continent is {country} in?",
+  "quiz.question.neighborOf": "Which of these countries borders {country}?",
+  "quiz.statement.continent": "Is {country} in {continent}?",
+  "quiz.statement.neighbor": "Does {country} border {other}?",
+  "config.type.continentOf": "Country → continent",
+  "config.type.neighborOf": "Neighbors"
 }

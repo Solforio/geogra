@@ -9,7 +9,12 @@ import type { Country } from '../../src/data/types';
 import { localeState, setLocale } from '../../src/i18n/locale.svelte';
 
 const pool = getCountries();
-const typeIds = Object.keys(questionTypes) as QuestionTypeId[];
+const typeIds: QuestionTypeId[] = [
+  'capital-of',
+  'country-of-capital',
+  'flag-to-country',
+  'country-to-flag',
+];
 const clone = (c: Country, id: string): Country => ({ ...c, id });
 
 describe('question types', () => {

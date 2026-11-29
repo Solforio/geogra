@@ -1,6 +1,7 @@
 import { isFlagUnique, primaryCapital } from '../../data';
 import type { Country } from '../../data/types';
 import { normalize } from '../text';
+import { poolNeighbors, poolNonNeighbors } from './neighbors';
 import type { QuestionType, QuestionTypeId } from './types';
 
 /** Capital questions skip countries whose capital has the same name as the country in either language (it gives the answer away). */
@@ -35,5 +36,20 @@ export const questionTypes: Record<QuestionTypeId, QuestionType> = {
     promptKind: 'country',
     optionKind: 'flag',
     eligible: always,
+  },
+  'continent-of': {
+    id: 'continent-of',
+    promptKind: 'country',
+    optionKind: 'continent',
+    eligible: () => true,
+  },
+  'neighbor-of': {
+    id: 'neighbor-of',
+    promptKind: 'country',
+    optionKind: 'country',
+    eligible: (c) => c.borders.length > 0,
+    // Needs a neighbor in the pool and at least one non-neighbor to use as a distractor.
+    usable: (c, pool) =>
+      poolNeighbors(c, pool).length >= 1 && poolNonNeighbors(c, pool).length >= 1,
   },
 };

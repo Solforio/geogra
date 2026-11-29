@@ -6,25 +6,34 @@ import { capitalName, countryName, translate } from '../i18n';
 /** The question (or, for true/false, the statement) as text in the given locale. */
 export function promptText(q: Question, locale: Locale): string {
   const subject = getCountry(q.subjectId);
+  const name = (id: string) => countryName(getCountry(id), locale);
   if (q.mode === 'boolean') {
-    const candidate = getCountry(q.candidateId ?? q.subjectId);
+    const candidate = q.candidateId ?? q.subjectId;
     switch (q.typeId) {
       case 'capital-of':
         return translate(locale, 'quiz.statement.capitalOf', {
           country: countryName(subject, locale),
-          capital: capitalName(candidate, locale),
+          capital: capitalName(getCountry(candidate), locale),
         });
       case 'country-of-capital':
         return translate(locale, 'quiz.statement.countryOfCapital', {
           capital: capitalName(subject, locale),
-          country: countryName(candidate, locale),
+          country: name(candidate),
         });
       case 'flag-to-country':
-        return translate(locale, 'quiz.statement.flag', {
-          country: countryName(candidate, locale),
-        });
+        return translate(locale, 'quiz.statement.flag', { country: name(candidate) });
       case 'country-to-flag':
         return translate(locale, 'quiz.statement.flag', { country: countryName(subject, locale) });
+      case 'continent-of':
+        return translate(locale, 'quiz.statement.continent', {
+          country: countryName(subject, locale),
+          continent: translate(locale, `continent.${candidate}`),
+        });
+      case 'neighbor-of':
+        return translate(locale, 'quiz.statement.neighbor', {
+          country: countryName(subject, locale),
+          other: name(candidate),
+        });
     }
   }
   switch (q.typeId) {
@@ -42,6 +51,14 @@ export function promptText(q: Question, locale: Locale): string {
       return translate(locale, 'quiz.question.countryToFlag', {
         country: countryName(subject, locale),
       });
+    case 'continent-of':
+      return translate(locale, 'quiz.question.continentOf', {
+        country: countryName(subject, locale),
+      });
+    case 'neighbor-of':
+      return translate(locale, 'quiz.question.neighborOf', {
+        country: countryName(subject, locale),
+      });
   }
 }
 
@@ -52,9 +69,12 @@ export function promptFlagId(q: Question): string | null {
   return null;
 }
 
-/** The right answer as text (capital name, country name, or True/False). */
+/** The right answer as text (capital, country or continent name, or True/False). */
 export function correctAnswerText(q: Question, locale: Locale): string {
   if (q.mode === 'boolean') return translate(locale, q.expected ? 'quiz.true' : 'quiz.false');
+  if (q.optionKind === 'continent') return translate(locale, `continent.${q.correctId}`);
+  // For neighbor questions the right answer is a neighbor (correctId), not the subject.
+  if (q.typeId === 'neighbor-of') return countryName(getCountry(q.correctId), locale);
   const subject = getCountry(q.subjectId);
   return q.optionKind === 'capital' ? capitalName(subject, locale) : countryName(subject, locale);
 }

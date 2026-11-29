@@ -19,7 +19,8 @@ function plan(config: QuizSettings, countries: readonly Country[]) {
   const workableTypes = config.typeIds
     .map((id) => questionTypes[id])
     .filter((t) => modesFor(t).length > 0 && pool.filter(t.eligible).length >= 2);
-  const usableTypes = (subject: Country) => workableTypes.filter((t) => t.eligible(subject));
+  const usableTypes = (subject: Country) =>
+    workableTypes.filter((t) => (t.usable ? t.usable(subject, pool) : t.eligible(subject)));
   const candidates = pool.filter((c) => usableTypes(c).length > 0);
   return { pool, modesFor, usableTypes, candidates };
 }

@@ -1,5 +1,6 @@
 import { getAllCountries, getCountry } from '../../data';
 import { sharesPromptCapital } from '../questions/capitals';
+import { isContinentName } from '../questions/continents';
 import type { AnswerModeId, Question, QuestionTypeId } from '../questions/types';
 import { checkTyped, type Tolerance } from './typed';
 
@@ -10,7 +11,7 @@ export function compatibleModes(typeId: QuestionTypeId): AnswerModeId[] {
   return typeId === 'country-to-flag' ? ALL.filter((m) => m !== 'typed') : [...ALL];
 }
 
-/** `given`: country id (mcq), free text (typed) or 'true' | 'false' (boolean). */
+/** `given`: an id (mcq), free text (typed) or 'true' | 'false' (boolean). */
 export function validateAnswer(
   q: Question,
   given: string,
@@ -22,6 +23,13 @@ export function validateAnswer(
     case 'boolean':
       return (given === 'true' || given === 'false') && (given === 'true') === q.expected;
     case 'typed': {
+      if (q.typeId === 'continent-of') return isContinentName(given, q.correctId);
+      if (q.typeId === 'neighbor-of') {
+        // Any neighbor of the country is a right answer.
+        return getCountry(q.subjectId).borders.some(
+          (id) => checkTyped(given, getCountry(id), 'country', opts.typoTolerance).correct,
+        );
+      }
       const subject = getCountry(q.correctId);
       if (q.optionKind === 'capital') {
         return checkTyped(given, subject, 'capital', opts.typoTolerance).correct;

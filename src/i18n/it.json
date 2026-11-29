@@ -112,5 +112,11 @@
   "status.observer": "Stato osservatore delle Nazioni Unite",
   "status.partially_recognized": "Stato parzialmente riconosciuto",
   "status.dependency": "Territorio dipendente",
-  "status.de_facto": "Entità de facto"
+  "status.de_facto": "Entità de facto",
+  "quiz.question.continentOf": "In quale continente si trova {country}?",
+  "quiz.question.neighborOf": "Quale di questi stati confina con {country}?",
+  "quiz.statement.continent": "{country} si trova in {continent}?",
+  "quiz.statement.neighbor": "{country} confina con {other}?",
+  "config.type.continentOf": "Stato → continente",
+  "config.type.neighborOf": "Confinanti"
 }

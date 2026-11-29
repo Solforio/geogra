@@ -1,21 +1,32 @@
 import type { Country } from '../../data/types';
 
 export type QuestionTypeId =
-  'capital-of' | 'country-of-capital' | 'flag-to-country' | 'country-to-flag';
+  | 'capital-of'
+  | 'country-of-capital'
+  | 'flag-to-country'
+  | 'country-to-flag'
+  | 'continent-of'
+  | 'neighbor-of';
 
 export type AnswerModeId = 'mcq' | 'typed' | 'boolean';
 
 /** What a prompt or an option shows; resolved to text/image by the UI per locale. */
-export type Kind = 'country' | 'capital' | 'flag';
+export type Kind = 'country' | 'capital' | 'flag' | 'continent';
 
 export interface QuestionType {
   id: QuestionTypeId;
   promptKind: Kind;
   optionKind: Kind;
   eligible(c: Country): boolean;
+  /** Pool-aware eligibility, used instead of `eligible` for subjects when present (e.g. neighbors in the pool). */
+  usable?(c: Country, pool: readonly Country[]): boolean;
 }
 
-/** Stores country ids only, never translated text, so it is language independent and reproducible. */
+/**
+ * Stores ids only, never translated text, so it is language independent and reproducible.
+ * `subjectId` is the country the question is about. `correctId` is the right answer: usually the subject's id,
+ * but a continent id for `continent-of` and one neighbor for `neighbor-of`.
+ */
 export interface Question {
   /** `${index}:${typeId}:${subjectId}`, assigned by the quiz engine. */
   id: string;
@@ -24,10 +35,10 @@ export interface Question {
   promptKind: Kind;
   optionKind: Kind;
   mode: AnswerModeId;
-  /** mcq only: country ids, shuffled, includes correctId. Empty for typed and boolean. */
+  /** mcq only: option ids (countries or continents), shuffled, includes correctId. Empty otherwise. */
   optionIds: string[];
   correctId: string;
-  /** boolean only: the country shown in the statement, and whether the statement is true. */
+  /** boolean only: the id shown in the statement (a country or a continent), and whether it is true. */
   candidateId?: string;
   expected?: boolean;
 }

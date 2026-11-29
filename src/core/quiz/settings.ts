@@ -26,7 +26,11 @@ const TYPE_IDS: QuestionTypeId[] = [
   'country-of-capital',
   'flag-to-country',
   'country-to-flag',
+  'continent-of',
+  'neighbor-of',
 ];
+/** The default selection stays the four original types; map-free extras are opt-in. */
+const DEFAULT_TYPE_IDS: QuestionTypeId[] = TYPE_IDS.slice(0, 4);
 const MODE_IDS: AnswerModeId[] = ['mcq', 'typed', 'boolean'];
 const CONTINENTS: Continent[] = [
   'africa',
@@ -38,7 +42,7 @@ const CONTINENTS: Continent[] = [
 ];
 
 export const defaultSettings: QuizSettings = {
-  typeIds: [...TYPE_IDS],
+  typeIds: [...DEFAULT_TYPE_IDS],
   answerModes: ['mcq'],
   count: 10,
   optionCount: 4,
