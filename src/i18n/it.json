@@ -124,5 +124,14 @@
   "quiz.statement.shape": "Questa è la sagoma di {country}?",
   "config.type.shapeToCountry": "Sagoma → stato",
   "config.type.locate": "Clic sulla mappa",
-  "config.mode.map": "Clic sulla mappa"
+  "config.mode.map": "Clic sulla mappa",
+  "map.zoomIn": "Ingrandisci",
+  "map.zoomOut": "Riduci",
+  "map.reset": "Ripristina vista",
+  "map.label": "Mappa del mondo",
+  "map.instructions": "Trascina per spostare, rotella o pizzica per ingrandire. Con la tastiera: frecce per scegliere una regione, Invio per rispondere, + e - per lo zoom, Maiusc e frecce per spostare la mappa.",
+  "map.regionSelected": "Regione selezionata",
+  "map.loading": "Caricamento della mappa…",
+  "map.error": "Non riesco a caricare la mappa.",
+  "map.retry": "Riprova"
 }

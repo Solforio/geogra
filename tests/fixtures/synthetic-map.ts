@@ -4,7 +4,7 @@ import { getAllCountries } from '../../src/data';
 import { parseTopology, type CountryFeature, type WorldMap } from '../../src/map/world';
 
 /** Half-size in degrees of the synthetic square drawn for an entity. */
-const HALF: Record<string, number> = { ITA: 3, VAT: 0.03, SMR: 0.03, MCO: 0.03 };
+const HALF: Record<string, number> = { ITA: 12, VAT: 0.03, SMR: 0.03, MCO: 0.03 };
 
 function square(lon: number, lat: number, h: number): number[][][] {
   // Clockwise exterior ring, as d3-geo and TopoJSON expect.

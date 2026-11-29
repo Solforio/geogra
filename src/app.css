@@ -380,3 +380,89 @@ dialog.card dt {
 dialog.card dd {
   margin: 0;
 }
+
+.map-wrap {
+  margin: 0.5rem 0 1rem;
+}
+.map-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+.map-toolbar button {
+  min-height: 2.25rem;
+  padding: 0.25rem 0.7rem;
+}
+.map {
+  border: 2px solid var(--border);
+  border-radius: 0.75rem;
+  overflow: hidden;
+  background: var(--surface);
+  touch-action: none;
+  user-select: none;
+}
+.map:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 2px;
+}
+.map svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.map .sea {
+  fill: var(--bg);
+}
+.map .country {
+  fill: var(--surface);
+  stroke: var(--muted);
+  stroke-width: 0.8px;
+  vector-effect: non-scaling-stroke;
+}
+.map .country:hover {
+  fill: var(--border);
+}
+.map .neutral {
+  stroke: var(--muted);
+  stroke-width: 0.8px;
+  vector-effect: non-scaling-stroke;
+  pointer-events: none;
+}
+.map .hatch-line {
+  stroke: var(--muted);
+  stroke-width: 1px;
+}
+.map .ring {
+  fill: transparent;
+  stroke: var(--primary);
+  stroke-width: 1.5px;
+  vector-effect: non-scaling-stroke;
+  cursor: pointer;
+}
+.map [data-state='subject'],
+.map .subject {
+  stroke: var(--primary);
+  stroke-width: 2.5px;
+}
+.map [data-state='correct'] {
+  fill: var(--ok-bg);
+  stroke: var(--ok);
+  stroke-width: 3px;
+}
+.map [data-state='wrong'] {
+  fill: var(--bad-bg);
+  stroke: var(--bad);
+  stroke-width: 3px;
+  stroke-dasharray: 6 3;
+}
+.map [data-cursor] {
+  stroke: var(--text);
+  stroke-width: 3px;
+  stroke-dasharray: 2 2;
+}
+.map-help {
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin: 0.4rem 0 0;
+}

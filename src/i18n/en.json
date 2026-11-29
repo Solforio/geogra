@@ -124,5 +124,14 @@
   "quiz.statement.shape": "Is this the shape of {country}?",
   "config.type.shapeToCountry": "Shape → country",
   "config.type.locate": "Click on the map",
-  "config.mode.map": "Click on the map"
+  "config.mode.map": "Click on the map",
+  "map.zoomIn": "Zoom in",
+  "map.zoomOut": "Zoom out",
+  "map.reset": "Reset view",
+  "map.label": "World map",
+  "map.instructions": "Drag to move, use the wheel or pinch to zoom. With the keyboard: arrow keys choose a region, Enter answers, + and - zoom, Shift and arrows move the map.",
+  "map.regionSelected": "Region selected",
+  "map.loading": "Loading the map…",
+  "map.error": "The map could not be loaded.",
+  "map.retry": "Retry"
 }
