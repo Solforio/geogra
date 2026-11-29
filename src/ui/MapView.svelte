@@ -243,6 +243,32 @@
     }
   }
 
+  // ----- initial view: a regional pool opens zoomed on its region, a world-wide one shows everything -----
+  const poolKey = $derived(pool.map((c) => c.id).join(','));
+  $effect(() => {
+    void poolKey; // only a different pool resets the view (never pan or zoom by the player)
+    if (focusId || spots.length === 0) return;
+    const xs = spots.map((p) => p.x);
+    const ys = spots.map((p) => p.y);
+    const [x0, x1] = [Math.min(...xs), Math.max(...xs)];
+    const [y0, y1] = [Math.min(...ys), Math.max(...ys)];
+    if (x1 - x0 > 0.6 * W && y1 - y0 > 0.6 * H) {
+      view = identityView;
+      return;
+    }
+    const mx = 0.04 * W;
+    const my = 0.04 * H;
+    view = fitBounds(
+      [
+        [x0 - mx, y0 - my],
+        [x1 + mx, y1 + my],
+      ],
+      size,
+      16,
+      { min: 1, max: 12 },
+    );
+  });
+
   // ----- show an entity (feedback) -----
   $effect(() => {
     const id = focusId;

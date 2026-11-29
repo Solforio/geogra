@@ -233,3 +233,21 @@ describe('highlights and focus', () => {
     expect(scaleOf(container)).toBeGreaterThan(1);
   });
 });
+
+describe('initial view', () => {
+  test('a regional pool opens zoomed on its region', () => {
+    const europe = sovereign.filter((c) => c.continent === 'europe');
+    const { container } = mount({ pool: europe });
+    expect(scaleOf(container)).toBeGreaterThan(1.5);
+  });
+  test('a world-wide pool shows the whole map', () => {
+    const { container } = mount();
+    expect(scaleOf(container)).toBe(1);
+  });
+  test('the picks of a zoomed regional map still work', async () => {
+    const europe = sovereign.filter((c) => c.continent === 'europe');
+    const { container, onpick } = mount({ pool: europe });
+    await fireEvent.click(countryPath(container, 'ITA'), { clientX: 0, clientY: 0 });
+    expect(onpick).toHaveBeenCalledWith('ITA');
+  });
+});
