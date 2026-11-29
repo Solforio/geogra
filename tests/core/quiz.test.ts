@@ -8,6 +8,7 @@ import {
   submitAnswer,
 } from '../../src/core/quiz/session';
 import type { QuestionTypeId } from '../../src/core/questions/types';
+import { defaultSettings } from '../../src/core/quiz/settings';
 import { datasetVersion, getCountries } from '../../src/data';
 
 const ALL: QuestionTypeId[] = [
@@ -17,6 +18,7 @@ const ALL: QuestionTypeId[] = [
   'country-to-flag',
 ];
 const config = (over: Partial<QuizConfig> = {}): QuizConfig => ({
+  ...defaultSettings,
   seed: 'geogra',
   typeIds: ALL,
   count: 10,

@@ -1,6 +1,7 @@
 import { buildQuiz, type QuizConfig } from '../core/quiz/engine';
 import { createSession, submitAnswer, type QuizSession } from '../core/quiz/session';
 import type { QuestionTypeId } from '../core/questions/types';
+import { defaultSettings } from '../core/quiz/settings';
 import { navigate } from './router.svelte';
 
 export type QuizKind = 'capitals' | 'flags' | 'mixed';
@@ -18,7 +19,7 @@ function randomSeed(): string {
 }
 
 export function startQuiz(kind: QuizKind, seed: string = randomSeed()): void {
-  const config: QuizConfig = { seed, typeIds: TYPES[kind], count: 10, optionCount: 4 };
+  const config: QuizConfig = { ...defaultSettings, seed, typeIds: TYPES[kind] };
   app.session = createSession(config, buildQuiz(config), Date.now());
   navigate('/quiz');
 }

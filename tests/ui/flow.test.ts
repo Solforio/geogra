@@ -5,6 +5,7 @@ import { afterEach, beforeEach, describe, expect, test } from 'vitest';
 import App from '../../src/App.svelte';
 import { buildQuiz } from '../../src/core/quiz/engine';
 import { createSession } from '../../src/core/quiz/session';
+import { defaultSettings } from '../../src/core/quiz/settings';
 import { getCountry } from '../../src/data';
 import { capitalName, countryName } from '../../src/i18n';
 import { setLocale } from '../../src/i18n/locale.svelte';
@@ -111,10 +112,10 @@ describe('quiz flow', () => {
 
   test('flag question image is lazy and its alt does not reveal the country', async () => {
     const config = {
+      ...defaultSettings,
       seed: 'flag',
       typeIds: ['flag-to-country' as const],
       count: 3,
-      optionCount: 4,
     };
     app.session = createSession(config, buildQuiz(config), Date.now());
     const { container } = render(App);
@@ -144,7 +145,12 @@ describe('routing guards', () => {
     expect(history.length).toBe(lengthAfterVisit);
   });
   test('#/summary with an unfinished session redirects to #/quiz', async () => {
-    const config = { seed: 's', typeIds: ['capital-of' as const], count: 3, optionCount: 4 };
+    const config = {
+      ...defaultSettings,
+      seed: 's',
+      typeIds: ['capital-of' as const],
+      count: 3,
+    };
     app.session = createSession(config, buildQuiz(config), Date.now());
     render(App);
     await goTo('#/summary');
