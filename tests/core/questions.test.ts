@@ -31,9 +31,44 @@ describe('question types', () => {
       optionKind: 'flag',
     });
   });
-  test('every type is eligible for every real country', () => {
-    for (const id of typeIds)
-      for (const c of pool) expect(questionTypes[id].eligible(c), `${id} ${c.id}`).toBe(true);
+  const SAME_NAME = ['DJI', 'LUX', 'MCO', 'PAN', 'SGP', 'SMR', 'VAT'];
+  test('every default-pool country is eligible for every type except the 7 same-name capitals', () => {
+    for (const c of pool) {
+      expect(questionTypes['flag-to-country'].eligible(c), c.id).toBe(true);
+      expect(questionTypes['country-to-flag'].eligible(c), c.id).toBe(true);
+      for (const id of ['capital-of', 'country-of-capital'] as const) {
+        expect(questionTypes[id].eligible(c), `${id} ${c.id}`).toBe(!SAME_NAME.includes(c.id));
+      }
+    }
+  });
+  test('a dependency that shares its flag with another entity is ineligible for flag types', () => {
+    const glp = getCountry('GLP');
+    expect(questionTypes['flag-to-country'].eligible(glp)).toBe(false);
+    expect(questionTypes['country-to-flag'].eligible(glp)).toBe(false);
+    expect(questionTypes['capital-of'].eligible(glp)).toBe(true);
+    expect(questionTypes['flag-to-country'].eligible(getCountry('GRL'))).toBe(true);
+  });
+  test('a synthetic dependency sharing the flagKey of ITA is never offered as a flag option', () => {
+    const italy = getCountry('ITA');
+    const twin = { ...clone(italy, 'ZZZ'), status: 'dependency' as const, sovereignId: 'ITA' };
+    const p = [
+      italy,
+      twin,
+      getCountry('ESP'),
+      getCountry('GRC'),
+      getCountry('PRT'),
+      getCountry('FRA'),
+    ];
+    for (let n = 0; n < 30; n++) {
+      const q = generateQuestion(
+        questionTypes['country-to-flag'],
+        italy,
+        p,
+        4,
+        createRng('fk' + n),
+      );
+      expect(q.optionIds).not.toContain('ZZZ');
+    }
   });
 });
 
@@ -112,7 +147,7 @@ describe('generateQuestion', () => {
     expect(localeState.current).toBe('en');
     expect(a).toBe(b);
     expect(Object.keys(JSON.parse(a)).sort()).toEqual(
-      ['correctId', 'optionIds', 'optionKind', 'promptKind', 'subjectId', 'typeId'].sort(),
+      ['correctId', 'mode', 'optionIds', 'optionKind', 'promptKind', 'subjectId', 'typeId'].sort(),
     );
     expect(a).not.toMatch(/Spagna|Spain|Madrid/);
   });

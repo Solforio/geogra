@@ -16,6 +16,7 @@ export function generateQuestion(
   const distractors = pickDistractors(subject, candidates, wanted - 1, type.optionKind, rng);
   return {
     typeId: type.id,
+    mode: 'mcq',
     subjectId: subject.id,
     promptKind: type.promptKind,
     optionKind: type.optionKind,

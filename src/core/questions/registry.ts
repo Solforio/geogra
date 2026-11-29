@@ -1,8 +1,15 @@
+import { isFlagUnique, primaryCapital } from '../../data';
 import type { Country } from '../../data/types';
+import { normalize } from '../text';
 import type { QuestionType, QuestionTypeId } from './types';
 
-const hasCapital = (c: Country) => c.capitals.length > 0;
-const always = () => true;
+/** Capital questions skip countries whose capital has the same name as the country in either language (it gives the answer away). */
+const sameNameAsCountry = (c: Country) => {
+  const n = primaryCapital(c).names;
+  return normalize(n.it) === normalize(c.names.it) || normalize(n.en) === normalize(c.names.en);
+};
+const hasCapital = (c: Country) => c.capitals.length > 0 && !sameNameAsCountry(c);
+const always = isFlagUnique;
 
 export const questionTypes: Record<QuestionTypeId, QuestionType> = {
   'capital-of': {

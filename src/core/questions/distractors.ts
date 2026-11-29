@@ -6,7 +6,7 @@ import type { Kind } from './types';
 
 /** Keys that identify what the player sees for an option; two options may not share any key. */
 function labelKeys(c: Country, kind: Kind): string[] {
-  if (kind === 'flag') return [c.id];
+  if (kind === 'flag') return [c.flagKey]; // identical-looking flags must not be offered together
   if (kind === 'capital') {
     const n = primaryCapital(c).names;
     return [normalize(n.it), normalize(n.en)];
