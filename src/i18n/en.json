@@ -79,5 +79,16 @@
   "continent.europe": "Europe",
   "continent.north-america": "North America",
   "continent.south-america": "South America",
-  "continent.oceania": "Oceania"
+  "continent.oceania": "Oceania",
+  "quiz.statement.capitalOf": "The capital of {country} is {capital}?",
+  "quiz.statement.countryOfCapital": "Is {capital} the capital of {country}?",
+  "quiz.statement.flag": "Is this the flag of {country}?",
+  "quiz.true": "True",
+  "quiz.false": "False",
+  "quiz.typeAnswer": "Your answer",
+  "quiz.submit": "Answer",
+  "quiz.skip": "Don't know",
+  "quiz.timeUp": "Time's up. Correct answer: {answer}",
+  "quiz.recorded": "Answer recorded",
+  "quiz.timer": "Time left"
 }

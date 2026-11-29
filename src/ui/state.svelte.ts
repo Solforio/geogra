@@ -1,5 +1,12 @@
 import { buildQuiz, type QuizConfig } from '../core/quiz/engine';
-import { createSession, submitAnswer, type QuizSession } from '../core/quiz/session';
+import {
+  createSession,
+  expireTotal,
+  startQuestion,
+  submitAnswer,
+  submitTimeout,
+  type QuizSession,
+} from '../core/quiz/session';
 import type { QuestionTypeId } from '../core/questions/types';
 import { defaultSettings, type QuizSettings } from '../core/quiz/settings';
 import { navigate } from './router.svelte';
@@ -39,6 +46,21 @@ export function startQuiz(kind: QuizKind, seed: string = randomSeed()): void {
 
 export function answer(given: string, ms: number, questionId: string): void {
   if (app.session) app.session = submitAnswer(app.session, given, ms, questionId);
+}
+
+/** Per-question time ran out for `questionId` (ignored if it is no longer the current question). */
+export function timeoutCurrent(questionId: string): void {
+  if (app.session) app.session = submitTimeout(app.session, questionId);
+}
+
+/** Total time ran out: remaining questions count as wrong and the quiz finishes. */
+export function expire(): void {
+  if (app.session) app.session = expireTotal(app.session);
+}
+
+/** The player moved to the next question: restart the per-question clock. */
+export function advance(): void {
+  if (app.session) app.session = startQuestion(app.session, Date.now());
 }
 
 export function reset(): void {
