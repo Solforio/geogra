@@ -140,3 +140,38 @@ describe('Italian names of dependencies', () => {
     expect(get('GLP').names.it).toBe('Guadalupa');
   });
 });
+
+describe('borders and coordinates', () => {
+  test('every entry has sorted borders and a valid latlng', () => {
+    for (const c of all) {
+      expect(Array.isArray(c.borders), c.id).toBe(true);
+      expect([...c.borders].sort(), c.id).toEqual(c.borders);
+      expect(c.latlng[0], c.id).toBeGreaterThanOrEqual(-90);
+      expect(c.latlng[0], c.id).toBeLessThanOrEqual(90);
+      expect(c.latlng[1], c.id).toBeGreaterThanOrEqual(-180);
+      expect(c.latlng[1], c.id).toBeLessThanOrEqual(180);
+    }
+  });
+  test('borders are symmetric and only reference dataset entries', () => {
+    const ids = new Set(all.map((c) => c.id));
+    for (const c of all) {
+      for (const b of c.borders) {
+        expect(ids.has(b), c.id + '->' + b).toBe(true);
+        expect(get(b).borders.includes(c.id), c.id + '<->' + b).toBe(true);
+      }
+    }
+  });
+  test('spot checks', () => {
+    expect(get('ITA').borders).toEqual(['AUT', 'CHE', 'FRA', 'SMR', 'SVN', 'VAT']);
+    expect(get('XKX').borders).toContain('SRB');
+    expect(get('LKA').borders).not.toContain('IND');
+    expect(get('AUS').borders).toEqual([]);
+    expect(get('GIB').borders).toEqual(['ESP']);
+    expect(get('ESP').borders).toContain('GIB');
+    expect(get('GUF').borders).toEqual(expect.arrayContaining(['BRA', 'SUR']));
+    expect(get('BRA').borders).toContain('GUF');
+  });
+  test('Svalbard has an explicit area so it is not treated as unknown', () => {
+    expect(get('SJM').area).toBe(62422);
+  });
+});

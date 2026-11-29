@@ -6,6 +6,7 @@ import {
   getCountry,
   getDependencies,
   isFlagUnique,
+  neighbors,
   primaryCapital,
 } from '../../src/data';
 
@@ -33,6 +34,17 @@ describe('data loader', () => {
   test('Monaco and Indonesia (identical-looking flags) are both flag-ambiguous', () => {
     expect(isFlagUnique(getCountry('MCO'))).toBe(false);
     expect(isFlagUnique(getCountry('IDN'))).toBe(false);
+  });
+  test('neighbors resolves borders to countries; islands have none', () => {
+    expect(neighbors(getCountry('ITA')).map((c) => c.id)).toEqual([
+      'AUT',
+      'CHE',
+      'FRA',
+      'SMR',
+      'SVN',
+      'VAT',
+    ]);
+    expect(neighbors(getCountry('AUS'))).toEqual([]);
   });
   test('getCountry finds by id and throws on unknown ids', () => {
     expect(getCountry('ITA').names.en).toBe('Italy');

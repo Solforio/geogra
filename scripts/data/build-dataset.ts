@@ -39,6 +39,8 @@ interface MledozeRow {
   subregion?: string;
   translations: { ita?: { common: string; official: string } };
   area?: number;
+  borders?: string[];
+  latlng: [number, number];
 }
 
 /** mledoze uses UNK for Kosovo; our stable id is XKX. */
@@ -65,6 +67,8 @@ const countrySchema = z.object({
   aliases: z.object({ it: z.array(z.string()), en: z.array(z.string()) }),
   population: z.number().min(0),
   area: z.number().min(0),
+  borders: z.array(z.string().regex(/^[A-Z]{3}$/)),
+  latlng: z.tuple([z.number().min(-90).max(90), z.number().min(-180).max(180)]),
   sovereignId: z
     .string()
     .regex(/^[A-Z]{3}$/)
@@ -123,8 +127,10 @@ export function buildCountries(sources: {
   dependencies: Record<string, string>;
   /** Visual flag identity per id (see flag-key.ts). */
   flagKeys: Record<string, string>;
+  /** Edges to drop, written "AAA-BBB" (either order): known bogus entries in the source. */
+  borderRemovals: string[];
 }): Country[] {
-  const { overrides, aliases, dependencies, flagKeys } = sources;
+  const { overrides, aliases, dependencies, flagKeys, borderRemovals } = sources;
   const wd = new Map((sources.wikidata as WikidataRow[]).map((r) => [r.iso3, r]));
 
   const partial = (sources.mledoze as MledozeRow[]).flatMap((m) => {
@@ -176,12 +182,30 @@ export function buildCountries(sources: {
           population: ov.population ?? w?.population ?? 0,
           area: Math.max(0, ov.area ?? m.area ?? 0), // mledoze uses -1 for unknown
           flagKey: flagKeys[id],
+          latlng: m.latlng,
         },
         isDependency,
+        rowBorders: (m.borders ?? []).map((b) => ID_REMAP[b] ?? b),
         difficultyOverride: ov.difficulty,
       },
     ];
   });
+
+  // Borders: union of both directions, only between dataset entries, minus known bogus edges.
+  const ids = new Set(partial.map((p) => p.id));
+  const edges = new Map<string, Set<string>>(partial.map((p) => [p.id, new Set<string>()]));
+  for (const p of partial) {
+    for (const b of p.rowBorders) {
+      if (b === p.id || !ids.has(b)) continue;
+      edges.get(p.id)!.add(b);
+      edges.get(b)!.add(p.id);
+    }
+  }
+  for (const entry of borderRemovals) {
+    const [a, b] = entry.split('-');
+    edges.get(a)?.delete(b);
+    edges.get(b)?.delete(a);
+  }
 
   // Sovereign entries and dependencies are ranked separately so adding dependencies never
   // changes the difficulty of the sovereign entries.
@@ -197,6 +221,7 @@ export function buildCountries(sources: {
       (p) =>
         countrySchema.parse({
           ...p.country,
+          borders: [...(edges.get(p.id) ?? [])].sort(),
           difficulty: p.difficultyOverride ?? diff[p.id],
         }) as Country,
     )

@@ -1,5 +1,5 @@
 {
- "version": "3d23129f4084",
+ "version": "2a99e2786452",
  "countries": [
   {
    "id": "ABW",
@@ -27,6 +27,11 @@
    },
    "population": 106739,
    "area": 180,
+   "borders": [],
+   "latlng": [
+    12.5,
+    -69.96666666
+   ],
    "sovereignId": "NLD",
    "flagKey": "fbdb2b96a072",
    "difficulty": 1
@@ -61,6 +66,18 @@
    },
    "population": 41454761,
    "area": 652230,
+   "borders": [
+    "CHN",
+    "IRN",
+    "PAK",
+    "TJK",
+    "TKM",
+    "UZB"
+   ],
+   "latlng": [
+    33,
+    65
+   ],
    "flagKey": "8d5e6adc7af8",
    "difficulty": 1
   },
@@ -94,6 +111,16 @@
    },
    "population": 36749906,
    "area": 1246700,
+   "borders": [
+    "COD",
+    "COG",
+    "NAM",
+    "ZMB"
+   ],
+   "latlng": [
+    -12.5,
+    18.5
+   ],
    "flagKey": "432b218c91b3",
    "difficulty": 3
   },
@@ -123,6 +150,11 @@
    },
    "population": 16293,
    "area": 91,
+   "borders": [],
+   "latlng": [
+    18.25,
+    -63.16666666
+   ],
    "sovereignId": "GBR",
    "flagKey": "7c58ab688092",
    "difficulty": 3
@@ -153,6 +185,11 @@
    },
    "population": 30836,
    "area": 1580,
+   "borders": [],
+   "latlng": [
+    60.116667,
+    19.9
+   ],
    "sovereignId": "FIN",
    "flagKey": "3a379c6e88c4",
    "difficulty": 3
@@ -187,6 +224,16 @@
    },
    "population": 2811655,
    "area": 28748,
+   "borders": [
+    "GRC",
+    "MKD",
+    "MNE",
+    "XKX"
+   ],
+   "latlng": [
+    41,
+    20
+   ],
    "flagKey": "7fe639fd895f",
    "difficulty": 1
   },
@@ -220,6 +267,14 @@
    },
    "population": 89752,
    "area": 468,
+   "borders": [
+    "ESP",
+    "FRA"
+   ],
+   "latlng": [
+    42.5,
+    1.5
+   ],
    "flagKey": "ba6a8ea527aa",
    "difficulty": 2
   },
@@ -253,6 +308,14 @@
    },
    "population": 9890400,
    "area": 83600,
+   "borders": [
+    "OMN",
+    "SAU"
+   ],
+   "latlng": [
+    24,
+    54
+   ],
    "flagKey": "7f36c1509039",
    "difficulty": 3
   },
@@ -286,6 +349,17 @@
    },
    "population": 47327407,
    "area": 2780400,
+   "borders": [
+    "BOL",
+    "BRA",
+    "CHL",
+    "PRY",
+    "URY"
+   ],
+   "latlng": [
+    -34,
+    -64
+   ],
    "flagKey": "6928ef355a50",
    "difficulty": 1
   },
@@ -319,6 +393,16 @@
    },
    "population": 2930450,
    "area": 29743,
+   "borders": [
+    "AZE",
+    "GEO",
+    "IRN",
+    "TUR"
+   ],
+   "latlng": [
+    40,
+    45
+   ],
    "flagKey": "ef7ae4a042de",
    "difficulty": 2
   },
@@ -348,6 +432,11 @@
    },
    "population": 49710,
    "area": 199,
+   "borders": [],
+   "latlng": [
+    -14.33333333,
+    -170
+   ],
    "sovereignId": "USA",
    "flagKey": "673285bdb177",
    "difficulty": 2
@@ -378,6 +467,11 @@
    },
    "population": 101489,
    "area": 442,
+   "borders": [],
+   "latlng": [
+    17.05,
+    -61.8
+   ],
    "flagKey": "9a00b2983f8b",
    "difficulty": 5
   },
@@ -411,6 +505,11 @@
    },
    "population": 27614411,
    "area": 7692024,
+   "borders": [],
+   "latlng": [
+    -27,
+    133
+   ],
    "flagKey": "4be85acd7f9b",
    "difficulty": 1
   },
@@ -444,6 +543,20 @@
    },
    "population": 8979894,
    "area": 83871,
+   "borders": [
+    "CHE",
+    "CZE",
+    "DEU",
+    "HUN",
+    "ITA",
+    "LIE",
+    "SVK",
+    "SVN"
+   ],
+   "latlng": [
+    47.33333333,
+    13.33333333
+   ],
    "flagKey": "67f8101809ea",
    "difficulty": 1
   },
@@ -477,6 +590,17 @@
    },
    "population": 10180770,
    "area": 86600,
+   "borders": [
+    "ARM",
+    "GEO",
+    "IRN",
+    "RUS",
+    "TUR"
+   ],
+   "latlng": [
+    40.5,
+    47.5
+   ],
    "flagKey": "c7745a1ea9b3",
    "difficulty": 1
   },
@@ -510,6 +634,15 @@
    },
    "population": 13689450,
    "area": 27834,
+   "borders": [
+    "COD",
+    "RWA",
+    "TZA"
+   ],
+   "latlng": [
+    -3.5,
+    30
+   ],
    "flagKey": "b40dd9f623d2",
    "difficulty": 4
   },
@@ -543,6 +676,16 @@
    },
    "population": 11825551,
    "area": 30528,
+   "borders": [
+    "DEU",
+    "FRA",
+    "LUX",
+    "NLD"
+   ],
+   "latlng": [
+    50.83333333,
+    4
+   ],
    "flagKey": "dbcc0c7d4ccc",
    "difficulty": 1
   },
@@ -583,6 +726,16 @@
    },
    "population": 14111034,
    "area": 112622,
+   "borders": [
+    "BFA",
+    "NER",
+    "NGA",
+    "TGO"
+   ],
+   "latlng": [
+    9.5,
+    2.25
+   ],
    "flagKey": "532fc5c2b1b3",
    "difficulty": 4
   },
@@ -630,6 +783,11 @@
    },
    "population": 29418,
    "area": 328,
+   "borders": [],
+   "latlng": [
+    12.18,
+    -68.25
+   ],
    "sovereignId": "NLD",
    "flagKey": "c13951090030",
    "difficulty": 5
@@ -660,6 +818,18 @@
    },
    "population": 23025776,
    "area": 272967,
+   "borders": [
+    "BEN",
+    "CIV",
+    "GHA",
+    "MLI",
+    "NER",
+    "TGO"
+   ],
+   "latlng": [
+    13,
+    -2
+   ],
    "flagKey": "306c3cdf28bf",
    "difficulty": 4
   },
@@ -693,6 +863,14 @@
    },
    "population": 171466990,
    "area": 147570,
+   "borders": [
+    "IND",
+    "MMR"
+   ],
+   "latlng": [
+    24,
+    90
+   ],
    "flagKey": "dc82a21468c9",
    "difficulty": 2
   },
@@ -726,6 +904,17 @@
    },
    "population": 6423207,
    "area": 110879,
+   "borders": [
+    "GRC",
+    "MKD",
+    "ROU",
+    "SRB",
+    "TUR"
+   ],
+   "latlng": [
+    43,
+    25
+   ],
    "flagKey": "1cb0414d6357",
    "difficulty": 2
   },
@@ -759,6 +948,11 @@
    },
    "population": 1569666,
    "area": 765,
+   "borders": [],
+   "latlng": [
+    26,
+    50.55
+   ],
    "flagKey": "b9719221baeb",
    "difficulty": 4
   },
@@ -792,6 +986,11 @@
    },
    "population": 399440,
    "area": 13943,
+   "borders": [],
+   "latlng": [
+    24.25,
+    -76
+   ],
    "flagKey": "06f34affd958",
    "difficulty": 5
   },
@@ -823,6 +1022,15 @@
    },
    "population": 3816459,
    "area": 51209,
+   "borders": [
+    "HRV",
+    "MNE",
+    "SRB"
+   ],
+   "latlng": [
+    44,
+    18
+   ],
    "flagKey": "7affc08691b0",
    "difficulty": 2
   },
@@ -856,6 +1064,11 @@
    },
    "population": 10124,
    "area": 21,
+   "borders": [],
+   "latlng": [
+    18.5,
+    -63.41666666
+   ],
    "sovereignId": "FRA",
    "flagKey": "94896f351156",
    "difficulty": 5
@@ -890,6 +1103,17 @@
    },
    "population": 9056080,
    "area": 207600,
+   "borders": [
+    "LTU",
+    "LVA",
+    "POL",
+    "RUS",
+    "UKR"
+   ],
+   "latlng": [
+    53,
+    28
+   ],
    "flagKey": "6e2fa5499bbc",
    "difficulty": 2
   },
@@ -919,6 +1143,14 @@
    },
    "population": 411106,
    "area": 22966,
+   "borders": [
+    "GTM",
+    "MEX"
+   ],
+   "latlng": [
+    17.25,
+    -88.75
+   ],
    "flagKey": "f6954dc1ea51",
    "difficulty": 5
   },
@@ -948,6 +1180,11 @@
    },
    "population": 65636,
    "area": 54,
+   "borders": [],
+   "latlng": [
+    32.33333333,
+    -64.75
+   ],
    "sovereignId": "GBR",
    "flagKey": "2608a05b6ccf",
    "difficulty": 2
@@ -989,6 +1226,17 @@
    },
    "population": 12244159,
    "area": 1098581,
+   "borders": [
+    "ARG",
+    "BRA",
+    "CHL",
+    "PER",
+    "PRY"
+   ],
+   "latlng": [
+    -17,
+    -65
+   ],
    "flagKey": "1e9314dcb979",
    "difficulty": 3
   },
@@ -1022,6 +1270,22 @@
    },
    "population": 214211951,
    "area": 8515767,
+   "borders": [
+    "ARG",
+    "BOL",
+    "COL",
+    "GUF",
+    "GUY",
+    "PER",
+    "PRY",
+    "SUR",
+    "URY",
+    "VEN"
+   ],
+   "latlng": [
+    -10,
+    -55
+   ],
    "flagKey": "2dc14bebac01",
    "difficulty": 1
   },
@@ -1051,6 +1315,11 @@
    },
    "population": 303431,
    "area": 430,
+   "borders": [],
+   "latlng": [
+    13.16666666,
+    -59.53333333
+   ],
    "flagKey": "18edea92b6f9",
    "difficulty": 5
   },
@@ -1086,6 +1355,13 @@
    },
    "population": 458949,
    "area": 5765,
+   "borders": [
+    "MYS"
+   ],
+   "latlng": [
+    4.5,
+    114.66666666
+   ],
    "flagKey": "eb55d7a880a1",
    "difficulty": 4
   },
@@ -1119,6 +1395,14 @@
    },
    "population": 787424,
    "area": 38394,
+   "borders": [
+    "CHN",
+    "IND"
+   ],
+   "latlng": [
+    27.5,
+    90.5
+   ],
    "flagKey": "ef9e51ad73a3",
    "difficulty": 4
   },
@@ -1152,6 +1436,16 @@
    },
    "population": 2480244,
    "area": 582000,
+   "borders": [
+    "NAM",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+   ],
+   "latlng": [
+    -22,
+    24
+   ],
    "flagKey": "043e430965e6",
    "difficulty": 3
   },
@@ -1181,6 +1475,18 @@
    },
    "population": 5152421,
    "area": 622984,
+   "borders": [
+    "CMR",
+    "COD",
+    "COG",
+    "SDN",
+    "SSD",
+    "TCD"
+   ],
+   "latlng": [
+    7,
+    21
+   ],
    "flagKey": "0dfb5f174353",
    "difficulty": 4
   },
@@ -1210,6 +1516,13 @@
    },
    "population": 36991981,
    "area": 9984670,
+   "borders": [
+    "USA"
+   ],
+   "latlng": [
+    60,
+    -95
+   ],
    "flagKey": "b6e3309c437f",
    "difficulty": 1
   },
@@ -1243,6 +1556,11 @@
    },
    "population": 602,
    "area": 14,
+   "borders": [],
+   "latlng": [
+    -12.5,
+    96.83333333
+   ],
    "sovereignId": "AUS",
    "flagKey": "a6197a1540d5",
    "difficulty": 5
@@ -1277,6 +1595,17 @@
    },
    "population": 9104063,
    "area": 41284,
+   "borders": [
+    "AUT",
+    "DEU",
+    "FRA",
+    "ITA",
+    "LIE"
+   ],
+   "latlng": [
+    47,
+    8
+   ],
    "flagKey": "5215a6b3b32d",
    "difficulty": 1
   },
@@ -1310,6 +1639,15 @@
    },
    "population": 19458000,
    "area": 756102,
+   "borders": [
+    "ARG",
+    "BOL",
+    "PER"
+   ],
+   "latlng": [
+    -30,
+    -71
+   ],
    "flagKey": "189b9a3cb4f4",
    "difficulty": 1
   },
@@ -1343,6 +1681,28 @@
    },
    "population": 1404890000,
    "area": 9706961,
+   "borders": [
+    "AFG",
+    "BTN",
+    "HKG",
+    "IND",
+    "KAZ",
+    "KGZ",
+    "LAO",
+    "MAC",
+    "MMR",
+    "MNG",
+    "NPL",
+    "PAK",
+    "PRK",
+    "RUS",
+    "TJK",
+    "VNM"
+   ],
+   "latlng": [
+    35,
+    105
+   ],
    "flagKey": "7b9ea4ddfb33",
    "difficulty": 1
   },
@@ -1378,6 +1738,17 @@
    },
    "population": 31165654,
    "area": 322463,
+   "borders": [
+    "BFA",
+    "GHA",
+    "GIN",
+    "LBR",
+    "MLI"
+   ],
+   "latlng": [
+    8,
+    -5
+   ],
    "flagKey": "1dca5e90db2d",
    "difficulty": 3
   },
@@ -1411,6 +1782,18 @@
    },
    "population": 28372687,
    "area": 475442,
+   "borders": [
+    "CAF",
+    "COG",
+    "GAB",
+    "GNQ",
+    "NGA",
+    "TCD"
+   ],
+   "latlng": [
+    6,
+    12
+   ],
    "flagKey": "0aa3e1279f96",
    "difficulty": 3
   },
@@ -1447,6 +1830,21 @@
    },
    "population": 105789731,
    "area": 2344858,
+   "borders": [
+    "AGO",
+    "BDI",
+    "CAF",
+    "COG",
+    "RWA",
+    "SSD",
+    "TZA",
+    "UGA",
+    "ZMB"
+   ],
+   "latlng": [
+    0,
+    25
+   ],
    "flagKey": "6448c973af3d",
    "difficulty": 2
   },
@@ -1481,6 +1879,17 @@
    },
    "population": 6142180,
    "area": 342000,
+   "borders": [
+    "AGO",
+    "CAF",
+    "CMR",
+    "COD",
+    "GAB"
+   ],
+   "latlng": [
+    -1,
+    15
+   ],
    "flagKey": "ea34c5bae75b",
    "difficulty": 4
   },
@@ -1510,6 +1919,11 @@
    },
    "population": 14222,
    "area": 236,
+   "borders": [],
+   "latlng": [
+    -21.23333333,
+    -159.76666666
+   ],
    "sovereignId": "NZL",
    "flagKey": "fc42238ea0b3",
    "difficulty": 2
@@ -1544,6 +1958,17 @@
    },
    "population": 52321152,
    "area": 1141748,
+   "borders": [
+    "BRA",
+    "ECU",
+    "PAN",
+    "PER",
+    "VEN"
+   ],
+   "latlng": [
+    4,
+    -72
+   ],
    "flagKey": "79bd09603962",
    "difficulty": 1
   },
@@ -1577,6 +2002,11 @@
    },
    "population": 902348,
    "area": 1862,
+   "borders": [],
+   "latlng": [
+    -12.16666666,
+    44.25
+   ],
    "flagKey": "8cdcd08694e8",
    "difficulty": 5
   },
@@ -1610,6 +2040,11 @@
    },
    "population": 555988,
    "area": 4033,
+   "borders": [],
+   "latlng": [
+    16,
+    -24
+   ],
    "flagKey": "fc38337c9c2a",
    "difficulty": 4
   },
@@ -1643,6 +2078,14 @@
    },
    "population": 5265575,
    "area": 51100,
+   "borders": [
+    "NIC",
+    "PAN"
+   ],
+   "latlng": [
+    10,
+    -84
+   ],
    "flagKey": "3dba386b6857",
    "difficulty": 4
   },
@@ -1676,6 +2119,11 @@
    },
    "population": 10985974,
    "area": 109884,
+   "borders": [],
+   "latlng": [
+    21.5,
+    -80
+   ],
    "flagKey": "a76029127dec",
    "difficulty": 3
   },
@@ -1709,6 +2157,11 @@
    },
    "population": 152849,
    "area": 444,
+   "borders": [],
+   "latlng": [
+    12.116667,
+    -68.933333
+   ],
    "sovereignId": "NLD",
    "flagKey": "075e857459e7",
    "difficulty": 3
@@ -1743,6 +2196,11 @@
    },
    "population": 1692,
    "area": 135,
+   "borders": [],
+   "latlng": [
+    -10.5,
+    105.66666666
+   ],
    "sovereignId": "AUS",
    "flagKey": "f67cb6f46246",
    "difficulty": 4
@@ -1773,6 +2231,11 @@
    },
    "population": 88833,
    "area": 264,
+   "borders": [],
+   "latlng": [
+    19.5,
+    -80.5
+   ],
    "sovereignId": "GBR",
    "flagKey": "eb27a5098f62",
    "difficulty": 3
@@ -1807,6 +2270,11 @@
    },
    "population": 1344976,
    "area": 9251,
+   "borders": [],
+   "latlng": [
+    35,
+    33
+   ],
    "flagKey": "4d518caa8420",
    "difficulty": 3
   },
@@ -1840,6 +2308,16 @@
    },
    "population": 10909500,
    "area": 78865,
+   "borders": [
+    "AUT",
+    "DEU",
+    "POL",
+    "SVK"
+   ],
+   "latlng": [
+    49.75,
+    15.5
+   ],
    "flagKey": "420d9213950e",
    "difficulty": 2
   },
@@ -1873,6 +2351,21 @@
    },
    "population": 83467117,
    "area": 357114,
+   "borders": [
+    "AUT",
+    "BEL",
+    "CHE",
+    "CZE",
+    "DNK",
+    "FRA",
+    "LUX",
+    "NLD",
+    "POL"
+   ],
+   "latlng": [
+    51,
+    9
+   ],
    "flagKey": "4009b8c35200",
    "difficulty": 1
   },
@@ -1906,6 +2399,15 @@
    },
    "population": 1152944,
    "area": 23200,
+   "borders": [
+    "ERI",
+    "ETH",
+    "SOM"
+   ],
+   "latlng": [
+    11.5,
+    43
+   ],
    "flagKey": "47305cd32531",
    "difficulty": 4
   },
@@ -1939,6 +2441,11 @@
    },
    "population": 74656,
    "area": 751,
+   "borders": [],
+   "latlng": [
+    15.41666666,
+    -61.33333333
+   ],
    "flagKey": "6c4394817e44",
    "difficulty": 5
   },
@@ -1972,6 +2479,13 @@
    },
    "population": 5822863,
    "area": 43094,
+   "borders": [
+    "DEU"
+   ],
+   "latlng": [
+    56,
+    10
+   ],
    "flagKey": "0174479a8708",
    "difficulty": 1
   },
@@ -2001,6 +2515,13 @@
    },
    "population": 10760028,
    "area": 48671,
+   "borders": [
+    "HTI"
+   ],
+   "latlng": [
+    19,
+    -70.66666666
+   ],
    "flagKey": "233429ed4859",
    "difficulty": 5
   },
@@ -2034,6 +2555,18 @@
    },
    "population": 46164219,
    "area": 2381741,
+   "borders": [
+    "LBY",
+    "MAR",
+    "MLI",
+    "MRT",
+    "NER",
+    "TUN"
+   ],
+   "latlng": [
+    28,
+    3
+   ],
    "flagKey": "51cacfe917cf",
    "difficulty": 1
   },
@@ -2067,6 +2600,14 @@
    },
    "population": 16938986,
    "area": 276841,
+   "borders": [
+    "COL",
+    "PER"
+   ],
+   "latlng": [
+    -2,
+    -77.5
+   ],
    "flagKey": "df2ed5e87954",
    "difficulty": 3
   },
@@ -2100,6 +2641,16 @@
    },
    "population": 114535772,
    "area": 1002450,
+   "borders": [
+    "ISR",
+    "LBY",
+    "PSE",
+    "SDN"
+   ],
+   "latlng": [
+    27,
+    30
+   ],
    "flagKey": "1c85dcf27bd2",
    "difficulty": 1
   },
@@ -2133,6 +2684,15 @@
    },
    "population": 3497000,
    "area": 117600,
+   "borders": [
+    "DJI",
+    "ETH",
+    "SDN"
+   ],
+   "latlng": [
+    15,
+    39
+   ],
    "flagKey": "4d7d094b8a25",
    "difficulty": 4
   },
@@ -2166,6 +2726,17 @@
    },
    "population": 48592909,
    "area": 505992,
+   "borders": [
+    "AND",
+    "FRA",
+    "GIB",
+    "MAR",
+    "PRT"
+   ],
+   "latlng": [
+    40,
+    -4
+   ],
    "flagKey": "c1ad1c4c75ef",
    "difficulty": 1
   },
@@ -2199,6 +2770,14 @@
    },
    "population": 1369995,
    "area": 45227,
+   "borders": [
+    "LVA",
+    "RUS"
+   ],
+   "latlng": [
+    59,
+    26
+   ],
    "flagKey": "6e83942be902",
    "difficulty": 2
   },
@@ -2232,6 +2811,18 @@
    },
    "population": 128691692,
    "area": 1104300,
+   "borders": [
+    "DJI",
+    "ERI",
+    "KEN",
+    "SDN",
+    "SOM",
+    "SSD"
+   ],
+   "latlng": [
+    8,
+    38
+   ],
    "flagKey": "b0377145ba2f",
    "difficulty": 2
   },
@@ -2265,6 +2856,15 @@
    },
    "population": 5652881,
    "area": 338424,
+   "borders": [
+    "NOR",
+    "RUS",
+    "SWE"
+   ],
+   "latlng": [
+    64,
+    26
+   ],
    "flagKey": "37e30df2f43c",
    "difficulty": 1
   },
@@ -2298,6 +2898,11 @@
    },
    "population": 926276,
    "area": 18272,
+   "borders": [],
+   "latlng": [
+    -18,
+    175
+   ],
    "flagKey": "0f49ab31c706",
    "difficulty": 5
   },
@@ -2329,6 +2934,11 @@
    },
    "population": 3662,
    "area": 12173,
+   "borders": [],
+   "latlng": [
+    -51.75,
+    -59
+   ],
    "sovereignId": "GBR",
    "flagKey": "e231150b3e4d",
    "difficulty": 1
@@ -2363,6 +2973,20 @@
    },
    "population": 68605616,
    "area": 551695,
+   "borders": [
+    "AND",
+    "BEL",
+    "CHE",
+    "DEU",
+    "ESP",
+    "ITA",
+    "LUX",
+    "MCO"
+   ],
+   "latlng": [
+    46,
+    2
+   ],
    "flagKey": "94896f351156",
    "difficulty": 1
   },
@@ -2394,6 +3018,11 @@
    },
    "population": 54149,
    "area": 1393,
+   "borders": [],
+   "latlng": [
+    62,
+    -7
+   ],
    "sovereignId": "DNK",
    "flagKey": "1688ae034812",
    "difficulty": 1
@@ -2428,6 +3057,11 @@
    },
    "population": 75817,
    "area": 702,
+   "borders": [],
+   "latlng": [
+    6.91666666,
+    158.25
+   ],
    "flagKey": "e1b68116231d",
    "difficulty": 5
   },
@@ -2461,6 +3095,15 @@
    },
    "population": 2025137,
    "area": 267668,
+   "borders": [
+    "CMR",
+    "COG",
+    "GNQ"
+   ],
+   "latlng": [
+    -1,
+    11.75
+   ],
    "flagKey": "f1bfb86c5340",
    "difficulty": 4
   },
@@ -2500,6 +3143,13 @@
    },
    "population": 67326569,
    "area": 242900,
+   "borders": [
+    "IRL"
+   ],
+   "latlng": [
+    54,
+    -2
+   ],
    "flagKey": "7c94282a3033",
    "difficulty": 1
   },
@@ -2529,6 +3179,16 @@
    },
    "population": 3929581,
    "area": 69700,
+   "borders": [
+    "ARM",
+    "AZE",
+    "RUS",
+    "TUR"
+   ],
+   "latlng": [
+    42,
+    43.5
+   ],
    "flagKey": "ec2c2f1c1e77",
    "difficulty": 2
   },
@@ -2562,6 +3222,11 @@
    },
    "population": 67787,
    "area": 78,
+   "borders": [],
+   "latlng": [
+    49.46666666,
+    -2.58333333
+   ],
    "sovereignId": "GBR",
    "flagKey": "dcdfcb77f904",
    "difficulty": 5
@@ -2596,6 +3261,15 @@
    },
    "population": 32833031,
    "area": 238533,
+   "borders": [
+    "BFA",
+    "CIV",
+    "TGO"
+   ],
+   "latlng": [
+    8,
+    -2
+   ],
    "flagKey": "41782cadb99d",
    "difficulty": 3
   },
@@ -2625,6 +3299,13 @@
    },
    "population": 34003,
    "area": 6,
+   "borders": [
+    "ESP"
+   ],
+   "latlng": [
+    36.13333333,
+    -5.35
+   ],
    "sovereignId": "GBR",
    "flagKey": "dd2ef9edac89",
    "difficulty": 1
@@ -2659,6 +3340,18 @@
    },
    "population": 17521167,
    "area": 245857,
+   "borders": [
+    "CIV",
+    "GNB",
+    "LBR",
+    "MLI",
+    "SEN",
+    "SLE"
+   ],
+   "latlng": [
+    11,
+    -10
+   ],
    "flagKey": "861b9596a4bf",
    "difficulty": 4
   },
@@ -2690,6 +3383,11 @@
    },
    "population": 384160,
    "area": 1628,
+   "borders": [],
+   "latlng": [
+    16.25,
+    -61.583333
+   ],
    "sovereignId": "FRA",
    "flagKey": "94896f351156",
    "difficulty": 2
@@ -2724,6 +3422,13 @@
    },
    "population": 2639916,
    "area": 10689,
+   "borders": [
+    "SEN"
+   ],
+   "latlng": [
+    13.46666666,
+    -16.56666666
+   ],
    "flagKey": "1390499d1cb8",
    "difficulty": 4
   },
@@ -2757,6 +3462,14 @@
    },
    "population": 1861283,
    "area": 36125,
+   "borders": [
+    "GIN",
+    "SEN"
+   ],
+   "latlng": [
+    12,
+    -15
+   ],
    "flagKey": "915a4c71a251",
    "difficulty": 4
   },
@@ -2790,6 +3503,14 @@
    },
    "population": 1847549,
    "area": 28051,
+   "borders": [
+    "CMR",
+    "GAB"
+   ],
+   "latlng": [
+    2,
+    10
+   ],
    "flagKey": "c860a664c363",
    "difficulty": 5
   },
@@ -2823,6 +3544,16 @@
    },
    "population": 10482487,
    "area": 131990,
+   "borders": [
+    "ALB",
+    "BGR",
+    "MKD",
+    "TUR"
+   ],
+   "latlng": [
+    39,
+    22
+   ],
    "flagKey": "5dff14e88001",
    "difficulty": 1
   },
@@ -2852,6 +3583,11 @@
    },
    "population": 114299,
    "area": 344,
+   "borders": [],
+   "latlng": [
+    12.11666666,
+    -61.66666666
+   ],
    "flagKey": "5dbf8a08241b",
    "difficulty": 5
   },
@@ -2881,6 +3617,11 @@
    },
    "population": 56609,
    "area": 2166086,
+   "borders": [],
+   "latlng": [
+    72,
+    -40
+   ],
    "sovereignId": "DNK",
    "flagKey": "3d728c500796",
    "difficulty": 1
@@ -2915,6 +3656,16 @@
    },
    "population": 17263239,
    "area": 108889,
+   "borders": [
+    "BLZ",
+    "HND",
+    "MEX",
+    "SLV"
+   ],
+   "latlng": [
+    15.5,
+    -90.25
+   ],
    "flagKey": "5d33ad048306",
    "difficulty": 5
   },
@@ -2948,6 +3699,14 @@
    },
    "population": 293996,
    "area": 83534,
+   "borders": [
+    "BRA",
+    "SUR"
+   ],
+   "latlng": [
+    4,
+    -53
+   ],
    "sovereignId": "FRA",
    "flagKey": "94896f351156",
    "difficulty": 1
@@ -2978,6 +3737,11 @@
    },
    "population": 153836,
    "area": 549,
+   "borders": [],
+   "latlng": [
+    13.46666666,
+    144.78333333
+   ],
    "sovereignId": "USA",
    "flagKey": "2ff327ddacab",
    "difficulty": 2
@@ -3012,6 +3776,15 @@
    },
    "population": 878674,
    "area": 214969,
+   "borders": [
+    "BRA",
+    "SUR",
+    "VEN"
+   ],
+   "latlng": [
+    5,
+    -59
+   ],
    "flagKey": "b4c2b0f1d5bb",
    "difficulty": 5
   },
@@ -3045,6 +3818,13 @@
    },
    "population": 7413070,
    "area": 1104,
+   "borders": [
+    "CHN"
+   ],
+   "latlng": [
+    22.267,
+    114.188
+   ],
    "sovereignId": "CHN",
    "flagKey": "459819cd9f85",
    "difficulty": 1
@@ -3079,6 +3859,15 @@
    },
    "population": 8303771,
    "area": 112492,
+   "borders": [
+    "GTM",
+    "NIC",
+    "SLV"
+   ],
+   "latlng": [
+    15,
+    -86.5
+   ],
    "flagKey": "4d23e3e35d23",
    "difficulty": 4
   },
@@ -3112,6 +3901,17 @@
    },
    "population": 3871833,
    "area": 56594,
+   "borders": [
+    "BIH",
+    "HUN",
+    "MNE",
+    "SRB",
+    "SVN"
+   ],
+   "latlng": [
+    45.16666666,
+    15.5
+   ],
    "flagKey": "3e2fc5608ab9",
    "difficulty": 2
   },
@@ -3145,6 +3945,13 @@
    },
    "population": 10981229,
    "area": 27750,
+   "borders": [
+    "DOM"
+   ],
+   "latlng": [
+    19,
+    -72.41666666
+   ],
    "flagKey": "e82d53d4a342",
    "difficulty": 4
   },
@@ -3174,6 +3981,19 @@
    },
    "population": 9603634,
    "area": 93028,
+   "borders": [
+    "AUT",
+    "HRV",
+    "ROU",
+    "SRB",
+    "SVK",
+    "SVN",
+    "UKR"
+   ],
+   "latlng": [
+    47,
+    20
+   ],
    "flagKey": "b65be07e0ed4",
    "difficulty": 2
   },
@@ -3207,6 +4027,15 @@
    },
    "population": 275439000,
    "area": 1904569,
+   "borders": [
+    "MYS",
+    "PNG",
+    "TLS"
+   ],
+   "latlng": [
+    -5,
+    120
+   ],
    "flagKey": "93266a954435",
    "difficulty": 1
   },
@@ -3236,6 +4065,11 @@
    },
    "population": 84523,
    "area": 572,
+   "borders": [],
+   "latlng": [
+    54.25,
+    -4.5
+   ],
    "sovereignId": "GBR",
    "flagKey": "fc5526b580bb",
    "difficulty": 3
@@ -3270,6 +4104,18 @@
    },
    "population": 1326093247,
    "area": 3287590,
+   "borders": [
+    "BGD",
+    "BTN",
+    "CHN",
+    "MMR",
+    "NPL",
+    "PAK"
+   ],
+   "latlng": [
+    20,
+    77
+   ],
    "flagKey": "41fde26069ff",
    "difficulty": 1
   },
@@ -3303,6 +4149,13 @@
    },
    "population": 5149139,
    "area": 70273,
+   "borders": [
+    "GBR"
+   ],
+   "latlng": [
+    53,
+    -8
+   ],
    "flagKey": "9c7c685e3da3",
    "difficulty": 2
   },
@@ -3336,6 +4189,19 @@
    },
    "population": 92417700,
    "area": 1648195,
+   "borders": [
+    "AFG",
+    "ARM",
+    "AZE",
+    "IRQ",
+    "PAK",
+    "TKM",
+    "TUR"
+   ],
+   "latlng": [
+    32,
+    53
+   ],
    "flagKey": "79605a87cda2",
    "difficulty": 1
   },
@@ -3369,6 +4235,18 @@
    },
    "population": 38274618,
    "area": 438317,
+   "borders": [
+    "IRN",
+    "JOR",
+    "KWT",
+    "SAU",
+    "SYR",
+    "TUR"
+   ],
+   "latlng": [
+    33,
+    44
+   ],
    "flagKey": "6e629838660c",
    "difficulty": 2
   },
@@ -3398,6 +4276,11 @@
    },
    "population": 364260,
    "area": 103000,
+   "borders": [],
+   "latlng": [
+    65,
+    -18
+   ],
    "flagKey": "1218642f50a4",
    "difficulty": 2
   },
@@ -3431,6 +4314,17 @@
    },
    "population": 9840000,
    "area": 20770,
+   "borders": [
+    "EGY",
+    "JOR",
+    "LBN",
+    "PSE",
+    "SYR"
+   ],
+   "latlng": [
+    31.47,
+    35.13
+   ],
    "flagKey": "60162228846c",
    "difficulty": 1
   },
@@ -3464,6 +4358,18 @@
    },
    "population": 58850717,
    "area": 301336,
+   "borders": [
+    "AUT",
+    "CHE",
+    "FRA",
+    "SMR",
+    "SVN",
+    "VAT"
+   ],
+   "latlng": [
+    42.83333333,
+    12.83333333
+   ],
    "flagKey": "575d797dba99",
    "difficulty": 1
   },
@@ -3493,6 +4399,11 @@
    },
    "population": 2697983,
    "area": 10991,
+   "borders": [],
+   "latlng": [
+    18.25,
+    -77.5
+   ],
    "flagKey": "7185c25fabcc",
    "difficulty": 5
   },
@@ -3526,6 +4437,11 @@
    },
    "population": 103267,
    "area": 116,
+   "borders": [],
+   "latlng": [
+    49.25,
+    -2.16666666
+   ],
    "sovereignId": "GBR",
    "flagKey": "7ad8b891c0c8",
    "difficulty": 5
@@ -3560,6 +4476,17 @@
    },
    "population": 10428241,
    "area": 89342,
+   "borders": [
+    "IRQ",
+    "ISR",
+    "PSE",
+    "SAU",
+    "SYR"
+   ],
+   "latlng": [
+    31,
+    36
+   ],
    "flagKey": "425a2c9d8c52",
    "difficulty": 3
   },
@@ -3589,6 +4516,11 @@
    },
    "population": 123802000,
    "area": 377930,
+   "borders": [],
+   "latlng": [
+    36,
+    138
+   ],
    "flagKey": "c5c1c5baf7cb",
    "difficulty": 1
   },
@@ -3622,6 +4554,17 @@
    },
    "population": 20139914,
    "area": 2724900,
+   "borders": [
+    "CHN",
+    "KGZ",
+    "RUS",
+    "TKM",
+    "UZB"
+   ],
+   "latlng": [
+    48,
+    68
+   ],
    "flagKey": "d3efe0bf1d83",
    "difficulty": 2
   },
@@ -3655,6 +4598,17 @@
    },
    "population": 48468138,
    "area": 580367,
+   "borders": [
+    "ETH",
+    "SOM",
+    "SSD",
+    "TZA",
+    "UGA"
+   ],
+   "latlng": [
+    1,
+    38
+   ],
    "flagKey": "3d642df111e9",
    "difficulty": 2
   },
@@ -3686,6 +4640,16 @@
    },
    "population": 7281800,
    "area": 199951,
+   "borders": [
+    "CHN",
+    "KAZ",
+    "TJK",
+    "UZB"
+   ],
+   "latlng": [
+    41,
+    75
+   ],
    "flagKey": "b77a57d77f9a",
    "difficulty": 3
   },
@@ -3719,6 +4683,15 @@
    },
    "population": 17423880,
    "area": 181035,
+   "borders": [
+    "LAO",
+    "THA",
+    "VNM"
+   ],
+   "latlng": [
+    13,
+    105
+   ],
    "flagKey": "6f21d9cecc83",
    "difficulty": 3
   },
@@ -3752,6 +4725,11 @@
    },
    "population": 134518,
    "area": 811,
+   "borders": [],
+   "latlng": [
+    1.41666666,
+    173
+   ],
    "flagKey": "9a067cb796df",
    "difficulty": 5
   },
@@ -3785,6 +4763,11 @@
    },
    "population": 46922,
    "area": 261,
+   "borders": [],
+   "latlng": [
+    17.33333333,
+    -62.75
+   ],
    "flagKey": "218fa3b70756",
    "difficulty": 5
   },
@@ -3818,6 +4801,13 @@
    },
    "population": 51466201,
    "area": 100210,
+   "borders": [
+    "PRK"
+   ],
+   "latlng": [
+    37,
+    127.5
+   ],
    "flagKey": "a7dafdef735d",
    "difficulty": 2
   },
@@ -3851,6 +4841,14 @@
    },
    "population": 4464000,
    "area": 17818,
+   "borders": [
+    "IRQ",
+    "SAU"
+   ],
+   "latlng": [
+    29.5,
+    45.75
+   ],
    "flagKey": "b4f6f44bcb28",
    "difficulty": 4
   },
@@ -3884,6 +4882,17 @@
    },
    "population": 6858160,
    "area": 236800,
+   "borders": [
+    "CHN",
+    "KHM",
+    "MMR",
+    "THA",
+    "VNM"
+   ],
+   "latlng": [
+    18,
+    105
+   ],
    "flagKey": "4c5cbd68c0c8",
    "difficulty": 3
   },
@@ -3917,6 +4926,14 @@
    },
    "population": 6100075,
    "area": 10452,
+   "borders": [
+    "ISR",
+    "SYR"
+   ],
+   "latlng": [
+    33.83333333,
+    35.83333333
+   ],
    "flagKey": "24cbb2879839",
    "difficulty": 3
   },
@@ -3950,6 +4967,15 @@
    },
    "population": 5214030,
    "area": 111369,
+   "borders": [
+    "CIV",
+    "GIN",
+    "SLE"
+   ],
+   "latlng": [
+    6.5,
+    -9.5
+   ],
    "flagKey": "6ebffac2a88b",
    "difficulty": 4
   },
@@ -3983,6 +5009,18 @@
    },
    "population": 7381023,
    "area": 1759540,
+   "borders": [
+    "DZA",
+    "EGY",
+    "NER",
+    "SDN",
+    "TCD",
+    "TUN"
+   ],
+   "latlng": [
+    25,
+    17
+   ],
    "flagKey": "fe8fd605d0bc",
    "difficulty": 2
   },
@@ -4012,6 +5050,11 @@
    },
    "population": 167591,
    "area": 616,
+   "borders": [],
+   "latlng": [
+    13.88333333,
+    -60.96666666
+   ],
    "flagKey": "dd43069581a1",
    "difficulty": 5
   },
@@ -4045,6 +5088,14 @@
    },
    "population": 37922,
    "area": 160,
+   "borders": [
+    "AUT",
+    "CHE"
+   ],
+   "latlng": [
+    47.26666666,
+    9.53333333
+   ],
    "flagKey": "bae4a496310b",
    "difficulty": 3
   },
@@ -4085,6 +5136,11 @@
    },
    "population": 21444000,
    "area": 65610,
+   "borders": [],
+   "latlng": [
+    7,
+    81
+   ],
    "flagKey": "6edef692776e",
    "difficulty": 4
   },
@@ -4118,6 +5174,13 @@
    },
    "population": 2007201,
    "area": 30355,
+   "borders": [
+    "ZAF"
+   ],
+   "latlng": [
+    -29.5,
+    28.5
+   ],
    "flagKey": "8e834eff25bf",
    "difficulty": 5
   },
@@ -4151,6 +5214,16 @@
    },
    "population": 2860002,
    "area": 65300,
+   "borders": [
+    "BLR",
+    "LVA",
+    "POL",
+    "RUS"
+   ],
+   "latlng": [
+    56,
+    24
+   ],
    "flagKey": "19c8be6cb20e",
    "difficulty": 2
   },
@@ -4184,6 +5257,15 @@
    },
    "population": 690959,
    "area": 2586,
+   "borders": [
+    "BEL",
+    "DEU",
+    "FRA"
+   ],
+   "latlng": [
+    49.75,
+    6.16666666
+   ],
    "flagKey": "f98ddcc01544",
    "difficulty": 2
   },
@@ -4217,6 +5299,16 @@
    },
    "population": 1845096,
    "area": 64559,
+   "borders": [
+    "BLR",
+    "EST",
+    "LTU",
+    "RUS"
+   ],
+   "latlng": [
+    57,
+    25
+   ],
    "flagKey": "997529ddf62b",
    "difficulty": 2
   },
@@ -4250,6 +5342,13 @@
    },
    "population": 682100,
    "area": 30,
+   "borders": [
+    "CHN"
+   ],
+   "latlng": [
+    22.16666666,
+    113.55
+   ],
    "sovereignId": "CHN",
    "flagKey": "c6d9904ecdec",
    "difficulty": 1
@@ -4280,6 +5379,13 @@
    },
    "population": 32358,
    "area": 53,
+   "borders": [
+    "SXM"
+   ],
+   "latlng": [
+    18.08333333,
+    -63.95
+   ],
    "sovereignId": "FRA",
    "flagKey": "94896f351156",
    "difficulty": 5
@@ -4314,6 +5420,14 @@
    },
    "population": 36828330,
    "area": 446550,
+   "borders": [
+    "DZA",
+    "ESP"
+   ],
+   "latlng": [
+    32,
+    -5
+   ],
    "flagKey": "7ccba87ca203",
    "difficulty": 2
   },
@@ -4347,6 +5461,13 @@
    },
    "population": 38857,
    "area": 2.02,
+   "borders": [
+    "FRA"
+   ],
+   "latlng": [
+    43.73333333,
+    7.4
+   ],
    "flagKey": "93266a954435",
    "difficulty": 3
   },
@@ -4380,6 +5501,14 @@
    },
    "population": 2409207,
    "area": 33846,
+   "borders": [
+    "ROU",
+    "UKR"
+   ],
+   "latlng": [
+    47,
+    29
+   ],
    "flagKey": "1e604f12bf9b",
    "difficulty": 3
   },
@@ -4413,6 +5542,11 @@
    },
    "population": 31964956,
    "area": 587041,
+   "borders": [],
+   "latlng": [
+    -20,
+    47
+   ],
    "flagKey": "ac3fcc6a70c8",
    "difficulty": 3
   },
@@ -4446,6 +5580,11 @@
    },
    "population": 436330,
    "area": 300,
+   "borders": [],
+   "latlng": [
+    3.25,
+    73
+   ],
    "flagKey": "e3b966875bf3",
    "difficulty": 4
   },
@@ -4479,6 +5618,15 @@
    },
    "population": 132274416,
    "area": 1964375,
+   "borders": [
+    "BLZ",
+    "GTM",
+    "USA"
+   ],
+   "latlng": [
+    23,
+    -102
+   ],
    "flagKey": "3c7218f88c6e",
    "difficulty": 1
   },
@@ -4512,6 +5660,11 @@
    },
    "population": 53127,
    "area": 181,
+   "borders": [],
+   "latlng": [
+    9,
+    168
+   ],
    "flagKey": "d4dfcab6953f",
    "difficulty": 5
   },
@@ -4547,6 +5700,17 @@
    },
    "population": 1836713,
    "area": 25713,
+   "borders": [
+    "ALB",
+    "BGR",
+    "GRC",
+    "SRB",
+    "XKX"
+   ],
+   "latlng": [
+    41.83333333,
+    22
+   ],
    "flagKey": "e8a247492600",
    "difficulty": 3
   },
@@ -4580,6 +5744,19 @@
    },
    "population": 22395489,
    "area": 1240192,
+   "borders": [
+    "BFA",
+    "CIV",
+    "DZA",
+    "GIN",
+    "MRT",
+    "NER",
+    "SEN"
+   ],
+   "latlng": [
+    17,
+    -4
+   ],
    "flagKey": "01fc753a7d3e",
    "difficulty": 3
   },
@@ -4613,6 +5790,11 @@
    },
    "population": 553214,
    "area": 316,
+   "borders": [],
+   "latlng": [
+    35.83333333,
+    14.58333333
+   ],
    "flagKey": "66f8d17044ae",
    "difficulty": 3
   },
@@ -4648,6 +5830,17 @@
    },
    "population": 53370609,
    "area": 676578,
+   "borders": [
+    "BGD",
+    "CHN",
+    "IND",
+    "LAO",
+    "THA"
+   ],
+   "latlng": [
+    22,
+    98
+   ],
    "flagKey": "ca16a21c8f42",
    "difficulty": 3
   },
@@ -4677,6 +5870,17 @@
    },
    "population": 617213,
    "area": 13812,
+   "borders": [
+    "ALB",
+    "BIH",
+    "HRV",
+    "SRB",
+    "XKX"
+   ],
+   "latlng": [
+    42.5,
+    19.3
+   ],
    "flagKey": "b91ff5b7eded",
    "difficulty": 3
   },
@@ -4706,6 +5910,14 @@
    },
    "population": 3409939,
    "area": 1564110,
+   "borders": [
+    "CHN",
+    "RUS"
+   ],
+   "latlng": [
+    46,
+    105
+   ],
    "flagKey": "742910f73c0f",
    "difficulty": 3
   },
@@ -4739,6 +5951,11 @@
    },
    "population": 47329,
    "area": 464,
+   "borders": [],
+   "latlng": [
+    15.2,
+    145.75
+   ],
    "sovereignId": "USA",
    "flagKey": "a5ef4cc19db6",
    "difficulty": 3
@@ -4773,6 +5990,18 @@
    },
    "population": 29668834,
    "area": 801590,
+   "borders": [
+    "MWI",
+    "SWZ",
+    "TZA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+   ],
+   "latlng": [
+    -18.25,
+    35
+   ],
    "flagKey": "fc24db9cb24c",
    "difficulty": 4
   },
@@ -4806,6 +6035,15 @@
    },
    "population": 4736139,
    "area": 1030700,
+   "borders": [
+    "DZA",
+    "MLI",
+    "SEN"
+   ],
+   "latlng": [
+    20,
+    -12
+   ],
    "flagKey": "3fe11e4ace90",
    "difficulty": 4
   },
@@ -4842,6 +6080,11 @@
    },
    "population": 5440,
    "area": 102,
+   "borders": [],
+   "latlng": [
+    16.75,
+    -62.2
+   ],
    "sovereignId": "GBR",
    "flagKey": "9d0d53a9f096",
    "difficulty": 4
@@ -4874,6 +6117,11 @@
    },
    "population": 360630,
    "area": 1128,
+   "borders": [],
+   "latlng": [
+    14.666667,
+    -61
+   ],
    "sovereignId": "FRA",
    "flagKey": "eb87dfd635f8",
    "difficulty": 2
@@ -4908,6 +6156,11 @@
    },
    "population": 1264613,
    "area": 2040,
+   "borders": [],
+   "latlng": [
+    -20.28333333,
+    57.55
+   ],
    "flagKey": "17d3ea9ff668",
    "difficulty": 5
   },
@@ -4941,6 +6194,15 @@
    },
    "population": 17563749,
    "area": 118484,
+   "borders": [
+    "MOZ",
+    "TZA",
+    "ZMB"
+   ],
+   "latlng": [
+    -13.5,
+    34
+   ],
    "flagKey": "19f584cdcc73",
    "difficulty": 4
   },
@@ -4979,6 +6241,15 @@
    },
    "population": 34231700,
    "area": 330803,
+   "borders": [
+    "BRN",
+    "IDN",
+    "THA"
+   ],
+   "latlng": [
+    2.5,
+    112.5
+   ],
    "flagKey": "a5e7ff73ebeb",
    "difficulty": 2
   },
@@ -5012,6 +6283,11 @@
    },
    "population": 320901,
    "area": 374,
+   "borders": [],
+   "latlng": [
+    -12.83333333,
+    45.16666666
+   ],
    "sovereignId": "FRA",
    "flagKey": "94896f351156",
    "difficulty": 3
@@ -5046,6 +6322,16 @@
    },
    "population": 2533794,
    "area": 825615,
+   "borders": [
+    "AGO",
+    "BWA",
+    "ZAF",
+    "ZMB"
+   ],
+   "latlng": [
+    -22,
+    17
+   ],
    "flagKey": "6678d798d228",
    "difficulty": 3
   },
@@ -5075,6 +6361,11 @@
    },
    "population": 278500,
    "area": 18575,
+   "borders": [],
+   "latlng": [
+    -21.5,
+    165.5
+   ],
    "sovereignId": "FRA",
    "flagKey": "29cbdc5e6444",
    "difficulty": 2
@@ -5109,6 +6400,19 @@
    },
    "population": 21477348,
    "area": 1267000,
+   "borders": [
+    "BEN",
+    "BFA",
+    "DZA",
+    "LBY",
+    "MLI",
+    "NGA",
+    "TCD"
+   ],
+   "latlng": [
+    16,
+    8
+   ],
    "flagKey": "03a5d1adef4f",
    "difficulty": 4
   },
@@ -5142,6 +6446,11 @@
    },
    "population": 2188,
    "area": 36,
+   "borders": [],
+   "latlng": [
+    -29.03333333,
+    167.95
+   ],
    "sovereignId": "AUS",
    "flagKey": "d1f799391534",
    "difficulty": 4
@@ -5176,6 +6485,16 @@
    },
    "population": 211400708,
    "area": 923768,
+   "borders": [
+    "BEN",
+    "CMR",
+    "NER",
+    "TCD"
+   ],
+   "latlng": [
+    10,
+    8
+   ],
    "flagKey": "a273b6d6a3ce",
    "difficulty": 2
   },
@@ -5209,6 +6528,14 @@
    },
    "population": 5142098,
    "area": 130373,
+   "borders": [
+    "CRI",
+    "HND"
+   ],
+   "latlng": [
+    13,
+    -85
+   ],
    "flagKey": "bb3073b830e0",
    "difficulty": 5
   },
@@ -5238,6 +6565,11 @@
    },
    "population": 1821,
    "area": 260,
+   "borders": [],
+   "latlng": [
+    -19.03333333,
+    -169.86666666
+   ],
    "sovereignId": "NZL",
    "flagKey": "c5b37a24885c",
    "difficulty": 2
@@ -5273,6 +6605,14 @@
    },
    "population": 17942942,
    "area": 41850,
+   "borders": [
+    "BEL",
+    "DEU"
+   ],
+   "latlng": [
+    52.5,
+    5.75
+   ],
    "flagKey": "c13951090030",
    "difficulty": 1
   },
@@ -5306,6 +6646,15 @@
    },
    "population": 5627400,
    "area": 323802,
+   "borders": [
+    "FIN",
+    "RUS",
+    "SWE"
+   ],
+   "latlng": [
+    62,
+    10
+   ],
    "flagKey": "03574af0bdd1",
    "difficulty": 1
   },
@@ -5339,6 +6688,14 @@
    },
    "population": 29164578,
    "area": 147181,
+   "borders": [
+    "CHN",
+    "IND"
+   ],
+   "latlng": [
+    28,
+    84
+   ],
    "flagKey": "aa058a51d379",
    "difficulty": 3
   },
@@ -5372,6 +6729,11 @@
    },
    "population": 13650,
    "area": 21,
+   "borders": [],
+   "latlng": [
+    -0.53333333,
+    166.91666666
+   ],
    "flagKey": "9225bd2046ff",
    "difficulty": 5
   },
@@ -5401,6 +6763,11 @@
    },
    "population": 5307800,
    "area": 270467,
+   "borders": [],
+   "latlng": [
+    -41,
+    174
+   ],
    "flagKey": "7f0671b2db18",
    "difficulty": 2
   },
@@ -5434,6 +6801,15 @@
    },
    "population": 4829480,
    "area": 309500,
+   "borders": [
+    "ARE",
+    "SAU",
+    "YEM"
+   ],
+   "latlng": [
+    21,
+    57
+   ],
    "flagKey": "53b931ed3d26",
    "difficulty": 4
   },
@@ -5467,6 +6843,16 @@
    },
    "population": 223773700,
    "area": 881912,
+   "borders": [
+    "AFG",
+    "CHN",
+    "IND",
+    "IRN"
+   ],
+   "latlng": [
+    30,
+    70
+   ],
    "flagKey": "89561da7325b",
    "difficulty": 2
   },
@@ -5500,6 +6886,14 @@
    },
    "population": 4570133,
    "area": 75417,
+   "borders": [
+    "COL",
+    "CRI"
+   ],
+   "latlng": [
+    9,
+    -80
+   ],
    "flagKey": "67168b85a8cd",
    "difficulty": 4
   },
@@ -5533,6 +6927,11 @@
    },
    "population": 50,
    "area": 47,
+   "borders": [],
+   "latlng": [
+    -25.06666666,
+    -130.1
+   ],
    "sovereignId": "GBR",
    "flagKey": "b06f8840a5d3",
    "difficulty": 4
@@ -5567,6 +6966,17 @@
    },
    "population": 34157732,
    "area": 1285216,
+   "borders": [
+    "BOL",
+    "BRA",
+    "CHL",
+    "COL",
+    "ECU"
+   ],
+   "latlng": [
+    -10,
+    -76
+   ],
    "flagKey": "042a5efcb857",
    "difficulty": 2
   },
@@ -5600,6 +7010,11 @@
    },
    "population": 112729484,
    "area": 342353,
+   "borders": [],
+   "latlng": [
+    13,
+    122
+   ],
    "flagKey": "fa04a0cf9fb1",
    "difficulty": 2
   },
@@ -5633,6 +7048,11 @@
    },
    "population": 21729,
    "area": 459,
+   "borders": [],
+   "latlng": [
+    7.5,
+    134.5
+   ],
    "flagKey": "df944e03d160",
    "difficulty": 5
   },
@@ -5666,6 +7086,13 @@
    },
    "population": 8935000,
    "area": 462840,
+   "borders": [
+    "IDN"
+   ],
+   "latlng": [
+    -6,
+    147
+   ],
    "flagKey": "aa51071785ef",
    "difficulty": 5
   },
@@ -5699,6 +7126,19 @@
    },
    "population": 37563071,
    "area": 312679,
+   "borders": [
+    "BLR",
+    "CZE",
+    "DEU",
+    "LTU",
+    "RUS",
+    "SVK",
+    "UKR"
+   ],
+   "latlng": [
+    52,
+    20
+   ],
    "flagKey": "48834c8ccc4f",
    "difficulty": 1
   },
@@ -5732,6 +7172,11 @@
    },
    "population": 3285874,
    "area": 8870,
+   "borders": [],
+   "latlng": [
+    18.25,
+    -66.5
+   ],
    "sovereignId": "USA",
    "flagKey": "c65469a35742",
    "difficulty": 1
@@ -5766,6 +7211,15 @@
    },
    "population": 26418204,
    "area": 120538,
+   "borders": [
+    "CHN",
+    "KOR",
+    "RUS"
+   ],
+   "latlng": [
+    40,
+    127
+   ],
    "flagKey": "476cde0ac0ee",
    "difficulty": 3
   },
@@ -5799,6 +7253,13 @@
    },
    "population": 10347892,
    "area": 92090,
+   "borders": [
+    "ESP"
+   ],
+   "latlng": [
+    39.5,
+    -8
+   ],
    "flagKey": "9e8c51474135",
    "difficulty": 1
   },
@@ -5832,6 +7293,15 @@
    },
    "population": 6811297,
    "area": 406752,
+   "borders": [
+    "ARG",
+    "BOL",
+    "BRA"
+   ],
+   "latlng": [
+    -23,
+    -58
+   ],
    "flagKey": "33fc57f6ea45",
    "difficulty": 3
   },
@@ -5872,6 +7342,15 @@
    },
    "population": 5227193,
    "area": 6220,
+   "borders": [
+    "EGY",
+    "ISR",
+    "JOR"
+   ],
+   "latlng": [
+    31.9,
+    35.2
+   ],
    "flagKey": "f43a29160c05",
    "difficulty": 5
   },
@@ -5901,6 +7380,11 @@
    },
    "population": 278786,
    "area": 4167,
+   "borders": [],
+   "latlng": [
+    -15,
+    -140
+   ],
    "sovereignId": "FRA",
    "flagKey": "ccec584324b8",
    "difficulty": 3
@@ -5935,6 +7419,13 @@
    },
    "population": 2639211,
    "area": 11586,
+   "borders": [
+    "SAU"
+   ],
+   "latlng": [
+    25.5,
+    51.25
+   ],
    "flagKey": "c817fcb2be12",
    "difficulty": 4
   },
@@ -5968,6 +7459,11 @@
    },
    "population": 889679,
    "area": 2511,
+   "borders": [],
+   "latlng": [
+    -21.15,
+    55.5
+   ],
    "sovereignId": "FRA",
    "flagKey": "94896f351156",
    "difficulty": 2
@@ -5998,6 +7494,17 @@
    },
    "population": 19053815,
    "area": 238391,
+   "borders": [
+    "BGR",
+    "HUN",
+    "MDA",
+    "SRB",
+    "UKR"
+   ],
+   "latlng": [
+    46,
+    25
+   ],
    "flagKey": "49c2ddbd445f",
    "difficulty": 2
   },
@@ -6031,6 +7538,26 @@
    },
    "population": 146119928,
    "area": 17098242,
+   "borders": [
+    "AZE",
+    "BLR",
+    "CHN",
+    "EST",
+    "FIN",
+    "GEO",
+    "KAZ",
+    "LTU",
+    "LVA",
+    "MNG",
+    "NOR",
+    "POL",
+    "PRK",
+    "UKR"
+   ],
+   "latlng": [
+    60,
+    100
+   ],
    "flagKey": "a0dd63d40528",
    "difficulty": 1
   },
@@ -6064,6 +7591,16 @@
    },
    "population": 14569341,
    "area": 26338,
+   "borders": [
+    "BDI",
+    "COD",
+    "TZA",
+    "UGA"
+   ],
+   "latlng": [
+    -2,
+    30
+   ],
    "flagKey": "f454616dcf83",
    "difficulty": 4
   },
@@ -6095,6 +7632,19 @@
    },
    "population": 33000000,
    "area": 2149690,
+   "borders": [
+    "ARE",
+    "IRQ",
+    "JOR",
+    "KWT",
+    "OMN",
+    "QAT",
+    "YEM"
+   ],
+   "latlng": [
+    25,
+    45
+   ],
    "flagKey": "c69c671b5a9d",
    "difficulty": 2
   },
@@ -6128,6 +7678,19 @@
    },
    "population": 40533330,
    "area": 1886068,
+   "borders": [
+    "CAF",
+    "EGY",
+    "ERI",
+    "ETH",
+    "LBY",
+    "SSD",
+    "TCD"
+   ],
+   "latlng": [
+    15,
+    30
+   ],
    "flagKey": "57ff12666eb3",
    "difficulty": 2
   },
@@ -6161,6 +7724,17 @@
    },
    "population": 16876720,
    "area": 196722,
+   "borders": [
+    "GIN",
+    "GMB",
+    "GNB",
+    "MLI",
+    "MRT"
+   ],
+   "latlng": [
+    14,
+    -14
+   ],
    "flagKey": "4434e35e68e1",
    "difficulty": 4
   },
@@ -6194,6 +7768,11 @@
    },
    "population": 5866139,
    "area": 710,
+   "borders": [],
+   "latlng": [
+    1.36666666,
+    103.8
+   ],
    "flagKey": "e50e243687de",
    "difficulty": 3
   },
@@ -6223,6 +7802,11 @@
    },
    "population": 5633,
    "area": 394,
+   "borders": [],
+   "latlng": [
+    -15.95,
+    -5.72
+   ],
    "sovereignId": "GBR",
    "flagKey": "7c94282a3033",
    "difficulty": 5
@@ -6256,7 +7840,12 @@
     ]
    },
    "population": 2905,
-   "area": 0,
+   "area": 62422,
+   "borders": [],
+   "latlng": [
+    78,
+    20
+   ],
    "sovereignId": "NOR",
    "flagKey": "03574af0bdd1",
    "difficulty": 5
@@ -6287,6 +7876,11 @@
    },
    "population": 611343,
    "area": 28896,
+   "borders": [],
+   "latlng": [
+    -8,
+    159
+   ],
    "flagKey": "b83fff2c8d07",
    "difficulty": 5
   },
@@ -6320,6 +7914,14 @@
    },
    "population": 7557212,
    "area": 71740,
+   "borders": [
+    "GIN",
+    "LBR"
+   ],
+   "latlng": [
+    8.5,
+    -11.5
+   ],
    "flagKey": "77d3a2afed32",
    "difficulty": 4
   },
@@ -6353,6 +7955,14 @@
    },
    "population": 6029976,
    "area": 21041,
+   "borders": [
+    "GTM",
+    "HND"
+   ],
+   "latlng": [
+    13.83333333,
+    -88.91666666
+   ],
    "flagKey": "1e6033669056",
    "difficulty": 5
   },
@@ -6386,6 +7996,13 @@
    },
    "population": 34167,
    "area": 61,
+   "borders": [
+    "ITA"
+   ],
+   "latlng": [
+    43.76666666,
+    12.41666666
+   ],
    "flagKey": "e353f94f2b97",
    "difficulty": 3
   },
@@ -6419,6 +8036,15 @@
    },
    "population": 11031386,
    "area": 637657,
+   "borders": [
+    "DJI",
+    "ETH",
+    "KEN"
+   ],
+   "latlng": [
+    10,
+    49
+   ],
    "flagKey": "77081b796108",
    "difficulty": 3
   },
@@ -6448,6 +8074,11 @@
    },
    "population": 5974,
    "area": 242,
+   "borders": [],
+   "latlng": [
+    46.83333333,
+    -56.33333333
+   ],
    "sovereignId": "FRA",
    "flagKey": "94896f351156",
    "difficulty": 4
@@ -6482,6 +8113,20 @@
    },
    "population": 6605168,
    "area": 88361,
+   "borders": [
+    "BGR",
+    "BIH",
+    "HRV",
+    "HUN",
+    "MKD",
+    "MNE",
+    "ROU",
+    "XKX"
+   ],
+   "latlng": [
+    44,
+    21
+   ],
    "flagKey": "7e73a872100b",
    "difficulty": 2
   },
@@ -6515,6 +8160,18 @@
    },
    "population": 12575714,
    "area": 619745,
+   "borders": [
+    "CAF",
+    "COD",
+    "ETH",
+    "KEN",
+    "SDN",
+    "UGA"
+   ],
+   "latlng": [
+    7,
+    30
+   ],
    "flagKey": "6589f7d1c5f3",
    "difficulty": 5
   },
@@ -6548,6 +8205,11 @@
    },
    "population": 204327,
    "area": 964,
+   "borders": [],
+   "latlng": [
+    1,
+    7
+   ],
    "flagKey": "1276928cf21a",
    "difficulty": 5
   },
@@ -6581,6 +8243,15 @@
    },
    "population": 563402,
    "area": 163820,
+   "borders": [
+    "BRA",
+    "GUF",
+    "GUY"
+   ],
+   "latlng": [
+    4,
+    -56
+   ],
    "flagKey": "a050ca386b5b",
    "difficulty": 5
   },
@@ -6614,6 +8285,17 @@
    },
    "population": 5409407,
    "area": 49037,
+   "borders": [
+    "AUT",
+    "CZE",
+    "HUN",
+    "POL",
+    "UKR"
+   ],
+   "latlng": [
+    48.66666666,
+    19.5
+   ],
    "flagKey": "8f40c18bd1ed",
    "difficulty": 2
   },
@@ -6647,6 +8329,16 @@
    },
    "population": 2066880,
    "area": 20273,
+   "borders": [
+    "AUT",
+    "HRV",
+    "HUN",
+    "ITA"
+   ],
+   "latlng": [
+    46.11666666,
+    14.81666666
+   ],
    "flagKey": "c3dcceb67294",
    "difficulty": 3
   },
@@ -6680,6 +8372,14 @@
    },
    "population": 10609460,
    "area": 450295,
+   "borders": [
+    "FIN",
+    "NOR"
+   ],
+   "latlng": [
+    62,
+    15
+   ],
    "flagKey": "fd0d033f33fc",
    "difficulty": 1
   },
@@ -6722,6 +8422,14 @@
    },
    "population": 1230506,
    "area": 17364,
+   "borders": [
+    "MOZ",
+    "ZAF"
+   ],
+   "latlng": [
+    -26.5,
+    31.5
+   ],
    "flagKey": "3e7b59d0211e",
    "difficulty": 5
   },
@@ -6751,6 +8459,13 @@
    },
    "population": 43847,
    "area": 34,
+   "borders": [
+    "MAF"
+   ],
+   "latlng": [
+    18.033333,
+    -63.05
+   ],
    "sovereignId": "NLD",
    "flagKey": "2101325dcb25",
    "difficulty": 5
@@ -6785,6 +8500,11 @@
    },
    "population": 119773,
    "area": 452,
+   "borders": [],
+   "latlng": [
+    -4.58333333,
+    55.66666666
+   ],
    "flagKey": "777aeae9895d",
    "difficulty": 5
   },
@@ -6818,6 +8538,17 @@
    },
    "population": 23865423,
    "area": 185180,
+   "borders": [
+    "IRQ",
+    "ISR",
+    "JOR",
+    "LBN",
+    "TUR"
+   ],
+   "latlng": [
+    35,
+    38
+   ],
    "flagKey": "43144c0bd6b4",
    "difficulty": 2
   },
@@ -6849,6 +8580,11 @@
    },
    "population": 44542,
    "area": 948,
+   "borders": [],
+   "latlng": [
+    21.75,
+    -71.58333333
+   ],
    "sovereignId": "GBR",
    "flagKey": "271fc56831b2",
    "difficulty": 4
@@ -6883,6 +8619,18 @@
    },
    "population": 19319064,
    "area": 1284000,
+   "borders": [
+    "CAF",
+    "CMR",
+    "LBY",
+    "NER",
+    "NGA",
+    "SDN"
+   ],
+   "latlng": [
+    15,
+    19
+   ],
    "flagKey": "bbe292a57c91",
    "difficulty": 3
   },
@@ -6916,6 +8664,15 @@
    },
    "population": 7797694,
    "area": 56785,
+   "borders": [
+    "BEN",
+    "BFA",
+    "GHA"
+   ],
+   "latlng": [
+    8,
+    1.16666666
+   ],
    "flagKey": "3778a82cdfd7",
    "difficulty": 4
   },
@@ -6949,6 +8706,16 @@
    },
    "population": 66188503,
    "area": 513120,
+   "borders": [
+    "KHM",
+    "LAO",
+    "MMR",
+    "MYS"
+   ],
+   "latlng": [
+    15,
+    100
+   ],
    "flagKey": "d8fe80de4541",
    "difficulty": 2
   },
@@ -6982,6 +8749,16 @@
    },
    "population": 9504000,
    "area": 143100,
+   "borders": [
+    "AFG",
+    "CHN",
+    "KGZ",
+    "UZB"
+   ],
+   "latlng": [
+    39,
+    71
+   ],
    "flagKey": "da7fff756fd8",
    "difficulty": 4
   },
@@ -7013,6 +8790,11 @@
    },
    "population": 1910,
    "area": 12,
+   "borders": [],
+   "latlng": [
+    -9,
+    -172
+   ],
    "sovereignId": "NZL",
    "flagKey": "ca54a8f17105",
    "difficulty": 4
@@ -7043,6 +8825,16 @@
    },
    "population": 6117933,
    "area": 488100,
+   "borders": [
+    "AFG",
+    "IRN",
+    "KAZ",
+    "UZB"
+   ],
+   "latlng": [
+    40,
+    60
+   ],
    "flagKey": "1710e6ed23b8",
    "difficulty": 4
   },
@@ -7077,6 +8869,13 @@
    },
    "population": 1400638,
    "area": 14874,
+   "borders": [
+    "IDN"
+   ],
+   "latlng": [
+    -8.83333333,
+    125.91666666
+   ],
    "flagKey": "8f8b44133dcc",
    "difficulty": 4
   },
@@ -7110,6 +8909,11 @@
    },
    "population": 108020,
    "area": 747,
+   "borders": [],
+   "latlng": [
+    -20,
+    -175
+   ],
    "flagKey": "fa6563dacc08",
    "difficulty": 5
   },
@@ -7143,6 +8947,11 @@
    },
    "population": 1369125,
    "area": 5130,
+   "borders": [],
+   "latlng": [
+    11,
+    -61
+   ],
    "flagKey": "9fe251218f02",
    "difficulty": 5
   },
@@ -7176,6 +8985,14 @@
    },
    "population": 11565204,
    "area": 163610,
+   "borders": [
+    "DZA",
+    "LBY"
+   ],
+   "latlng": [
+    34,
+    9
+   ],
    "flagKey": "c40fadc01b4b",
    "difficulty": 3
   },
@@ -7210,6 +9027,20 @@
    },
    "population": 85372377,
    "area": 783562,
+   "borders": [
+    "ARM",
+    "AZE",
+    "BGR",
+    "GEO",
+    "GRC",
+    "IRN",
+    "IRQ",
+    "SYR"
+   ],
+   "latlng": [
+    39,
+    35
+   ],
    "flagKey": "1fcde54a9c61",
    "difficulty": 1
   },
@@ -7239,6 +9070,11 @@
    },
    "population": 10643,
    "area": 26,
+   "borders": [],
+   "latlng": [
+    -8,
+    178
+   ],
    "flagKey": "2931dc094655",
    "difficulty": 5
   },
@@ -7274,6 +9110,11 @@
    },
    "population": 23262544,
    "area": 36193,
+   "borders": [],
+   "latlng": [
+    23.5,
+    121
+   ],
    "flagKey": "08645b8a2631",
    "difficulty": 3
   },
@@ -7307,6 +9148,20 @@
    },
    "population": 57310019,
    "area": 945087,
+   "borders": [
+    "BDI",
+    "COD",
+    "KEN",
+    "MOZ",
+    "MWI",
+    "RWA",
+    "UGA",
+    "ZMB"
+   ],
+   "latlng": [
+    -6,
+    35
+   ],
    "flagKey": "54b448e040ec",
    "difficulty": 3
   },
@@ -7340,6 +9195,17 @@
    },
    "population": 47123531,
    "area": 241550,
+   "borders": [
+    "COD",
+    "KEN",
+    "RWA",
+    "SSD",
+    "TZA"
+   ],
+   "latlng": [
+    1,
+    32
+   ],
    "flagKey": "15011cc4c27b",
    "difficulty": 4
   },
@@ -7369,6 +9235,19 @@
    },
    "population": 41167335,
    "area": 603500,
+   "borders": [
+    "BLR",
+    "HUN",
+    "MDA",
+    "POL",
+    "ROU",
+    "RUS",
+    "SVK"
+   ],
+   "latlng": [
+    49,
+    32
+   ],
    "flagKey": "4cd3f38fcdd3",
    "difficulty": 1
   },
@@ -7402,6 +9281,14 @@
    },
    "population": 3444263,
    "area": 181034,
+   "borders": [
+    "ARG",
+    "BRA"
+   ],
+   "latlng": [
+    -33,
+    -56
+   ],
    "flagKey": "9f4466a70be6",
    "difficulty": 3
   },
@@ -7437,6 +9324,14 @@
    },
    "population": 340110988,
    "area": 9372610,
+   "borders": [
+    "CAN",
+    "MEX"
+   ],
+   "latlng": [
+    38,
+    -97
+   ],
    "flagKey": "873ec0f5950f",
    "difficulty": 1
   },
@@ -7470,6 +9365,17 @@
    },
    "population": 34915100,
    "area": 447400,
+   "borders": [
+    "AFG",
+    "KAZ",
+    "KGZ",
+    "TJK",
+    "TKM"
+   ],
+   "latlng": [
+    41,
+    64
+   ],
    "flagKey": "3f090f760dd8",
    "difficulty": 4
   },
@@ -7507,6 +9413,13 @@
    },
    "population": 949,
    "area": 0.44,
+   "borders": [
+    "ITA"
+   ],
+   "latlng": [
+    41.9,
+    12.45
+   ],
    "flagKey": "1f91433e042d",
    "difficulty": 2
   },
@@ -7536,6 +9449,11 @@
    },
    "population": 109296,
    "area": 389,
+   "borders": [],
+   "latlng": [
+    13.25,
+    -61.2
+   ],
    "flagKey": "9fe11c3ff341",
    "difficulty": 5
   },
@@ -7569,6 +9487,15 @@
    },
    "population": 31250306,
    "area": 916445,
+   "borders": [
+    "BRA",
+    "COL",
+    "GUY"
+   ],
+   "latlng": [
+    8,
+    -66
+   ],
    "flagKey": "ebcd45f9b183",
    "difficulty": 2
   },
@@ -7602,6 +9529,11 @@
    },
    "population": 39369,
    "area": 151,
+   "borders": [],
+   "latlng": [
+    18.431383,
+    -64.62305
+   ],
    "sovereignId": "GBR",
    "flagKey": "0b43b1f3c6a1",
    "difficulty": 3
@@ -7636,6 +9568,11 @@
    },
    "population": 87146,
    "area": 347,
+   "borders": [],
+   "latlng": [
+    18.35,
+    -64.933333
+   ],
    "sovereignId": "USA",
    "flagKey": "1bd947eb5fae",
    "difficulty": 4
@@ -7670,6 +9607,15 @@
    },
    "population": 96208984,
    "area": 331212,
+   "borders": [
+    "CHN",
+    "KHM",
+    "LAO"
+   ],
+   "latlng": [
+    16.16666666,
+    107.83333333
+   ],
    "flagKey": "eecff737de9b",
    "difficulty": 1
   },
@@ -7703,6 +9649,11 @@
    },
    "population": 300019,
    "area": 12189,
+   "borders": [],
+   "latlng": [
+    -16,
+    167
+   ],
    "flagKey": "c1241120f5ae",
    "difficulty": 5
   },
@@ -7736,6 +9687,11 @@
    },
    "population": 11558,
    "area": 142,
+   "borders": [],
+   "latlng": [
+    -13.3,
+    -176.2
+   ],
    "sovereignId": "FRA",
    "flagKey": "94896f351156",
    "difficulty": 4
@@ -7770,6 +9726,11 @@
    },
    "population": 200010,
    "area": 2842,
+   "borders": [],
+   "latlng": [
+    -13.58333333,
+    -172.33333333
+   ],
    "flagKey": "b7066285321c",
    "difficulty": 5
   },
@@ -7803,6 +9764,16 @@
    },
    "population": 1586659,
    "area": 10908,
+   "borders": [
+    "ALB",
+    "MKD",
+    "MNE",
+    "SRB"
+   ],
+   "latlng": [
+    42.666667,
+    21.166667
+   ],
    "flagKey": "78a4082488e3",
    "difficulty": 5
   },
@@ -7843,6 +9814,14 @@
    },
    "population": 28250420,
    "area": 527968,
+   "borders": [
+    "OMN",
+    "SAU"
+   ],
+   "latlng": [
+    15,
+    48
+   ],
    "flagKey": "32492baafdee",
    "difficulty": 3
   },
@@ -7890,6 +9869,18 @@
    },
    "population": 62027503,
    "area": 1221037,
+   "borders": [
+    "BWA",
+    "LSO",
+    "MOZ",
+    "NAM",
+    "SWZ",
+    "ZWE"
+   ],
+   "latlng": [
+    -29,
+    24
+   ],
    "flagKey": "84ba6ea478ab",
    "difficulty": 1
   },
@@ -7923,6 +9914,20 @@
    },
    "population": 19610769,
    "area": 752612,
+   "borders": [
+    "AGO",
+    "BWA",
+    "COD",
+    "MOZ",
+    "MWI",
+    "NAM",
+    "TZA",
+    "ZWE"
+   ],
+   "latlng": [
+    -15,
+    30
+   ],
    "flagKey": "7e897f51a479",
    "difficulty": 4
   },
@@ -7956,6 +9961,16 @@
    },
    "population": 15178979,
    "area": 390757,
+   "borders": [
+    "BWA",
+    "MOZ",
+    "ZAF",
+    "ZMB"
+   ],
+   "latlng": [
+    -20,
+    30
+   ],
    "flagKey": "03e007080475",
    "difficulty": 3
   }

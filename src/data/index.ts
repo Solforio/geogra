@@ -53,4 +53,9 @@ export function isFlagUnique(c: Country): boolean {
     : sharing.every((o) => o.status === 'dependency');
 }
 
+/** Bordering entries as countries, in border-id order. */
+export function neighbors(c: Country): Country[] {
+  return c.borders.map(getCountry);
+}
+
 export type { Capital, Country, Locale } from './types';

@@ -27,6 +27,10 @@ export interface Country {
   sovereignId?: string;
   /** Visual identity of the flag (rendered-image hash); equal keys = indistinguishable flags. */
   flagKey: string;
+  /** Ids of bordering entries (sorted, symmetric). Islands have none. */
+  borders: string[];
+  /** [latitude, longitude] of the country (source: mledoze). */
+  latlng: [number, number];
 }
 
 export interface Dataset {

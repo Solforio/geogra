@@ -64,3 +64,11 @@ Flag assets: 242 SVGs after M2 (size measured with `du`, see the commit message 
 quantization bucket in the automatic key: Monaco and Indonesia (the same red-over-white halves). Members share one
 `flagKey`, so both are excluded from flag questions (sovereign pairs that look alike are ambiguous) and never offered
 together. Other near-identical pairs (e.g. Chad/Romania) are still undetected: the "similar flags" feature (M7).
+
+## Borders and coordinates (M3)
+
+`borders` comes from mledoze `borders` as the union of both directions, restricted to dataset entries (so edges to
+Western Sahara are dropped) and minus the bogus edge LKA-IND (`data/overrides/borders.json`). Result: symmetric lists,
+islands have none; dependencies keep their land borders (GIB-ESP, GUF-BRA/SUR, HKG/MAC-CHN, MAF-SXM). Questions only
+use neighbors that are in the current pool. `latlng` is [lat, lng] from mledoze. Svalbard has an explicit area override
+(62422 km2) because the source reports it as unknown.

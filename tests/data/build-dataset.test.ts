@@ -27,8 +27,22 @@ const flagKeys = Object.fromEntries(
     i.toString(16).padStart(12, '0'),
   ]),
 );
-const build = (o: Overrides = overrides, a: AliasMap = aliases, d: Record<string, string> = deps) =>
-  buildCountries({ mledoze, wikidata, overrides: o, aliases: a, dependencies: d, flagKeys });
+const build = (
+  o: Overrides = overrides,
+  a: AliasMap = aliases,
+  d: Record<string, string> = deps,
+  m: unknown[] = mledoze,
+  r: string[] = [],
+) =>
+  buildCountries({
+    mledoze: m,
+    wikidata,
+    overrides: o,
+    aliases: a,
+    dependencies: d,
+    flagKeys,
+    borderRemovals: r,
+  });
 const byId = (id: string) => build().find((c) => c.id === id)!;
 
 describe('assignDifficulty', () => {
@@ -163,5 +177,37 @@ describe('datasetHash', () => {
     b[0] = { ...b[0], names: { ...b[0].names, en: 'Changed' } };
     expect(datasetHash(b)).not.toBe(datasetHash(a));
     expect(datasetHash(a)).toMatch(/^[0-9a-f]{12}$/);
+  });
+});
+
+describe('borders and coordinates', () => {
+  const withBorders = (patch: Record<string, string[]>) =>
+    mledoze.map((m) => (m.cca3 in patch ? { ...m, borders: patch[m.cca3] } : m));
+  const byIdOf = (list: ReturnType<typeof build>) => (id: string) => list.find((c) => c.id === id)!;
+
+  test('borders are the union of both directions and are sorted', () => {
+    const get = byIdOf(build(overrides, aliases, deps, withBorders({ ITA: ['VAT'], VAT: [] })));
+    expect(get('ITA').borders).toEqual(['VAT']);
+    expect(get('VAT').borders).toEqual(['ITA']);
+  });
+  test('ids outside the dataset are dropped', () => {
+    const get = byIdOf(build(overrides, aliases, deps, withBorders({ ITA: ['VAT', 'ZZZ'] })));
+    expect(get('ITA').borders).toEqual(['VAT']);
+  });
+  test('a removal entry deletes the edge from both sides, in either order', () => {
+    const base = withBorders({ ITA: ['VAT'], VAT: ['ITA'] });
+    for (const entry of ['ITA-VAT', 'VAT-ITA']) {
+      const get = byIdOf(build(overrides, aliases, deps, base, [entry]));
+      expect(get('ITA').borders).toEqual([]);
+      expect(get('VAT').borders).toEqual([]);
+    }
+  });
+  test('UNK in another country list becomes XKX', () => {
+    const get = byIdOf(build(overrides, aliases, deps, withBorders({ RUS: ['UNK'], UNK: [] })));
+    expect(get('RUS').borders).toEqual(['XKX']);
+    expect(get('XKX').borders).toEqual(['RUS']);
+  });
+  test('latlng is copied from the source', () => {
+    expect(build().find((c) => c.id === 'ITA')!.latlng).toEqual([42.83333333, 12.83333333]);
   });
 });

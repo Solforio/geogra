@@ -17,7 +17,9 @@
         "common": "Italia"
       }
     },
-    "area": 301336
+    "area": 301336,
+    "borders": ["AUT", "FRA", "SMR", "SVN", "CHE", "VAT"],
+    "latlng": [42.83333333, 12.83333333]
   },
   {
     "name": {
@@ -37,7 +39,9 @@
         "common": "Città del Vaticano"
       }
     },
-    "area": 0.44
+    "area": 0.44,
+    "borders": ["ITA"],
+    "latlng": [41.9, 12.45]
   },
   {
     "name": {
@@ -57,7 +61,9 @@
         "common": "Taiwan"
       }
     },
-    "area": 36193
+    "area": 36193,
+    "borders": [],
+    "latlng": [23.5, 121]
   },
   {
     "name": {
@@ -77,7 +83,9 @@
         "common": "Kosovo"
       }
     },
-    "area": 10908
+    "area": 10908,
+    "borders": ["ALB", "MKD", "MNE", "SRB"],
+    "latlng": [42.666667, 21.166667]
   },
   {
     "name": {
@@ -97,7 +105,9 @@
         "common": "Sud Africa"
       }
     },
-    "area": 1221037
+    "area": 1221037,
+    "borders": ["BWA", "LSO", "MOZ", "NAM", "SWZ", "ZWE"],
+    "latlng": [-29, 24]
   },
   {
     "name": {
@@ -117,7 +127,9 @@
         "common": "Birmania"
       }
     },
-    "area": 676578
+    "area": 676578,
+    "borders": ["BGD", "CHN", "IND", "LAO", "THA"],
+    "latlng": [22, 98]
   },
   {
     "name": {
@@ -137,7 +149,9 @@
         "common": "Costa d'Avorio"
       }
     },
-    "area": 322463
+    "area": 322463,
+    "borders": ["BFA", "GHA", "GIN", "LBR", "MLI"],
+    "latlng": [8, -5]
   },
   {
     "name": {
@@ -157,7 +171,24 @@
         "common": "Russia"
       }
     },
-    "area": 17098242
+    "area": 17098242,
+    "borders": [
+      "AZE",
+      "BLR",
+      "CHN",
+      "EST",
+      "FIN",
+      "GEO",
+      "KAZ",
+      "PRK",
+      "LVA",
+      "LTU",
+      "MNG",
+      "NOR",
+      "POL",
+      "UKR"
+    ],
+    "latlng": [60, 100]
   },
   {
     "name": {
@@ -177,7 +208,9 @@
         "common": "Guam"
       }
     },
-    "area": 549
+    "area": 549,
+    "borders": [],
+    "latlng": [13.46666666, 144.78333333]
   },
   {
     "name": {
@@ -197,7 +230,9 @@
         "common": "Palestina"
       }
     },
-    "area": 6220
+    "area": 6220,
+    "borders": ["ISR", "EGY", "JOR"],
+    "latlng": [31.9, 35.2]
   },
   {
     "name": {
@@ -217,6 +252,8 @@
         "common": "Stati Uniti d'America"
       }
     },
-    "area": 9372610
+    "area": 9372610,
+    "borders": ["CAN", "MEX"],
+    "latlng": [38, -97]
   }
 ]

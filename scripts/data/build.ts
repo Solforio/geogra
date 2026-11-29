@@ -35,6 +35,7 @@ const countries = buildCountries({
   ],
   dependencies: readJson<Record<string, string>>('data/overrides/dependencies.json'),
   flagKeys,
+  borderRemovals: readJson<{ remove: string[] }>('data/overrides/borders.json').remove,
   overrides: readJson<Overrides>('data/overrides/overrides.json'),
   aliases: readJson<AliasMap>('data/overrides/aliases.json'),
 });
