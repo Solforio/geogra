@@ -1,0 +1,7 @@
+dist
+node_modules
+.superpowers
+src/data/world.json
+data/sources
+public/flags
+docs
