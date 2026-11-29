@@ -466,3 +466,18 @@ dialog.card dd {
   font-size: 0.85rem;
   margin: 0.4rem 0 0;
 }
+
+.shape {
+  display: block;
+  width: 100%;
+  max-width: 16rem;
+  height: auto;
+  margin: 0.5rem 0;
+}
+.shape path {
+  fill: var(--primary);
+  fill-opacity: 0.85;
+  stroke: var(--text);
+  stroke-width: 1px;
+  stroke-linejoin: round;
+}
