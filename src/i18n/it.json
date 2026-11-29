@@ -133,5 +133,6 @@
   "map.regionSelected": "Regione selezionata",
   "map.loading": "Caricamento della mappa…",
   "map.error": "Non riesco a caricare la mappa.",
-  "map.retry": "Riprova"
+  "map.retry": "Riprova",
+  "quiz.shapeAlt": "Sagoma da riconoscere"
 }

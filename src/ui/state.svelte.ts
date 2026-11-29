@@ -2,6 +2,7 @@ import { buildQuiz, type QuizConfig } from '../core/quiz/engine';
 import {
   createSession,
   expireTotal,
+  restartClock,
   startQuestion,
   submitAnswer,
   submitTimeout,
@@ -9,6 +10,7 @@ import {
 } from '../core/quiz/session';
 import type { QuestionTypeId } from '../core/questions/types';
 import { defaultSettings, normalizeSettings, type QuizSettings } from '../core/quiz/settings';
+import { loadWorldMap, type WorldMap } from '../map/world';
 import { navigate } from './router.svelte';
 
 export type QuizKind = 'capitals' | 'flags' | 'mixed';
@@ -67,4 +69,39 @@ export function advance(): void {
 export function reset(): void {
   app.session = null;
   navigate('/');
+}
+
+// ----- world map (loaded lazily, only for quizzes that need it) -----
+export const mapState = $state<{
+  status: 'idle' | 'loading' | 'ready' | 'error';
+  world: WorldMap | null;
+}>({
+  status: 'idle',
+  world: null,
+});
+
+const MAP_TYPES = new Set<string>(['shape-to-country', 'locate-on-map']);
+export const sessionNeedsMap = (s: QuizSession): boolean =>
+  s.questions.some((q) => MAP_TYPES.has(q.typeId));
+
+/** Loads the world topology if needed; sets `mapState` (never throws). */
+export async function ensureMap(): Promise<void> {
+  if (mapState.status === 'ready' || mapState.status === 'loading') return;
+  mapState.status = 'loading';
+  try {
+    mapState.world = await loadWorldMap();
+    mapState.status = 'ready';
+  } catch {
+    mapState.status = 'error';
+  }
+}
+
+export function retryMap(): Promise<void> {
+  if (mapState.status === 'error') mapState.status = 'idle';
+  return ensureMap();
+}
+
+/** The map is on screen: timers start now, so the loading time never counts against the player. */
+export function mapReady(): void {
+  if (app.session) app.session = restartClock(app.session, Date.now());
 }

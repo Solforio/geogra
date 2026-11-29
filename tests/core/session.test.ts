@@ -6,6 +6,7 @@ import {
   expireTotal,
   isFinished,
   remainingMs,
+  restartClock,
   score,
   startQuestion,
   submitAnswer,
@@ -163,5 +164,18 @@ describe('remainingMs', () => {
     expect(remainingMs(session, 1000 + 5000)).toBe(15000);
     const next = startQuestion(session, 30000);
     expect(remainingMs(next, 30000 + 1000)).toBe(19000);
+  });
+});
+
+describe('restartClock', () => {
+  test('sets both timestamps and keeps answers and config', () => {
+    const { session, questions } = make({ timer: { mode: 'total', seconds: 60 } }, 1000);
+    const answered = submitAnswer(session, questions[0].correctId, 10, questions[0].id);
+    const restarted = restartClock(answered, 9000);
+    expect(restarted.startedAt).toBe(9000);
+    expect(restarted.questionStartedAt).toBe(9000);
+    expect(restarted.answers).toBe(answered.answers);
+    expect(restarted.config).toBe(answered.config);
+    expect(remainingMs(restarted, 9000)).toBe(60_000);
   });
 });

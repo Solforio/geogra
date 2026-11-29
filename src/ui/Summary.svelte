@@ -67,7 +67,7 @@
           {t('summary.yourAnswer')}
           {#if a.timedOut || !a.given}
             {t('summary.noAnswer')}
-          {:else if q.mode === 'mcq'}
+          {:else if q.mode === 'mcq' || q.mode === 'map'}
             <OptionLabel kind={q.optionKind} id={a.given} named />
           {:else if q.mode === 'boolean'}
             {t(a.given === 'true' ? 'quiz.true' : 'quiz.false')}

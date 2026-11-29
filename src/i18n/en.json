@@ -133,5 +133,6 @@
   "map.regionSelected": "Region selected",
   "map.loading": "Loading the map…",
   "map.error": "The map could not be loaded.",
-  "map.retry": "Retry"
+  "map.retry": "Retry",
+  "quiz.shapeAlt": "Shape to identify"
 }

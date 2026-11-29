@@ -102,3 +102,8 @@ export function score(s: QuizSession): { correct: number; total: number } {
   const correct = s.answers.filter((a) => a.correct).length;
   return { correct, total: s.config.suddenDeath ? s.answers.length : s.questions.length };
 }
+
+/** Restarts both clocks (used once the map has loaded, so loading time never counts against the player). */
+export function restartClock(s: QuizSession, now: number): QuizSession {
+  return { ...s, startedAt: now, questionStartedAt: now };
+}
