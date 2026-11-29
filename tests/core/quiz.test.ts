@@ -30,7 +30,10 @@ describe('buildQuiz', () => {
   });
   test('golden: first question for seed "geogra" (determinism pin)', () => {
     const q = buildQuiz(config())[0];
-    expect({ id: q.id, subject: q.subjectId }).toEqual({ id: 'PIN', subject: 'PIN' });
+    expect({ id: q.id, subject: q.subjectId }).toEqual({
+      id: '0:country-of-capital:FJI',
+      subject: 'FJI',
+    });
   });
   test('different seeds give different quizzes', () => {
     expect(buildQuiz(config({ seed: 'a' }))).not.toEqual(buildQuiz(config({ seed: 'b' })));
