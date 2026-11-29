@@ -1,5 +1,5 @@
 {
- "version": "dbcfc3a8f29f",
+ "version": "3d23129f4084",
  "countries": [
   {
    "id": "ABW",
@@ -834,7 +834,7 @@
    "region": "Americas",
    "subregion": "Caribbean",
    "names": {
-    "it": "Antille Francesi",
+    "it": "Saint-Barthélemy",
     "en": "Saint Barthélemy"
    },
    "capitals": [
@@ -2670,7 +2670,7 @@
    "region": "Americas",
    "subregion": "Caribbean",
    "names": {
-    "it": "Guadeloupa",
+    "it": "Guadalupa",
     "en": "Guadeloupe"
    },
    "capitals": [
@@ -3207,7 +3207,7 @@
    },
    "population": 275439000,
    "area": 1904569,
-   "flagKey": "8e32d3d600fc",
+   "flagKey": "93266a954435",
    "difficulty": 1
   },
   {

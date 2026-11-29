@@ -30,6 +30,10 @@ describe('data loader', () => {
     expect(isFlagUnique(getCountry('ITA'))).toBe(true);
     expect(isFlagUnique(getCountry('GRL'))).toBe(true);
   });
+  test('Monaco and Indonesia (identical-looking flags) are both flag-ambiguous', () => {
+    expect(isFlagUnique(getCountry('MCO'))).toBe(false);
+    expect(isFlagUnique(getCountry('IDN'))).toBe(false);
+  });
   test('getCountry finds by id and throws on unknown ids', () => {
     expect(getCountry('ITA').names.en).toBe('Italy');
     expect(() => getCountry('XXX')).toThrow();

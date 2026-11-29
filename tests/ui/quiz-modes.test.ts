@@ -3,11 +3,19 @@ import { cleanup, fireEvent, render, screen } from '@testing-library/svelte';
 import { tick } from 'svelte';
 import { afterEach, beforeEach, describe, expect, test, vi } from 'vitest';
 import App from '../../src/App.svelte';
+import { buildQuiz } from '../../src/core/quiz/engine';
+import { createSession, expireTotal } from '../../src/core/quiz/session';
 import { defaultSettings, type QuizSettings } from '../../src/core/quiz/settings';
 import { getCountry } from '../../src/data';
 import { capitalName } from '../../src/i18n';
 import { setLocale } from '../../src/i18n/locale.svelte';
 import { app, settingsState, startQuizWith } from '../../src/ui/state.svelte';
+
+const goToHash = async (hash: string) => {
+  location.hash = hash;
+  window.dispatchEvent(new HashChangeEvent('hashchange'));
+  await tick();
+};
 
 const T0 = new Date('2026-01-01T00:00:00Z');
 
@@ -141,6 +149,35 @@ describe('timers', () => {
     expect(location.hash).toBe('#/summary');
     expect(app.session!.answers).toHaveLength(app.session!.questions.length);
     expect(app.session!.answers.slice(1).every((a) => a.timedOut && !a.correct)).toBe(true);
+  });
+});
+
+describe('timeout with feedback "end"', () => {
+  test('a per-question timeout auto-advances instead of leaving the quiz stuck', async () => {
+    await begin({ timer: { mode: 'perQuestion', seconds: 5 }, feedback: 'end', count: 3 });
+    await advance(5_000);
+    expect(app.session!.answers).toHaveLength(1);
+    expect(screen.getByText('Domanda 2 di 3')).toBeTruthy();
+    await advance(5_000);
+    expect(screen.getByText('Domanda 3 di 3')).toBeTruthy();
+  });
+  test('the last question timing out reaches the summary', async () => {
+    await begin({ timer: { mode: 'perQuestion', seconds: 5 }, feedback: 'end', count: 2 });
+    await advance(5_000);
+    await advance(5_000);
+    expect(location.hash).toBe('#/summary');
+    expect(app.session!.answers).toHaveLength(2);
+  });
+});
+
+describe('going back to a finished quiz', () => {
+  test('opening #/quiz for a finished session redirects to the summary', async () => {
+    const config = { ...structuredClone(defaultSettings), seed: 'fin', count: 3 };
+    const questions = buildQuiz(config);
+    app.session = expireTotal(createSession(config, questions, Date.now()));
+    render(App);
+    await goToHash('#/quiz');
+    expect(location.hash).toBe('#/summary');
   });
 });
 

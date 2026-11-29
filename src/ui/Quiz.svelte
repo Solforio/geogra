@@ -43,6 +43,11 @@
       navigate('/summary');
     } else if (timerMode === 'perQuestion' && !record) {
       timeoutCurrent(q.id);
+      // With feedback "end" nothing else would move the quiz on: advance (or finish) here.
+      if (autoAdvance) {
+        recorded = true;
+        void next();
+      }
     }
   });
 
@@ -50,7 +55,14 @@
   const flagId = $derived(promptFlagId(q));
   const correctText = $derived(correctAnswerText(q, locale));
 
-  onMount(() => headingEl?.focus());
+  onMount(() => {
+    // Coming back (browser Back) to a quiz that is already over: show the summary instead.
+    if (isFinished(app.session!)) {
+      navigate('/summary', { replace: true });
+      return;
+    }
+    headingEl?.focus();
+  });
 
   async function submit(given: string) {
     if (record || finished) return;

@@ -57,3 +57,10 @@ questions. Near-identical pairs that differ in a few pixels (e.g. Chad/Romania) 
 "similar flags" feature planned for later.
 
 Flag assets: 242 SVGs after M2 (size measured with `du`, see the commit message of the M2 data task).
+
+### Manual look-alike groups
+
+`data/overrides/lookalike-flags.json` lists flags that look identical but fall on opposite sides of a color
+quantization bucket in the automatic key: Monaco and Indonesia (the same red-over-white halves). Members share one
+`flagKey`, so both are excluded from flag questions (sovereign pairs that look alike are ambiguous) and never offered
+together. Other near-identical pairs (e.g. Chad/Romania) are still undetected: the "similar flags" feature (M7).

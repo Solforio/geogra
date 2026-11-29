@@ -1,5 +1,5 @@
 import { migratePresets, type Preset } from '../core/presets';
-import type { QuizSettings } from '../core/quiz/settings';
+import { normalizeSettings, type QuizSettings } from '../core/quiz/settings';
 
 const KEY = 'geogra.presets';
 
@@ -43,7 +43,7 @@ export function savePreset(name: string, settings: QuizSettings): Preset[] {
   if (!trimmed) return current;
   const next = [
     ...current,
-    { id: newId(current), name: trimmed, builtIn: false, settings: structuredClone(settings) },
+    { id: newId(current), name: trimmed, builtIn: false, settings: normalizeSettings(settings) },
   ];
   persist(next);
   return next;

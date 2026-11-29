@@ -6,17 +6,17 @@ describe('determinism pin (recorded in M2; shared challenge links will depend on
   test('seed "geogra" with default settings: ten question ids and the first options', () => {
     const qs = buildQuiz({ ...defaultSettings, seed: 'geogra' });
     expect(qs.map((q) => q.id)).toEqual([
-      '0:country-of-capital:FJI',
-      '1:flag-to-country:NZL',
-      '2:country-to-flag:CPV',
-      '3:country-of-capital:MMR',
-      '4:country-of-capital:MWI',
-      '5:capital-of:FRA',
-      '6:country-to-flag:MHL',
-      '7:country-of-capital:SWE',
-      '8:country-of-capital:GEO',
-      '9:flag-to-country:KAZ',
+      '0:flag-to-country:DJI',
+      '1:flag-to-country:VCT',
+      '2:flag-to-country:BFA',
+      '3:flag-to-country:NLD',
+      '4:flag-to-country:MMR',
+      '5:flag-to-country:GNQ',
+      '6:flag-to-country:FJI',
+      '7:country-of-capital:TTO',
+      '8:country-to-flag:JPN',
+      '9:capital-of:SVK',
     ]);
-    expect(qs[0].optionIds).toEqual(['FJI', 'VUT', 'PNG', 'SLB']);
+    expect(qs[0].optionIds).toEqual(['DJI', 'RWA', 'TZA', 'MUS']);
   });
 });

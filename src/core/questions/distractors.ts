@@ -2,9 +2,10 @@ import { primaryCapital } from '../../data';
 import type { Country } from '../../data/types';
 import type { Rng } from '../rng';
 import { normalize } from '../text';
+import { capitalKeys } from './capitals';
 import type { Kind } from './types';
 
-/** Keys that identify what the player sees for an option; two options may not share any key. */
+/** Keys of what the player sees for an option (the primary capital, the country name, or the flag image). */
 function labelKeys(c: Country, kind: Kind): string[] {
   if (kind === 'flag') return [c.flagKey]; // identical-looking flags must not be offered together
   if (kind === 'capital') {
@@ -14,9 +15,15 @@ function labelKeys(c: Country, kind: Kind): string[] {
   return [normalize(c.names.it), normalize(c.names.en)];
 }
 
+/** Keys the subject blocks: for capitals ALL of its capitals count as right answers, not only the primary. */
+function subjectKeys(c: Country, kind: Kind): string[] {
+  return kind === 'capital' ? capitalKeys(c, 'all') : labelKeys(c, kind);
+}
+
 /**
  * Picks up to `count` distractors, preferring the subject subregion, then continent, then the whole pool.
- * Never returns the subject, duplicates, or countries whose option label collides with a chosen one.
+ * Never returns the subject, duplicates, or countries whose option label collides with a chosen one
+ * (or, for capitals, with any capital of the subject).
  */
 export function pickDistractors(
   subject: Country,
@@ -25,7 +32,7 @@ export function pickDistractors(
   optionKind: Kind,
   rng: Rng,
 ): Country[] {
-  const taken = new Set(labelKeys(subject, optionKind));
+  const taken = new Set(subjectKeys(subject, optionKind));
   const chosen: Country[] = [];
   const tiers = [
     pool.filter((c) => c.subregion === subject.subregion),

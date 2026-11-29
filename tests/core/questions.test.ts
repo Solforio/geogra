@@ -32,10 +32,11 @@ describe('question types', () => {
     });
   });
   const SAME_NAME = ['DJI', 'LUX', 'MCO', 'PAN', 'SGP', 'SMR', 'VAT'];
-  test('every default-pool country is eligible for every type except the 7 same-name capitals', () => {
+  const LOOKALIKE = ['IDN', 'MCO']; // identical-looking flags (data/overrides/lookalike-flags.json)
+  test('every default-pool country is eligible for every type except same-name capitals and look-alike flags', () => {
     for (const c of pool) {
-      expect(questionTypes['flag-to-country'].eligible(c), c.id).toBe(true);
-      expect(questionTypes['country-to-flag'].eligible(c), c.id).toBe(true);
+      expect(questionTypes['flag-to-country'].eligible(c), c.id).toBe(!LOOKALIKE.includes(c.id));
+      expect(questionTypes['country-to-flag'].eligible(c), c.id).toBe(!LOOKALIKE.includes(c.id));
       for (const id of ['capital-of', 'country-of-capital'] as const) {
         expect(questionTypes[id].eligible(c), `${id} ${c.id}`).toBe(!SAME_NAME.includes(c.id));
       }

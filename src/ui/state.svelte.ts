@@ -8,7 +8,7 @@ import {
   type QuizSession,
 } from '../core/quiz/session';
 import type { QuestionTypeId } from '../core/questions/types';
-import { defaultSettings, type QuizSettings } from '../core/quiz/settings';
+import { defaultSettings, normalizeSettings, type QuizSettings } from '../core/quiz/settings';
 import { navigate } from './router.svelte';
 
 export type QuizKind = 'capitals' | 'flags' | 'mixed';
@@ -32,7 +32,8 @@ function randomSeed(): string {
 
 /** Starts a quiz from settings; returns false (and stays put) when no question can be built. */
 export function startQuizWith(settings: QuizSettings, seed: string = randomSeed()): boolean {
-  const config: QuizConfig = { ...settings, seed };
+  // Always normalized: an emptied or tiny timer field must never reach the session.
+  const config: QuizConfig = { ...normalizeSettings(settings), seed };
   const questions = buildQuiz(config);
   if (questions.length === 0) return false;
   app.session = createSession(config, questions, Date.now());

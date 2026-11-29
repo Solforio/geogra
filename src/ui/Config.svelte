@@ -1,6 +1,7 @@
 <script lang="ts">
   import { compatibleModes } from '../core/answers/modes';
   import { builtInPresets, type Preset } from '../core/presets';
+  import { countUsableSubjects } from '../core/quiz/engine';
   import { defaultFilter, filterOptions, filterPool } from '../core/quiz/filter';
   import type { QuizSettings } from '../core/quiz/settings';
   import type { AnswerModeId, QuestionTypeId } from '../core/questions/types';
@@ -72,9 +73,12 @@
   const incompatible = $derived(
     s.typeIds.length > 0 && s.answerModes.length > 0 && usableTypes.length === 0,
   );
-  const canStart = $derived(
+  const configured = $derived(
     s.typeIds.length > 0 && s.answerModes.length > 0 && !incompatible && pool.length >= 2,
   );
+  // Countries that can really be asked about (eligibility rules, at least two options per question).
+  const usable = $derived(configured ? countUsableSubjects($state.snapshot(s) as QuizSettings) : 0);
+  const canStart = $derived(configured && usable >= 1);
 
   let saved = $state<Preset[]>(loadSavedPresets());
   let selectedPreset = $state(builtInPresets[0].id);
@@ -294,7 +298,7 @@
     {/if}
   </fieldset>
 
-  {#if noQuestions}
+  {#if noQuestions || (configured && usable === 0)}
     <p class="warn" role="alert">{t('config.noQuestions')}</p>
   {/if}
   <button type="button" class="primary" disabled={!canStart} onclick={onStart}>

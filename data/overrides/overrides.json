@@ -268,5 +268,15 @@
         "primary": true
       }
     ]
+  },
+  "BLM": {
+    "names": {
+      "it": "Saint-Barthélemy"
+    }
+  },
+  "GLP": {
+    "names": {
+      "it": "Guadalupa"
+    }
   }
 }

@@ -1,5 +1,6 @@
 import type { Country } from '../../data/types';
 import type { Rng } from '../rng';
+import { sharesPromptCapital } from './capitals';
 import { pickDistractors } from './distractors';
 import type { AnswerModeId, Question, QuestionType } from './types';
 
@@ -12,7 +13,10 @@ export function generateQuestion(
   mode: AnswerModeId = 'mcq',
 ): Omit<Question, 'id'> {
   // Options must also have the field this type needs (e.g. a capital): skip ineligible countries.
-  const candidates = pool.filter(type.eligible);
+  // For "capital -> country" prompts, a country with the same capital name would be a second right answer.
+  const candidates = pool
+    .filter(type.eligible)
+    .filter((c) => type.promptKind !== 'capital' || !sharesPromptCapital(subject, c));
   const base = {
     typeId: type.id,
     mode,

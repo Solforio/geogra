@@ -1,8 +1,7 @@
-import { getCountry } from '../../data';
-import type { Question, QuestionTypeId } from '../questions/types';
+import { getAllCountries, getCountry } from '../../data';
+import { sharesPromptCapital } from '../questions/capitals';
+import type { AnswerModeId, Question, QuestionTypeId } from '../questions/types';
 import { checkTyped, type Tolerance } from './typed';
-
-import type { AnswerModeId } from '../questions/types';
 
 const ALL: AnswerModeId[] = ['mcq', 'typed', 'boolean'];
 
@@ -22,12 +21,17 @@ export function validateAnswer(
       return given === q.correctId;
     case 'boolean':
       return (given === 'true' || given === 'false') && (given === 'true') === q.expected;
-    case 'typed':
-      return checkTyped(
-        given,
-        getCountry(q.correctId),
-        q.optionKind === 'capital' ? 'capital' : 'country',
-        opts.typoTolerance,
-      ).correct;
+    case 'typed': {
+      const subject = getCountry(q.correctId);
+      if (q.optionKind === 'capital') {
+        return checkTyped(given, subject, 'capital', opts.typoTolerance).correct;
+      }
+      // "X is the capital of ?": every country that has capital X is a right answer.
+      const targets =
+        q.typeId === 'country-of-capital'
+          ? [subject, ...getAllCountries().filter((c) => sharesPromptCapital(subject, c))]
+          : [subject];
+      return targets.some((c) => checkTyped(given, c, 'country', opts.typoTolerance).correct);
+    }
   }
 }

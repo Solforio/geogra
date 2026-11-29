@@ -21,6 +21,12 @@ for (const m of mledoze) {
   flagKeys[id] = flagKey(readFileSync(flagSvgPath(m.cca2)));
 }
 
+// Look-alike groups the renderer cannot see (colors on opposite sides of a quantization bucket):
+// every member gets the key of the first one, so they are treated as the same flag.
+for (const group of readJson<string[][]>('data/overrides/lookalike-flags.json')) {
+  for (const id of group) flagKeys[id] = flagKeys[group[0]];
+}
+
 const countries = buildCountries({
   mledoze,
   wikidata: [

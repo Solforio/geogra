@@ -2,7 +2,6 @@ import { describe, expect, test } from 'vitest';
 import { buildQuiz, type QuizConfig } from '../../src/core/quiz/engine';
 import type { QuestionTypeId } from '../../src/core/questions/types';
 import { defaultSettings } from '../../src/core/quiz/settings';
-import { getCountries } from '../../src/data';
 
 const ALL: QuestionTypeId[] = [
   'capital-of',
@@ -26,8 +25,8 @@ describe('buildQuiz', () => {
   test('golden: first question for seed "geogra" (determinism pin)', () => {
     const q = buildQuiz(config())[0];
     expect({ id: q.id, subject: q.subjectId }).toEqual({
-      id: '0:country-of-capital:FJI',
-      subject: 'FJI',
+      id: '0:flag-to-country:DJI',
+      subject: 'DJI',
     });
   });
   test('different seeds give different quizzes', () => {
@@ -38,10 +37,11 @@ describe('buildQuiz', () => {
     expect(new Set(qs.map((q) => q.subjectId)).size).toBe(10);
     qs.forEach((q, i) => expect(q.id).toBe(`${i}:${q.typeId}:${q.subjectId}`));
   });
-  test('count larger than the pool clamps to the pool size without duplicates', () => {
+  test('count larger than the pool clamps to the usable subjects without duplicates', () => {
     const qs = buildQuiz(config({ count: 500 }));
-    expect(qs).toHaveLength(getCountries().length);
-    expect(new Set(qs.map((q) => q.subjectId)).size).toBe(getCountries().length);
+    // 197 default countries minus Monaco, which has no usable type (same-name capital and a look-alike flag).
+    expect(qs).toHaveLength(196);
+    expect(new Set(qs.map((q) => q.subjectId)).size).toBe(196);
   });
   test('count 0 or no types gives an empty quiz', () => {
     expect(buildQuiz(config({ count: 0 }))).toEqual([]);

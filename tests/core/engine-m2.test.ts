@@ -3,7 +3,7 @@ import { generateQuestion } from '../../src/core/questions/generate';
 import { questionTypes } from '../../src/core/questions/registry';
 import type { QuestionTypeId } from '../../src/core/questions/types';
 import { defaultFilter } from '../../src/core/quiz/filter';
-import { buildQuiz, type QuizConfig } from '../../src/core/quiz/engine';
+import { buildQuiz, countUsableSubjects, type QuizConfig } from '../../src/core/quiz/engine';
 import { defaultSettings } from '../../src/core/quiz/settings';
 import { createRng } from '../../src/core/rng';
 import { getAllCountries, getCountries, getCountry, isFlagUnique } from '../../src/data';
@@ -125,13 +125,11 @@ describe('buildQuiz with modes, filters and counts', () => {
   });
   test('count "all" returns the eligible pool size, 500 clamps', () => {
     const all = buildQuiz(cfg({ count: 'all', typeIds: ['flag-to-country'] }));
-    expect(all).toHaveLength(197);
-    expect(buildQuiz(cfg({ count: 500, typeIds: ['flag-to-country'] }))).toHaveLength(197);
+    expect(all).toHaveLength(195); // 197 minus the look-alike pair Monaco/Indonesia
+    expect(buildQuiz(cfg({ count: 500, typeIds: ['flag-to-country'] }))).toHaveLength(195);
   });
-  test('a one-country pool gives one question with options clamped (no crash)', () => {
-    const qs = buildQuiz(cfg({ count: 10 }), [getCountry('ITA')]);
-    expect(qs).toHaveLength(1);
-    expect(qs[0].optionIds).toEqual(['ITA']);
+  test('a one-country pool gives no quiz (a question needs at least two options)', () => {
+    expect(buildQuiz(cfg({ count: 10 }), [getCountry('ITA')])).toEqual([]);
   });
   test('an empty pool gives an empty quiz', () => {
     expect(buildQuiz(cfg(), [])).toEqual([]);
@@ -180,5 +178,25 @@ describe('flag questions are never ambiguous, even with dependencies', () => {
         }
       }
     }
+  });
+});
+
+describe('a type needs at least two eligible countries to produce meaningful questions', () => {
+  test('LIE and MCO with capital-of: MCO has a same-name capital, so no quiz is possible', () => {
+    const two = [getCountry('LIE'), getCountry('MCO')];
+    expect(buildQuiz(cfg({ typeIds: ['capital-of'], answerModes: ['mcq'] }), two)).toEqual([]);
+    expect(buildQuiz(cfg({ typeIds: ['capital-of'], answerModes: ['boolean'] }), two)).toEqual([]);
+    expect(countUsableSubjects(cfg({ typeIds: ['capital-of'] }), two)).toBe(0);
+  });
+  test('with a third eligible country the quiz works and every question has at least 2 options', () => {
+    const three = [getCountry('LIE'), getCountry('AND'), getCountry('MCO')];
+    const qs = buildQuiz(cfg({ typeIds: ['capital-of'], count: 'all' }), three);
+    expect(qs).toHaveLength(2);
+    for (const q of qs) expect(q.optionIds).toHaveLength(2);
+    expect(countUsableSubjects(cfg({ typeIds: ['capital-of'] }), three)).toBe(2);
+  });
+  test('countUsableSubjects matches the number of questions for count "all"', () => {
+    const c = cfg({ count: 'all' });
+    expect(countUsableSubjects(c)).toBe(buildQuiz(c).length);
   });
 });

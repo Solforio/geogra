@@ -173,3 +173,45 @@ describe('starting a quiz', () => {
     expect(app.session!.questions.length).toBeGreaterThan(100);
   });
 });
+
+describe('settings are normalized when a quiz starts', () => {
+  test('an empty or too small timer value never reaches the session', async () => {
+    const { startQuizWith } = await import('../../src/ui/state.svelte');
+    startQuizWith({
+      ...structuredClone(defaultSettings),
+      timer: { mode: 'total', seconds: null as unknown as number },
+    });
+    expect(app.session!.config.timer.seconds).toBe(30);
+    startQuizWith({
+      ...structuredClone(defaultSettings),
+      timer: { mode: 'perQuestion', seconds: 1 },
+    });
+    expect(app.session!.config.timer.seconds).toBe(5);
+  });
+  test('a preset saved with an invalid timer is stored normalized', async () => {
+    const { savePreset } = await import('../../src/storage/presets');
+    const saved = savePreset('X', {
+      ...structuredClone(defaultSettings),
+      timer: { mode: 'total', seconds: 0 },
+    });
+    expect(saved[0].settings.timer.seconds).toBe(5);
+  });
+});
+
+describe('Start requires questions that can actually be built', () => {
+  test('two countries in the pool but no usable capital question: Start is disabled with a message', async () => {
+    Object.assign(settingsState.current, {
+      typeIds: ['capital-of'],
+      filter: {
+        ...structuredClone(defaultSettings.filter),
+        subregions: ['Western Europe'],
+        difficultyMin: 3,
+        difficultyMax: 3,
+      },
+    });
+    await openConfig();
+    poolLine(2); // Liechtenstein and Monaco, but Monaco's capital has its own name
+    expect(start().disabled).toBe(true);
+    expect(screen.getByText(/Nessuna domanda disponibile/)).toBeTruthy();
+  });
+});

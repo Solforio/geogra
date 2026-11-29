@@ -126,7 +126,17 @@ describe('flagKey', () => {
     expect(get('BES').flagKey).toBe(get('NLD').flagKey);
     expect(get('SHN').flagKey).toBe(get('GBR').flagKey);
   });
-  test('no two sovereign entries share a flagKey', () => {
-    expect(new Set(sov.map((c) => c.flagKey)).size).toBe(sov.length);
+  test('sovereign entries share a flagKey only inside the documented look-alike group Monaco/Indonesia', () => {
+    const groups = new Map<string, string[]>();
+    for (const c of sov) groups.set(c.flagKey, [...(groups.get(c.flagKey) ?? []), c.id]);
+    const shared = [...groups.values()].filter((g) => g.length > 1).map((g) => g.sort().join('='));
+    expect(shared).toEqual(['IDN=MCO']);
+  });
+});
+
+describe('Italian names of dependencies', () => {
+  test('Saint-Barthélemy and Guadalupa are named correctly', () => {
+    expect(get('BLM').names.it).toBe('Saint-Barthélemy');
+    expect(get('GLP').names.it).toBe('Guadalupa');
   });
 });
