@@ -1,0 +1,31 @@
+{
+  "MMR": { "it": ["Myanmar"], "en": ["Burma"] },
+  "CIV": { "it": ["Costa d'Avorio", "Côte d'Ivoire"], "en": ["Côte d'Ivoire", "Ivory Coast"] },
+  "SWZ": { "it": ["Swaziland"], "en": ["Swaziland"] },
+  "CPV": { "it": ["Capo Verde"], "en": ["Cape Verde"] },
+  "TLS": { "it": ["Timor Est"], "en": ["East Timor"] },
+  "USA": {
+    "it": ["USA", "Stati Uniti d'America"],
+    "en": ["USA", "United States of America", "America"]
+  },
+  "GBR": { "it": ["UK", "Gran Bretagna", "Inghilterra"], "en": ["UK", "Great Britain", "Britain"] },
+  "CZE": { "it": ["Cechia", "Repubblica Ceca"], "en": ["Czech Republic"] },
+  "MKD": { "it": ["Macedonia"], "en": ["Macedonia"] },
+  "COD": { "it": ["RD Congo", "Congo Kinshasa"], "en": ["DR Congo", "Congo-Kinshasa", "DRC"] },
+  "COG": { "it": ["Congo Brazzaville"], "en": ["Congo-Brazzaville", "Republic of the Congo"] },
+  "ARE": { "it": ["UAE"], "en": ["UAE"] },
+  "KOR": { "it": ["Corea del Sud"], "en": ["South Korea"] },
+  "PRK": { "it": ["Corea del Nord"], "en": ["North Korea"] },
+  "RUS": { "it": ["Federazione Russa"], "en": ["Russian Federation"] },
+  "VAT": {
+    "it": ["Vaticano", "Santa Sede", "Stato della Città del Vaticano"],
+    "en": ["Vatican", "Holy See"]
+  },
+  "PSE": { "it": ["Stato di Palestina"], "en": ["State of Palestine"] },
+  "TWN": { "it": ["Repubblica di Cina"], "en": ["Republic of China"] },
+  "XKX": { "it": ["Repubblica del Kosovo"], "en": ["Republic of Kosovo"] },
+  "TUR": { "it": ["Turkiye", "Türkiye"], "en": ["Turkiye", "Türkiye"] },
+  "NLD": { "it": ["Olanda"], "en": ["Holland"] },
+  "BRN": { "it": ["Brunei Darussalam"], "en": ["Brunei Darussalam"] },
+  "MHL": { "it": ["Isole Marshall"], "en": ["Marshall Islands"] }
+}

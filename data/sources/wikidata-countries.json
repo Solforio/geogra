@@ -1,0 +1,2402 @@
+[
+ {
+  "iso3": "AFG",
+  "qid": "Q889",
+  "sitelinks": 364,
+  "population": 41454761,
+  "capitals": [
+   {
+    "it": "Kabul",
+    "en": "Kabul"
+   }
+  ]
+ },
+ {
+  "iso3": "AGO",
+  "qid": "Q916",
+  "sitelinks": 325,
+  "population": 36749906,
+  "capitals": [
+   {
+    "it": "Luanda",
+    "en": "Luanda"
+   }
+  ]
+ },
+ {
+  "iso3": "ALB",
+  "qid": "Q222",
+  "sitelinks": 387,
+  "population": 2811655,
+  "capitals": [
+   {
+    "it": "Tirana",
+    "en": "Tirana"
+   }
+  ]
+ },
+ {
+  "iso3": "AND",
+  "qid": "Q228",
+  "sitelinks": 333,
+  "population": 89752,
+  "capitals": [
+   {
+    "it": "Andorra la Vella",
+    "en": "Andorra la Vella"
+   }
+  ]
+ },
+ {
+  "iso3": "ARE",
+  "qid": "Q878",
+  "sitelinks": 320,
+  "population": 9890400,
+  "capitals": [
+   {
+    "it": "Abu Dhabi",
+    "en": "Abu Dhabi"
+   }
+  ]
+ },
+ {
+  "iso3": "ARG",
+  "qid": "Q414",
+  "sitelinks": 372,
+  "population": 47327407,
+  "capitals": [
+   {
+    "it": "Buenos Aires",
+    "en": "Buenos Aires"
+   }
+  ]
+ },
+ {
+  "iso3": "ARM",
+  "qid": "Q399",
+  "sitelinks": 356,
+  "population": 2930450,
+  "capitals": [
+   {
+    "it": "Erevan",
+    "en": "Yerevan"
+   }
+  ]
+ },
+ {
+  "iso3": "ATG",
+  "qid": "Q781",
+  "sitelinks": 266,
+  "population": 101489,
+  "capitals": [
+   {
+    "it": "Saint John's",
+    "en": "St. John's"
+   }
+  ]
+ },
+ {
+  "iso3": "AUS",
+  "qid": "Q408",
+  "sitelinks": 400,
+  "population": 27614411,
+  "capitals": [
+   {
+    "it": "Canberra",
+    "en": "Canberra"
+   }
+  ]
+ },
+ {
+  "iso3": "AUT",
+  "qid": "Q40",
+  "sitelinks": 372,
+  "population": 8979894,
+  "capitals": [
+   {
+    "it": "Vienna",
+    "en": "Vienna"
+   }
+  ]
+ },
+ {
+  "iso3": "AZE",
+  "qid": "Q227",
+  "sitelinks": 364,
+  "population": 10180770,
+  "capitals": [
+   {
+    "it": "Baku",
+    "en": "Baku"
+   }
+  ]
+ },
+ {
+  "iso3": "BDI",
+  "qid": "Q967",
+  "sitelinks": 304,
+  "population": 13689450,
+  "capitals": [
+   {
+    "it": "Gitega",
+    "en": "Gitega"
+   }
+  ]
+ },
+ {
+  "iso3": "BEL",
+  "qid": "Q31",
+  "sitelinks": 385,
+  "population": 11825551,
+  "capitals": [
+   {
+    "it": "Bruxelles",
+    "en": "Brussels"
+   }
+  ]
+ },
+ {
+  "iso3": "BEN",
+  "qid": "Q962",
+  "sitelinks": 308,
+  "population": 14111034,
+  "capitals": [
+   {
+    "it": "Porto-Novo",
+    "en": "Porto-Novo"
+   },
+   {
+    "it": "Cotonou",
+    "en": "Cotonou"
+   }
+  ]
+ },
+ {
+  "iso3": "BFA",
+  "qid": "Q965",
+  "sitelinks": 309,
+  "population": 23025776,
+  "capitals": [
+   {
+    "it": "Ouagadougou",
+    "en": "Ouagadougou"
+   }
+  ]
+ },
+ {
+  "iso3": "BGD",
+  "qid": "Q902",
+  "sitelinks": 349,
+  "population": 171466990,
+  "capitals": [
+   {
+    "it": "Dacca",
+    "en": "Dhaka"
+   }
+  ]
+ },
+ {
+  "iso3": "BGR",
+  "qid": "Q219",
+  "sitelinks": 361,
+  "population": 6423207,
+  "capitals": [
+   {
+    "it": "Sofia",
+    "en": "Sofia"
+   }
+  ]
+ },
+ {
+  "iso3": "BHR",
+  "qid": "Q398",
+  "sitelinks": 307,
+  "population": 1569666,
+  "capitals": [
+   {
+    "it": "Manama",
+    "en": "Manama"
+   }
+  ]
+ },
+ {
+  "iso3": "BHS",
+  "qid": "Q778",
+  "sitelinks": 281,
+  "population": 399440,
+  "capitals": [
+   {
+    "it": "Nassau",
+    "en": "Nassau"
+   }
+  ]
+ },
+ {
+  "iso3": "BIH",
+  "qid": "Q225",
+  "sitelinks": 342,
+  "population": 3816459,
+  "capitals": [
+   {
+    "it": "Sarajevo",
+    "en": "Sarajevo"
+   }
+  ]
+ },
+ {
+  "iso3": "BLR",
+  "qid": "Q184",
+  "sitelinks": 360,
+  "population": 9056080,
+  "capitals": [
+   {
+    "it": "Minsk",
+    "en": "Minsk"
+   }
+  ]
+ },
+ {
+  "iso3": "BLZ",
+  "qid": "Q242",
+  "sitelinks": 282,
+  "population": 411106,
+  "capitals": [
+   {
+    "it": "Belmopan",
+    "en": "Belmopan"
+   }
+  ]
+ },
+ {
+  "iso3": "BOL",
+  "qid": "Q750",
+  "sitelinks": 314,
+  "population": 12244159,
+  "capitals": [
+   {
+    "it": "La Paz",
+    "en": "La Paz"
+   },
+   {
+    "it": "Sucre",
+    "en": "Sucre"
+   }
+  ]
+ },
+ {
+  "iso3": "BRA",
+  "qid": "Q155",
+  "sitelinks": 387,
+  "population": 214211951,
+  "capitals": [
+   {
+    "it": "Brasilia",
+    "en": "Brasília"
+   }
+  ]
+ },
+ {
+  "iso3": "BRB",
+  "qid": "Q244",
+  "sitelinks": 278,
+  "population": 303431,
+  "capitals": [
+   {
+    "it": "Bridgetown",
+    "en": "Bridgetown"
+   }
+  ]
+ },
+ {
+  "iso3": "BRN",
+  "qid": "Q921",
+  "sitelinks": 298,
+  "population": 458949,
+  "capitals": [
+   {
+    "it": "Bandar Seri Begawan",
+    "en": "Bandar Seri Begawan"
+   }
+  ]
+ },
+ {
+  "iso3": "BTN",
+  "qid": "Q917",
+  "sitelinks": 306,
+  "population": 787424,
+  "capitals": [
+   {
+    "it": "Thimphu",
+    "en": "Thimphu"
+   }
+  ]
+ },
+ {
+  "iso3": "BWA",
+  "qid": "Q963",
+  "sitelinks": 315,
+  "population": 2480244,
+  "capitals": [
+   {
+    "it": "Gaborone",
+    "en": "Gaborone"
+   }
+  ]
+ },
+ {
+  "iso3": "CAF",
+  "qid": "Q929",
+  "sitelinks": 302,
+  "population": 5152421,
+  "capitals": [
+   {
+    "it": "Bangui",
+    "en": "Bangui"
+   }
+  ]
+ },
+ {
+  "iso3": "CAN",
+  "qid": "Q16",
+  "sitelinks": 398,
+  "population": 36991981,
+  "capitals": [
+   {
+    "it": "Ottawa",
+    "en": "Ottawa"
+   }
+  ]
+ },
+ {
+  "iso3": "CHE",
+  "qid": "Q39",
+  "sitelinks": 387,
+  "population": 9104063,
+  "capitals": [
+   {
+    "it": "Berna",
+    "en": "Bern"
+   }
+  ]
+ },
+ {
+  "iso3": "CHL",
+  "qid": "Q298",
+  "sitelinks": 384,
+  "population": 19458000,
+  "capitals": [
+   {
+    "it": "Santiago del Cile",
+    "en": "Santiago"
+   }
+  ]
+ },
+ {
+  "iso3": "CHN",
+  "qid": "Q148",
+  "sitelinks": 401,
+  "population": 1404890000,
+  "capitals": [
+   {
+    "it": "Pechino",
+    "en": "Beijing"
+   }
+  ]
+ },
+ {
+  "iso3": "CIV",
+  "qid": "Q1008",
+  "sitelinks": 314,
+  "population": 31165654,
+  "capitals": [
+   {
+    "it": "Yamoussoukro",
+    "en": "Yamoussoukro"
+   }
+  ]
+ },
+ {
+  "iso3": "CMR",
+  "qid": "Q1009",
+  "sitelinks": 314,
+  "population": 28372687,
+  "capitals": [
+   {
+    "it": "Yaoundé",
+    "en": "Yaoundé"
+   }
+  ]
+ },
+ {
+  "iso3": "COD",
+  "qid": "Q974",
+  "sitelinks": 335,
+  "population": 105789731,
+  "capitals": [
+   {
+    "it": "Kinshasa",
+    "en": "Kinshasa"
+   }
+  ]
+ },
+ {
+  "iso3": "COG",
+  "qid": "Q971",
+  "sitelinks": 300,
+  "population": 6142180,
+  "capitals": [
+   {
+    "it": "Brazzaville",
+    "en": "Brazzaville"
+   }
+  ]
+ },
+ {
+  "iso3": "COL",
+  "qid": "Q739",
+  "sitelinks": 367,
+  "population": 52321152,
+  "capitals": [
+   {
+    "it": "Bogotà",
+    "en": "Bogotá"
+   }
+  ]
+ },
+ {
+  "iso3": "COM",
+  "qid": "Q970",
+  "sitelinks": 284,
+  "population": 902348,
+  "capitals": [
+   {
+    "it": "Moroni",
+    "en": "Moroni"
+   }
+  ]
+ },
+ {
+  "iso3": "CPV",
+  "qid": "Q1011",
+  "sitelinks": 293,
+  "population": 555988,
+  "capitals": [
+   {
+    "it": "Praia",
+    "en": "Praia"
+   }
+  ]
+ },
+ {
+  "iso3": "CRI",
+  "qid": "Q800",
+  "sitelinks": 302,
+  "population": 5265575,
+  "capitals": [
+   {
+    "it": "San José",
+    "en": "San José"
+   }
+  ]
+ },
+ {
+  "iso3": "CUB",
+  "qid": "Q241",
+  "sitelinks": 312,
+  "population": 10985974,
+  "capitals": [
+   {
+    "it": "L'Avana",
+    "en": "Havana"
+   }
+  ]
+ },
+ {
+  "iso3": "CYP",
+  "qid": "Q229",
+  "sitelinks": 327,
+  "population": 1344976,
+  "capitals": [
+   {
+    "it": "Nicosia",
+    "en": "Nicosia"
+   }
+  ]
+ },
+ {
+  "iso3": "CZE",
+  "qid": "Q213",
+  "sitelinks": 355,
+  "population": 10909500,
+  "capitals": [
+   {
+    "it": "Praga",
+    "en": "Prague"
+   }
+  ]
+ },
+ {
+  "iso3": "DEU",
+  "qid": "Q183",
+  "sitelinks": 405,
+  "population": 83467117,
+  "capitals": [
+   {
+    "it": "Berlino",
+    "en": "Berlin"
+   }
+  ]
+ },
+ {
+  "iso3": "DJI",
+  "qid": "Q977",
+  "sitelinks": 300,
+  "population": 1152944,
+  "capitals": [
+   {
+    "it": "Gibuti",
+    "en": "Djibouti"
+   }
+  ]
+ },
+ {
+  "iso3": "DMA",
+  "qid": "Q784",
+  "sitelinks": 268,
+  "population": 74656,
+  "capitals": [
+   {
+    "it": "Roseau",
+    "en": "Roseau"
+   }
+  ]
+ },
+ {
+  "iso3": "DNK",
+  "qid": "Q35",
+  "sitelinks": 369,
+  "population": 5822863,
+  "capitals": [
+   {
+    "it": "Copenaghen",
+    "en": "Copenhagen"
+   }
+  ]
+ },
+ {
+  "iso3": "DOM",
+  "qid": "Q786",
+  "sitelinks": 282,
+  "population": 10760028,
+  "capitals": [
+   {
+    "it": "Santo Domingo",
+    "en": "Santo Domingo"
+   }
+  ]
+ },
+ {
+  "iso3": "DZA",
+  "qid": "Q262",
+  "sitelinks": 374,
+  "population": 46164219,
+  "capitals": [
+   {
+    "it": "Algeri",
+    "en": "Algiers"
+   }
+  ]
+ },
+ {
+  "iso3": "ECU",
+  "qid": "Q736",
+  "sitelinks": 317,
+  "population": 16938986,
+  "capitals": [
+   {
+    "it": "Quito",
+    "en": "Quito"
+   }
+  ]
+ },
+ {
+  "iso3": "EGY",
+  "qid": "Q79",
+  "sitelinks": 392,
+  "population": 114535772,
+  "capitals": [
+   {
+    "it": "Il Cairo",
+    "en": "Cairo"
+   }
+  ]
+ },
+ {
+  "iso3": "ERI",
+  "qid": "Q986",
+  "sitelinks": 309,
+  "population": 3497000,
+  "capitals": [
+   {
+    "it": "Asmara",
+    "en": "Asmara"
+   }
+  ]
+ },
+ {
+  "iso3": "ESP",
+  "qid": "Q29",
+  "sitelinks": 397,
+  "population": 48592909,
+  "capitals": [
+   {
+    "it": "Madrid",
+    "en": "Madrid"
+   }
+  ]
+ },
+ {
+  "iso3": "EST",
+  "qid": "Q191",
+  "sitelinks": 354,
+  "population": 1369995,
+  "capitals": [
+   {
+    "it": "Tallinn",
+    "en": "Tallinn"
+   }
+  ]
+ },
+ {
+  "iso3": "ETH",
+  "qid": "Q115",
+  "sitelinks": 348,
+  "population": 128691692,
+  "capitals": [
+   {
+    "it": "Addis Abeba",
+    "en": "Addis Ababa"
+   }
+  ]
+ },
+ {
+  "iso3": "FIN",
+  "qid": "Q33",
+  "sitelinks": 403,
+  "population": 5652881,
+  "capitals": [
+   {
+    "it": "Helsinki",
+    "en": "Helsinki"
+   }
+  ]
+ },
+ {
+  "iso3": "FJI",
+  "qid": "Q712",
+  "sitelinks": 282,
+  "population": 926276,
+  "capitals": [
+   {
+    "it": "Suva",
+    "en": "Suva"
+   }
+  ]
+ },
+ {
+  "iso3": "FRA",
+  "qid": "Q142",
+  "sitelinks": 428,
+  "population": 68605616,
+  "capitals": [
+   {
+    "it": "Parigi",
+    "en": "Paris"
+   }
+  ]
+ },
+ {
+  "iso3": "FSM",
+  "qid": "Q702",
+  "sitelinks": 225,
+  "population": 75817,
+  "capitals": [
+   {
+    "it": "Palikir",
+    "en": "Palikir"
+   }
+  ]
+ },
+ {
+  "iso3": "GAB",
+  "qid": "Q1000",
+  "sitelinks": 296,
+  "population": 2025137,
+  "capitals": [
+   {
+    "it": "Libreville",
+    "en": "Libreville"
+   }
+  ]
+ },
+ {
+  "iso3": "GBR",
+  "qid": "Q145",
+  "sitelinks": 396,
+  "population": 67326569,
+  "capitals": [
+   {
+    "it": "Londra",
+    "en": "London"
+   }
+  ]
+ },
+ {
+  "iso3": "GEO",
+  "qid": "Q230",
+  "sitelinks": 351,
+  "population": 3929581,
+  "capitals": [
+   {
+    "it": "Tbilisi",
+    "en": "Tbilisi"
+   }
+  ]
+ },
+ {
+  "iso3": "GHA",
+  "qid": "Q117",
+  "sitelinks": 326,
+  "population": 32833031,
+  "capitals": [
+   {
+    "it": "Accra",
+    "en": "Accra"
+   }
+  ]
+ },
+ {
+  "iso3": "GIN",
+  "qid": "Q1006",
+  "sitelinks": 301,
+  "population": 17521167,
+  "capitals": [
+   {
+    "it": "Conakry",
+    "en": "Conakry"
+   }
+  ]
+ },
+ {
+  "iso3": "GMB",
+  "qid": "Q1005",
+  "sitelinks": 301,
+  "population": 2639916,
+  "capitals": [
+   {
+    "it": "Banjul",
+    "en": "Banjul"
+   }
+  ]
+ },
+ {
+  "iso3": "GNB",
+  "qid": "Q1007",
+  "sitelinks": 300,
+  "population": 1861283,
+  "capitals": [
+   {
+    "it": "Bissau",
+    "en": "Bissau"
+   }
+  ]
+ },
+ {
+  "iso3": "GNQ",
+  "qid": "Q983",
+  "sitelinks": 285,
+  "population": 1847549,
+  "capitals": [
+   {
+    "it": "Ciudad de la Paz",
+    "en": "Ciudad de la Paz"
+   }
+  ]
+ },
+ {
+  "iso3": "GRC",
+  "qid": "Q41",
+  "sitelinks": 378,
+  "population": 10482487,
+  "capitals": [
+   {
+    "it": "Atene",
+    "en": "Athens"
+   }
+  ]
+ },
+ {
+  "iso3": "GRD",
+  "qid": "Q769",
+  "sitelinks": 253,
+  "population": 114299,
+  "capitals": [
+   {
+    "it": "Saint George's",
+    "en": "St. George's"
+   }
+  ]
+ },
+ {
+  "iso3": "GTM",
+  "qid": "Q774",
+  "sitelinks": 283,
+  "population": 17263239,
+  "capitals": [
+   {
+    "it": "Città del Guatemala",
+    "en": "Guatemala City"
+   }
+  ]
+ },
+ {
+  "iso3": "GUY",
+  "qid": "Q734",
+  "sitelinks": 287,
+  "population": 878674,
+  "capitals": [
+   {
+    "it": "Georgetown",
+    "en": "Georgetown"
+   }
+  ]
+ },
+ {
+  "iso3": "HND",
+  "qid": "Q783",
+  "sitelinks": 301,
+  "population": 8303771,
+  "capitals": [
+   {
+    "it": "Tegucigalpa",
+    "en": "Tegucigalpa"
+   }
+  ]
+ },
+ {
+  "iso3": "HRV",
+  "qid": "Q224",
+  "sitelinks": 357,
+  "population": 3871833,
+  "capitals": [
+   {
+    "it": "Zagabria",
+    "en": "Zagreb"
+   }
+  ]
+ },
+ {
+  "iso3": "HTI",
+  "qid": "Q790",
+  "sitelinks": 294,
+  "population": 10981229,
+  "capitals": [
+   {
+    "it": "Port-au-Prince",
+    "en": "Port-au-Prince"
+   }
+  ]
+ },
+ {
+  "iso3": "HUN",
+  "qid": "Q28",
+  "sitelinks": 359,
+  "population": 9603634,
+  "capitals": [
+   {
+    "it": "Budapest",
+    "en": "Budapest"
+   }
+  ]
+ },
+ {
+  "iso3": "IDN",
+  "qid": "Q252",
+  "sitelinks": 366,
+  "population": 275439000,
+  "capitals": [
+   {
+    "it": "Giacarta",
+    "en": "Jakarta"
+   }
+  ]
+ },
+ {
+  "iso3": "IND",
+  "qid": "Q668",
+  "sitelinks": 404,
+  "population": 1326093247,
+  "capitals": [
+   {
+    "it": "Nuova Delhi",
+    "en": "New Delhi"
+   }
+  ]
+ },
+ {
+  "iso3": "IRL",
+  "qid": "Q27",
+  "sitelinks": 343,
+  "population": 5149139,
+  "capitals": [
+   {
+    "it": "Dublino",
+    "en": "Dublin"
+   }
+  ]
+ },
+ {
+  "iso3": "IRN",
+  "qid": "Q794",
+  "sitelinks": 378,
+  "population": 92417700,
+  "capitals": [
+   {
+    "it": "Teheran",
+    "en": "Tehran"
+   }
+  ]
+ },
+ {
+  "iso3": "IRQ",
+  "qid": "Q796",
+  "sitelinks": 350,
+  "population": 38274618,
+  "capitals": [
+   {
+    "it": "Baghdad",
+    "en": "Baghdad"
+   }
+  ]
+ },
+ {
+  "iso3": "ISL",
+  "qid": "Q189",
+  "sitelinks": 356,
+  "population": 364260,
+  "capitals": [
+   {
+    "it": "Reykjavík",
+    "en": "Reykjavík"
+   }
+  ]
+ },
+ {
+  "iso3": "ISR",
+  "qid": "Q801",
+  "sitelinks": 380,
+  "population": 9840000,
+  "capitals": [
+   {
+    "it": "Gerusalemme",
+    "en": "Jerusalem"
+   }
+  ]
+ },
+ {
+  "iso3": "ITA",
+  "qid": "Q38",
+  "sitelinks": 409,
+  "population": 58850717,
+  "capitals": [
+   {
+    "it": "Roma",
+    "en": "Rome"
+   }
+  ]
+ },
+ {
+  "iso3": "JAM",
+  "qid": "Q766",
+  "sitelinks": 283,
+  "population": 2697983,
+  "capitals": [
+   {
+    "it": "Kingston",
+    "en": "Kingston"
+   }
+  ]
+ },
+ {
+  "iso3": "JOR",
+  "qid": "Q810",
+  "sitelinks": 314,
+  "population": 10428241,
+  "capitals": [
+   {
+    "it": "Amman",
+    "en": "Amman"
+   }
+  ]
+ },
+ {
+  "iso3": "JPN",
+  "qid": "Q17",
+  "sitelinks": 419,
+  "population": 123802000,
+  "capitals": [
+   {
+    "it": "Tokyo",
+    "en": "Tokyo"
+   }
+  ]
+ },
+ {
+  "iso3": "KAZ",
+  "qid": "Q232",
+  "sitelinks": 350,
+  "population": 20139914,
+  "capitals": [
+   {
+    "it": "Astana",
+    "en": "Astana"
+   }
+  ]
+ },
+ {
+  "iso3": "KEN",
+  "qid": "Q114",
+  "sitelinks": 338,
+  "population": 48468138,
+  "capitals": [
+   {
+    "it": "Nairobi",
+    "en": "Nairobi"
+   }
+  ]
+ },
+ {
+  "iso3": "KGZ",
+  "qid": "Q813",
+  "sitelinks": 321,
+  "population": 7281800,
+  "capitals": [
+   {
+    "it": "Biškek",
+    "en": "Bishkek"
+   }
+  ]
+ },
+ {
+  "iso3": "KHM",
+  "qid": "Q424",
+  "sitelinks": 332,
+  "population": 17423880,
+  "capitals": [
+   {
+    "it": "Phnom Penh",
+    "en": "Phnom Penh"
+   }
+  ]
+ },
+ {
+  "iso3": "KIR",
+  "qid": "Q710",
+  "sitelinks": 251,
+  "population": 134518,
+  "capitals": [
+   {
+    "it": "Tarawa Sud",
+    "en": "South Tarawa"
+   }
+  ]
+ },
+ {
+  "iso3": "KNA",
+  "qid": "Q763",
+  "sitelinks": 239,
+  "population": 46922,
+  "capitals": [
+   {
+    "it": "Basseterre",
+    "en": "Basseterre"
+   }
+  ]
+ },
+ {
+  "iso3": "KOR",
+  "qid": "Q884",
+  "sitelinks": 356,
+  "population": 51466201,
+  "capitals": [
+   {
+    "it": "Seul",
+    "en": "Seoul"
+   }
+  ]
+ },
+ {
+  "iso3": "KWT",
+  "qid": "Q817",
+  "sitelinks": 306,
+  "population": 4464000,
+  "capitals": [
+   {
+    "it": "Al Kuwait",
+    "en": "Kuwait City"
+   }
+  ]
+ },
+ {
+  "iso3": "LAO",
+  "qid": "Q819",
+  "sitelinks": 318,
+  "population": 6858160,
+  "capitals": [
+   {
+    "it": "Vientiane",
+    "en": "Vientiane"
+   }
+  ]
+ },
+ {
+  "iso3": "LBN",
+  "qid": "Q822",
+  "sitelinks": 330,
+  "population": 6100075,
+  "capitals": [
+   {
+    "it": "Beirut",
+    "en": "Beirut"
+   }
+  ]
+ },
+ {
+  "iso3": "LBR",
+  "qid": "Q1014",
+  "sitelinks": 292,
+  "population": 5214030,
+  "capitals": [
+   {
+    "it": "Monrovia",
+    "en": "Monrovia"
+   }
+  ]
+ },
+ {
+  "iso3": "LBY",
+  "qid": "Q1016",
+  "sitelinks": 334,
+  "population": 7381023,
+  "capitals": [
+   {
+    "it": "Tripoli",
+    "en": "Tripoli"
+   }
+  ]
+ },
+ {
+  "iso3": "LCA",
+  "qid": "Q760",
+  "sitelinks": 236,
+  "population": 167591,
+  "capitals": [
+   {
+    "it": "Castries",
+    "en": "Castries"
+   }
+  ]
+ },
+ {
+  "iso3": "LIE",
+  "qid": "Q347",
+  "sitelinks": 316,
+  "population": 37922,
+  "capitals": [
+   {
+    "it": "Vaduz",
+    "en": "Vaduz"
+   }
+  ]
+ },
+ {
+  "iso3": "LKA",
+  "qid": "Q854",
+  "sitelinks": 311,
+  "population": 21444000,
+  "capitals": [
+   {
+    "it": "Sri Jayawardenapura Kotte",
+    "en": "Sri Jayawardenepura Kotte"
+   },
+   {
+    "it": "Colombo",
+    "en": "Colombo"
+   }
+  ]
+ },
+ {
+  "iso3": "LSO",
+  "qid": "Q1013",
+  "sitelinks": 283,
+  "population": 2007201,
+  "capitals": [
+   {
+    "it": "Maseru",
+    "en": "Maseru"
+   }
+  ]
+ },
+ {
+  "iso3": "LTU",
+  "qid": "Q37",
+  "sitelinks": 352,
+  "population": 2860002,
+  "capitals": [
+   {
+    "it": "Vilnius",
+    "en": "Vilnius"
+   }
+  ]
+ },
+ {
+  "iso3": "LUX",
+  "qid": "Q32",
+  "sitelinks": 335,
+  "population": 690959,
+  "capitals": [
+   {
+    "it": "Lussemburgo",
+    "en": "Luxembourg"
+   }
+  ]
+ },
+ {
+  "iso3": "LVA",
+  "qid": "Q211",
+  "sitelinks": 336,
+  "population": 1845096,
+  "capitals": [
+   {
+    "it": "Riga",
+    "en": "Riga"
+   }
+  ]
+ },
+ {
+  "iso3": "MAR",
+  "qid": "Q1028",
+  "sitelinks": 335,
+  "population": 36828330,
+  "capitals": [
+   {
+    "it": "Rabat",
+    "en": "Rabat"
+   }
+  ]
+ },
+ {
+  "iso3": "MCO",
+  "qid": "Q235",
+  "sitelinks": 322,
+  "population": 38857,
+  "capitals": [
+   {
+    "it": "Principato di Monaco",
+    "en": "Monaco"
+   }
+  ]
+ },
+ {
+  "iso3": "MDA",
+  "qid": "Q217",
+  "sitelinks": 331,
+  "population": 2409207,
+  "capitals": [
+   {
+    "it": "Chișinău",
+    "en": "Chișinău"
+   }
+  ]
+ },
+ {
+  "iso3": "MDG",
+  "qid": "Q1019",
+  "sitelinks": 321,
+  "population": 31964956,
+  "capitals": [
+   {
+    "it": "Antananarivo",
+    "en": "Antananarivo"
+   }
+  ]
+ },
+ {
+  "iso3": "MDV",
+  "qid": "Q826",
+  "sitelinks": 291,
+  "population": 436330,
+  "capitals": [
+   {
+    "it": "Male",
+    "en": "Malé"
+   }
+  ]
+ },
+ {
+  "iso3": "MEX",
+  "qid": "Q96",
+  "sitelinks": 402,
+  "population": 132274416,
+  "capitals": [
+   {
+    "it": "Città del Messico",
+    "en": "Mexico City"
+   }
+  ]
+ },
+ {
+  "iso3": "MHL",
+  "qid": "Q709",
+  "sitelinks": 238,
+  "population": 53127,
+  "capitals": [
+   {
+    "it": "Majuro",
+    "en": "Majuro"
+   }
+  ]
+ },
+ {
+  "iso3": "MKD",
+  "qid": "Q221",
+  "sitelinks": 327,
+  "population": 1836713,
+  "capitals": [
+   {
+    "it": "Skopje",
+    "en": "Skopje"
+   }
+  ]
+ },
+ {
+  "iso3": "MLI",
+  "qid": "Q912",
+  "sitelinks": 312,
+  "population": 22395489,
+  "capitals": [
+   {
+    "it": "Bamako",
+    "en": "Bamako"
+   }
+  ]
+ },
+ {
+  "iso3": "MLT",
+  "qid": "Q233",
+  "sitelinks": 327,
+  "population": 553214,
+  "capitals": [
+   {
+    "it": "La Valletta",
+    "en": "Valletta"
+   }
+  ]
+ },
+ {
+  "iso3": "MMR",
+  "qid": "Q836",
+  "sitelinks": 318,
+  "population": 53370609,
+  "capitals": [
+   {
+    "it": "Naypyidaw",
+    "en": "Naypyidaw"
+   }
+  ]
+ },
+ {
+  "iso3": "MNE",
+  "qid": "Q236",
+  "sitelinks": 323,
+  "population": 617213,
+  "capitals": [
+   {
+    "it": "Podgorica",
+    "en": "Podgorica"
+   }
+  ]
+ },
+ {
+  "iso3": "MNG",
+  "qid": "Q711",
+  "sitelinks": 323,
+  "population": 3409939,
+  "capitals": [
+   {
+    "it": "Ulan Bator",
+    "en": "Ulaanbaatar"
+   }
+  ]
+ },
+ {
+  "iso3": "MOZ",
+  "qid": "Q1029",
+  "sitelinks": 303,
+  "population": 29668834,
+  "capitals": [
+   {
+    "it": "Maputo",
+    "en": "Maputo"
+   }
+  ]
+ },
+ {
+  "iso3": "MRT",
+  "qid": "Q1025",
+  "sitelinks": 306,
+  "population": 4736139,
+  "capitals": [
+   {
+    "it": "Nouakchott",
+    "en": "Nouakchott"
+   }
+  ]
+ },
+ {
+  "iso3": "MUS",
+  "qid": "Q1027",
+  "sitelinks": 285,
+  "population": 1264613,
+  "capitals": [
+   {
+    "it": "Port Louis",
+    "en": "Port Louis"
+   }
+  ]
+ },
+ {
+  "iso3": "MWI",
+  "qid": "Q1020",
+  "sitelinks": 298,
+  "population": 17563749,
+  "capitals": [
+   {
+    "it": "Lilongwe",
+    "en": "Lilongwe"
+   }
+  ]
+ },
+ {
+  "iso3": "MYS",
+  "qid": "Q833",
+  "sitelinks": 342,
+  "population": 34231700,
+  "capitals": [
+   {
+    "it": "Kuala Lumpur",
+    "en": "Kuala Lumpur"
+   },
+   {
+    "it": "Putrajaya",
+    "en": "Putrajaya"
+   }
+  ]
+ },
+ {
+  "iso3": "NAM",
+  "qid": "Q1030",
+  "sitelinks": 317,
+  "population": 2533794,
+  "capitals": [
+   {
+    "it": "Windhoek",
+    "en": "Windhoek"
+   }
+  ]
+ },
+ {
+  "iso3": "NER",
+  "qid": "Q1032",
+  "sitelinks": 302,
+  "population": 21477348,
+  "capitals": [
+   {
+    "it": "Niamey",
+    "en": "Niamey"
+   }
+  ]
+ },
+ {
+  "iso3": "NGA",
+  "qid": "Q1033",
+  "sitelinks": 350,
+  "population": 211400708,
+  "capitals": [
+   {
+    "it": null,
+    "en": "Abuja"
+   }
+  ]
+ },
+ {
+  "iso3": "NIC",
+  "qid": "Q811",
+  "sitelinks": 284,
+  "population": 5142098,
+  "capitals": [
+   {
+    "it": "Managua",
+    "en": "Managua"
+   }
+  ]
+ },
+ {
+  "iso3": "NLD",
+  "qid": "Q55",
+  "sitelinks": 375,
+  "population": 17942942,
+  "capitals": [
+   {
+    "it": "Amsterdam",
+    "en": "Amsterdam"
+   }
+  ]
+ },
+ {
+  "iso3": "NOR",
+  "qid": "Q20",
+  "sitelinks": 394,
+  "population": 5627400,
+  "capitals": [
+   {
+    "it": null,
+    "en": null
+   }
+  ]
+ },
+ {
+  "iso3": "NPL",
+  "qid": "Q837",
+  "sitelinks": 325,
+  "population": 29164578,
+  "capitals": [
+   {
+    "it": "Katmandu",
+    "en": "Kathmandu"
+   }
+  ]
+ },
+ {
+  "iso3": "NRU",
+  "qid": "Q697",
+  "sitelinks": 266,
+  "population": 13650,
+  "capitals": [
+   {
+    "it": "Yaren",
+    "en": "Yaren District"
+   }
+  ]
+ },
+ {
+  "iso3": "NZL",
+  "qid": "Q664",
+  "sitelinks": 353,
+  "population": 5307800,
+  "capitals": [
+   {
+    "it": "Wellington",
+    "en": "Wellington"
+   }
+  ]
+ },
+ {
+  "iso3": "OMN",
+  "qid": "Q842",
+  "sitelinks": 298,
+  "population": 4829480,
+  "capitals": [
+   {
+    "it": "Mascate",
+    "en": "Muscat"
+   }
+  ]
+ },
+ {
+  "iso3": "PAK",
+  "qid": "Q843",
+  "sitelinks": 357,
+  "population": 223773700,
+  "capitals": [
+   {
+    "it": "Islamabad",
+    "en": "Islamabad"
+   }
+  ]
+ },
+ {
+  "iso3": "PAN",
+  "qid": "Q804",
+  "sitelinks": 304,
+  "population": 4570133,
+  "capitals": [
+   {
+    "it": "Panama",
+    "en": "Panama City"
+   }
+  ]
+ },
+ {
+  "iso3": "PER",
+  "qid": "Q419",
+  "sitelinks": 333,
+  "population": 34157732,
+  "capitals": [
+   {
+    "it": "Lima",
+    "en": "Lima"
+   }
+  ]
+ },
+ {
+  "iso3": "PHL",
+  "qid": "Q928",
+  "sitelinks": 335,
+  "population": 112729484,
+  "capitals": [
+   {
+    "it": "Manila",
+    "en": "Manila"
+   }
+  ]
+ },
+ {
+  "iso3": "PLW",
+  "qid": "Q695",
+  "sitelinks": 259,
+  "population": 21729,
+  "capitals": [
+   {
+    "it": "Ngerulmud",
+    "en": "Ngerulmud"
+   }
+  ]
+ },
+ {
+  "iso3": "PNG",
+  "qid": "Q691",
+  "sitelinks": 289,
+  "population": 8935000,
+  "capitals": [
+   {
+    "it": "Port Moresby",
+    "en": "Port Moresby"
+   }
+  ]
+ },
+ {
+  "iso3": "POL",
+  "qid": "Q36",
+  "sitelinks": 391,
+  "population": 37563071,
+  "capitals": [
+   {
+    "it": "Varsavia",
+    "en": "Warsaw"
+   }
+  ]
+ },
+ {
+  "iso3": "PRK",
+  "qid": "Q423",
+  "sitelinks": 314,
+  "population": 26418204,
+  "capitals": [
+   {
+    "it": "Pyongyang",
+    "en": "Pyongyang"
+   }
+  ]
+ },
+ {
+  "iso3": "PRT",
+  "qid": "Q45",
+  "sitelinks": 373,
+  "population": 10347892,
+  "capitals": [
+   {
+    "it": "Lisbona",
+    "en": "Lisbon"
+   }
+  ]
+ },
+ {
+  "iso3": "PRY",
+  "qid": "Q733",
+  "sitelinks": 312,
+  "population": 6811297,
+  "capitals": [
+   {
+    "it": "Asunción",
+    "en": "Asunción"
+   }
+  ]
+ },
+ {
+  "iso3": "PSE",
+  "qid": "Q219060",
+  "sitelinks": 226,
+  "population": 5227193,
+  "capitals": [
+   {
+    "it": "Ramallah",
+    "en": "Ramallah"
+   },
+   {
+    "it": "Gerusalemme Est",
+    "en": "East Jerusalem"
+   }
+  ]
+ },
+ {
+  "iso3": "QAT",
+  "qid": "Q846",
+  "sitelinks": 291,
+  "population": 2639211,
+  "capitals": [
+   {
+    "it": "Doha",
+    "en": "Doha"
+   }
+  ]
+ },
+ {
+  "iso3": "ROU",
+  "qid": "Q218",
+  "sitelinks": 349,
+  "population": 19053815,
+  "capitals": [
+   {
+    "it": "Bucarest",
+    "en": "Bucharest"
+   }
+  ]
+ },
+ {
+  "iso3": "RUS",
+  "qid": "Q159",
+  "sitelinks": 421,
+  "population": 146119928,
+  "capitals": [
+   {
+    "it": "Mosca",
+    "en": "Moscow"
+   }
+  ]
+ },
+ {
+  "iso3": "RWA",
+  "qid": "Q1037",
+  "sitelinks": 303,
+  "population": 14569341,
+  "capitals": [
+   {
+    "it": "Kigali",
+    "en": "Kigali"
+   }
+  ]
+ },
+ {
+  "iso3": "SAU",
+  "qid": "Q851",
+  "sitelinks": 351,
+  "population": 33000000,
+  "capitals": [
+   {
+    "it": "Riad",
+    "en": "Riyadh"
+   }
+  ]
+ },
+ {
+  "iso3": "SDN",
+  "qid": "Q1049",
+  "sitelinks": 335,
+  "population": 40533330,
+  "capitals": [
+   {
+    "it": "Khartum",
+    "en": "Khartoum"
+   }
+  ]
+ },
+ {
+  "iso3": "SEN",
+  "qid": "Q1041",
+  "sitelinks": 309,
+  "population": 16876720,
+  "capitals": [
+   {
+    "it": "Dakar",
+    "en": "Dakar"
+   }
+  ]
+ },
+ {
+  "iso3": "SGP",
+  "qid": "Q334",
+  "sitelinks": 333,
+  "population": 5866139,
+  "capitals": [
+   {
+    "it": "Singapore",
+    "en": "Singapore"
+   }
+  ]
+ },
+ {
+  "iso3": "SLB",
+  "qid": "Q685",
+  "sitelinks": 245,
+  "population": 611343,
+  "capitals": [
+   {
+    "it": "Honiara",
+    "en": "Honiara"
+   }
+  ]
+ },
+ {
+  "iso3": "SLE",
+  "qid": "Q1044",
+  "sitelinks": 294,
+  "population": 7557212,
+  "capitals": [
+   {
+    "it": "Freetown",
+    "en": "Freetown"
+   }
+  ]
+ },
+ {
+  "iso3": "SLV",
+  "qid": "Q792",
+  "sitelinks": 289,
+  "population": 6029976,
+  "capitals": [
+   {
+    "it": "San Salvador",
+    "en": "San Salvador"
+   }
+  ]
+ },
+ {
+  "iso3": "SMR",
+  "qid": "Q238",
+  "sitelinks": 314,
+  "population": 34167,
+  "capitals": [
+   {
+    "it": "San Marino",
+    "en": "San Marino"
+   }
+  ]
+ },
+ {
+  "iso3": "SOM",
+  "qid": "Q1045",
+  "sitelinks": 326,
+  "population": 11031386,
+  "capitals": [
+   {
+    "it": "Mogadiscio",
+    "en": "Mogadishu"
+   }
+  ]
+ },
+ {
+  "iso3": "SRB",
+  "qid": "Q403",
+  "sitelinks": 352,
+  "population": 6605168,
+  "capitals": [
+   {
+    "it": "Belgrado",
+    "en": "Belgrade"
+   }
+  ]
+ },
+ {
+  "iso3": "SSD",
+  "qid": "Q958",
+  "sitelinks": 283,
+  "population": 12575714,
+  "capitals": [
+   {
+    "it": "Giuba",
+    "en": "Juba"
+   }
+  ]
+ },
+ {
+  "iso3": "STP",
+  "qid": "Q1039",
+  "sitelinks": 274,
+  "population": 204327,
+  "capitals": [
+   {
+    "it": "São Tomé",
+    "en": "São Tomé"
+   }
+  ]
+ },
+ {
+  "iso3": "SUR",
+  "qid": "Q730",
+  "sitelinks": 288,
+  "population": 563402,
+  "capitals": [
+   {
+    "it": "Paramaribo",
+    "en": "Paramaribo"
+   }
+  ]
+ },
+ {
+  "iso3": "SVK",
+  "qid": "Q214",
+  "sitelinks": 341,
+  "population": 5409407,
+  "capitals": [
+   {
+    "it": "Bratislava",
+    "en": "Bratislava"
+   }
+  ]
+ },
+ {
+  "iso3": "SVN",
+  "qid": "Q215",
+  "sitelinks": 332,
+  "population": 2066880,
+  "capitals": [
+   {
+    "it": "Lubiana",
+    "en": "Ljubljana"
+   }
+  ]
+ },
+ {
+  "iso3": "SWE",
+  "qid": "Q34",
+  "sitelinks": 370,
+  "population": 10609460,
+  "capitals": [
+   {
+    "it": "Stoccolma",
+    "en": "Stockholm"
+   }
+  ]
+ },
+ {
+  "iso3": "SWZ",
+  "qid": "Q1050",
+  "sitelinks": 287,
+  "population": 1230506,
+  "capitals": [
+   {
+    "it": "Mbabane",
+    "en": "Mbabane"
+   },
+   {
+    "it": "Lobamba",
+    "en": "Lobamba"
+   }
+  ]
+ },
+ {
+  "iso3": "SYC",
+  "qid": "Q1042",
+  "sitelinks": 278,
+  "population": 119773,
+  "capitals": [
+   {
+    "it": "Victoria",
+    "en": "Victoria"
+   }
+  ]
+ },
+ {
+  "iso3": "SYR",
+  "qid": "Q858",
+  "sitelinks": 338,
+  "population": 23865423,
+  "capitals": [
+   {
+    "it": "Damasco",
+    "en": "Damascus"
+   }
+  ]
+ },
+ {
+  "iso3": "TCD",
+  "qid": "Q657",
+  "sitelinks": 319,
+  "population": 19319064,
+  "capitals": [
+   {
+    "it": "N’Djamena",
+    "en": "N'Djamena"
+   }
+  ]
+ },
+ {
+  "iso3": "TGO",
+  "qid": "Q945",
+  "sitelinks": 302,
+  "population": 7797694,
+  "capitals": [
+   {
+    "it": "Lomé",
+    "en": "Lomé"
+   }
+  ]
+ },
+ {
+  "iso3": "THA",
+  "qid": "Q869",
+  "sitelinks": 356,
+  "population": 66188503,
+  "capitals": [
+   {
+    "it": "Bangkok",
+    "en": "Bangkok"
+   }
+  ]
+ },
+ {
+  "iso3": "TJK",
+  "qid": "Q863",
+  "sitelinks": 308,
+  "population": 9504000,
+  "capitals": [
+   {
+    "it": "Dušanbe",
+    "en": "Dushanbe"
+   }
+  ]
+ },
+ {
+  "iso3": "TKM",
+  "qid": "Q874",
+  "sitelinks": 299,
+  "population": 6117933,
+  "capitals": [
+   {
+    "it": "Aşgabat",
+    "en": "Ashgabat"
+   }
+  ]
+ },
+ {
+  "iso3": "TLS",
+  "qid": "Q574",
+  "sitelinks": 293,
+  "population": 1400638,
+  "capitals": [
+   {
+    "it": "Dili",
+    "en": "Dili"
+   }
+  ]
+ },
+ {
+  "iso3": "TON",
+  "qid": "Q678",
+  "sitelinks": 263,
+  "population": 108020,
+  "capitals": [
+   {
+    "it": "Nukuʻalofa",
+    "en": "Nukuʻalofa"
+   }
+  ]
+ },
+ {
+  "iso3": "TTO",
+  "qid": "Q754",
+  "sitelinks": 251,
+  "population": 1369125,
+  "capitals": [
+   {
+    "it": "Port of Spain",
+    "en": "Port of Spain"
+   }
+  ]
+ },
+ {
+  "iso3": "TUN",
+  "qid": "Q948",
+  "sitelinks": 329,
+  "population": 11565204,
+  "capitals": [
+   {
+    "it": "Tunisi",
+    "en": "Tunis"
+   }
+  ]
+ },
+ {
+  "iso3": "TUR",
+  "qid": "Q43",
+  "sitelinks": 434,
+  "population": 85372377,
+  "capitals": [
+   {
+    "it": "Ankara",
+    "en": "Ankara"
+   }
+  ]
+ },
+ {
+  "iso3": "TUV",
+  "qid": "Q672",
+  "sitelinks": 255,
+  "population": 10643,
+  "capitals": [
+   {
+    "it": "Funafuti",
+    "en": "Funafuti"
+   }
+  ]
+ },
+ {
+  "iso3": "TWN",
+  "qid": "Q865",
+  "sitelinks": 316,
+  "population": 23262544,
+  "capitals": [
+   {
+    "it": "Taipei",
+    "en": "Taipei"
+   }
+  ]
+ },
+ {
+  "iso3": "TZA",
+  "qid": "Q924",
+  "sitelinks": 321,
+  "population": 57310019,
+  "capitals": [
+   {
+    "it": "Dodoma",
+    "en": "Dodoma"
+   }
+  ]
+ },
+ {
+  "iso3": "UGA",
+  "qid": "Q1036",
+  "sitelinks": 312,
+  "population": 47123531,
+  "capitals": [
+   {
+    "it": "Kampala",
+    "en": "Kampala"
+   }
+  ]
+ },
+ {
+  "iso3": "UKR",
+  "qid": "Q212",
+  "sitelinks": 390,
+  "population": 41167335,
+  "capitals": [
+   {
+    "it": "Kiev",
+    "en": "Kyiv"
+   }
+  ]
+ },
+ {
+  "iso3": "URY",
+  "qid": "Q77",
+  "sitelinks": 325,
+  "population": 3444263,
+  "capitals": [
+   {
+    "it": "Montevideo",
+    "en": "Montevideo"
+   }
+  ]
+ },
+ {
+  "iso3": "USA",
+  "qid": "Q30",
+  "sitelinks": 427,
+  "population": 340110988,
+  "capitals": [
+   {
+    "it": "Washington D.C.",
+    "en": "Washington, D.C."
+   }
+  ]
+ },
+ {
+  "iso3": "UZB",
+  "qid": "Q265",
+  "sitelinks": 310,
+  "population": 34915100,
+  "capitals": [
+   {
+    "it": "Tashkent",
+    "en": "Tashkent"
+   }
+  ]
+ },
+ {
+  "iso3": "VAT",
+  "qid": "Q237",
+  "sitelinks": 343,
+  "population": 949,
+  "capitals": [
+   {
+    "it": "Città del Vaticano",
+    "en": "Vatican City"
+   }
+  ]
+ },
+ {
+  "iso3": "VCT",
+  "qid": "Q757",
+  "sitelinks": 238,
+  "population": 109296,
+  "capitals": [
+   {
+    "it": "Kingstown",
+    "en": "Kingstown"
+   }
+  ]
+ },
+ {
+  "iso3": "VEN",
+  "qid": "Q717",
+  "sitelinks": 347,
+  "population": 31250306,
+  "capitals": [
+   {
+    "it": "Caracas",
+    "en": "Caracas"
+   }
+  ]
+ },
+ {
+  "iso3": "VNM",
+  "qid": "Q881",
+  "sitelinks": 370,
+  "population": 96208984,
+  "capitals": [
+   {
+    "it": "Hanoi",
+    "en": "Hanoi"
+   }
+  ]
+ },
+ {
+  "iso3": "VUT",
+  "qid": "Q686",
+  "sitelinks": 266,
+  "population": 300019,
+  "capitals": [
+   {
+    "it": "Port Vila",
+    "en": "Port Vila"
+   }
+  ]
+ },
+ {
+  "iso3": "WSM",
+  "qid": "Q683",
+  "sitelinks": 264,
+  "population": 200010,
+  "capitals": [
+   {
+    "it": "Apia",
+    "en": "Apia"
+   }
+  ]
+ },
+ {
+  "iso3": "XKX",
+  "qid": "Q1246",
+  "sitelinks": 285,
+  "population": 1586659,
+  "capitals": [
+   {
+    "it": "Priština",
+    "en": "Pristina"
+   }
+  ]
+ },
+ {
+  "iso3": "YEM",
+  "qid": "Q805",
+  "sitelinks": 318,
+  "population": 28250420,
+  "capitals": [
+   {
+    "it": "Sana'a",
+    "en": "Sanaa"
+   },
+   {
+    "it": "Aden",
+    "en": "Aden"
+   }
+  ]
+ },
+ {
+  "iso3": "ZAF",
+  "qid": "Q258",
+  "sitelinks": 368,
+  "population": 62027503,
+  "capitals": [
+   {
+    "it": "Pretoria",
+    "en": "Pretoria"
+   },
+   {
+    "it": "Città del Capo",
+    "en": "Cape Town"
+   },
+   {
+    "it": "Bloemfontein",
+    "en": "Bloemfontein"
+   }
+  ]
+ },
+ {
+  "iso3": "ZMB",
+  "qid": "Q953",
+  "sitelinks": 309,
+  "population": 19610769,
+  "capitals": [
+   {
+    "it": "Lusaka",
+    "en": "Lusaka"
+   }
+  ]
+ },
+ {
+  "iso3": "ZWE",
+  "qid": "Q954",
+  "sitelinks": 320,
+  "population": 15178979,
+  "capitals": [
+   {
+    "it": "Harare",
+    "en": "Harare"
+   }
+  ]
+ }
+]

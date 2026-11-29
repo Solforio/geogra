@@ -1,0 +1,141 @@
+{
+  "VAT": {
+    "status": "observer"
+  },
+  "PSE": {
+    "status": "observer"
+  },
+  "TWN": {
+    "status": "partially_recognized"
+  },
+  "XKX": {
+    "status": "partially_recognized",
+    "iso2": "XK"
+  },
+  "RUS": {
+    "continent": "europe"
+  },
+  "TUR": {
+    "continent": "asia"
+  },
+  "KAZ": {
+    "continent": "asia"
+  },
+  "EGY": {
+    "continent": "africa"
+  },
+  "AZE": {
+    "continent": "asia"
+  },
+  "GEO": {
+    "continent": "asia"
+  },
+  "ARM": {
+    "continent": "asia"
+  },
+  "CYP": {
+    "continent": "europe"
+  },
+  "NRU": {
+    "capitals": [
+      {
+        "names": {
+          "it": "Yaren",
+          "en": "Yaren"
+        },
+        "primary": true
+      }
+    ]
+  },
+  "BOL": {
+    "capitals": [
+      {
+        "names": {
+          "it": "Sucre",
+          "en": "Sucre"
+        },
+        "primary": true
+      },
+      {
+        "names": {
+          "it": "La Paz",
+          "en": "La Paz"
+        },
+        "primary": false
+      }
+    ]
+  },
+  "LKA": {
+    "capitals": [
+      {
+        "names": {
+          "it": "Colombo",
+          "en": "Colombo"
+        },
+        "primary": true
+      },
+      {
+        "names": {
+          "it": "Sri Jayawardenepura Kotte",
+          "en": "Sri Jayawardenepura Kotte"
+        },
+        "primary": false
+      }
+    ]
+  },
+  "NOR": {
+    "capitals": [
+      {
+        "names": {
+          "it": "Oslo",
+          "en": "Oslo"
+        },
+        "primary": true
+      }
+    ]
+  },
+  "OMN": {
+    "names": {
+      "it": "Oman"
+    }
+  },
+  "ZAF": {
+    "names": {
+      "it": "Sudafrica"
+    }
+  },
+  "SSD": {
+    "names": {
+      "it": "Sudan del Sud"
+    }
+  },
+  "SWZ": {
+    "names": {
+      "it": "Eswatini"
+    }
+  },
+  "COD": {
+    "names": {
+      "it": "Repubblica Democratica del Congo"
+    }
+  },
+  "COG": {
+    "names": {
+      "it": "Repubblica del Congo"
+    }
+  },
+  "MCO": {
+    "names": {
+      "it": "Monaco"
+    },
+    "capitals": [
+      {
+        "names": {
+          "it": "Monaco",
+          "en": "Monaco"
+        },
+        "primary": true
+      }
+    ]
+  }
+}

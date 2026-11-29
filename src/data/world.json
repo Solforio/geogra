@@ -1,0 +1,6303 @@
+{
+ "version": "ab3807c5e7df",
+ "countries": [
+  {
+   "id": "AFG",
+   "iso2": "AF",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "Southern Asia",
+   "names": {
+    "it": "Afghanistan",
+    "en": "Afghanistan"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Kabul",
+      "en": "Kabul"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica islamica dell'Afghanistan"
+    ],
+    "en": [
+     "Islamic Republic of Afghanistan"
+    ]
+   },
+   "population": 41454761,
+   "area": 652230,
+   "difficulty": 1
+  },
+  {
+   "id": "AGO",
+   "iso2": "AO",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Middle Africa",
+   "names": {
+    "it": "Angola",
+    "en": "Angola"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Luanda",
+      "en": "Luanda"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica dell'Angola"
+    ],
+    "en": [
+     "Republic of Angola"
+    ]
+   },
+   "population": 36749906,
+   "area": 1246700,
+   "difficulty": 3
+  },
+  {
+   "id": "ALB",
+   "iso2": "AL",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Southeast Europe",
+   "names": {
+    "it": "Albania",
+    "en": "Albania"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Tirana",
+      "en": "Tirana"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica d'Albania"
+    ],
+    "en": [
+     "Republic of Albania"
+    ]
+   },
+   "population": 2811655,
+   "area": 28748,
+   "difficulty": 1
+  },
+  {
+   "id": "AND",
+   "iso2": "AD",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "names": {
+    "it": "Andorra",
+    "en": "Andorra"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Andorra la Vella",
+      "en": "Andorra la Vella"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Principato di Andorra"
+    ],
+    "en": [
+     "Principality of Andorra"
+    ]
+   },
+   "population": 89752,
+   "area": 468,
+   "difficulty": 2
+  },
+  {
+   "id": "ARE",
+   "iso2": "AE",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "names": {
+    "it": "Emirati Arabi Uniti",
+    "en": "United Arab Emirates"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Abu Dhabi",
+      "en": "Abu Dhabi"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "UAE"
+    ],
+    "en": [
+     "UAE"
+    ]
+   },
+   "population": 9890400,
+   "area": 83600,
+   "difficulty": 3
+  },
+  {
+   "id": "ARG",
+   "iso2": "AR",
+   "status": "un_member",
+   "continent": "south-america",
+   "region": "Americas",
+   "subregion": "South America",
+   "names": {
+    "it": "Argentina",
+    "en": "Argentina"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Buenos Aires",
+      "en": "Buenos Aires"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica Argentina"
+    ],
+    "en": [
+     "Argentine Republic"
+    ]
+   },
+   "population": 47327407,
+   "area": 2780400,
+   "difficulty": 1
+  },
+  {
+   "id": "ARM",
+   "iso2": "AM",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "names": {
+    "it": "Armenia",
+    "en": "Armenia"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Erevan",
+      "en": "Yerevan"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica di Armenia"
+    ],
+    "en": [
+     "Republic of Armenia"
+    ]
+   },
+   "population": 2930450,
+   "area": 29743,
+   "difficulty": 2
+  },
+  {
+   "id": "ATG",
+   "iso2": "AG",
+   "status": "un_member",
+   "continent": "north-america",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "names": {
+    "it": "Antigua e Barbuda",
+    "en": "Antigua and Barbuda"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Saint John's",
+      "en": "St. John's"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": []
+   },
+   "population": 101489,
+   "area": 442,
+   "difficulty": 5
+  },
+  {
+   "id": "AUS",
+   "iso2": "AU",
+   "status": "un_member",
+   "continent": "oceania",
+   "region": "Oceania",
+   "subregion": "Australia and New Zealand",
+   "names": {
+    "it": "Australia",
+    "en": "Australia"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Canberra",
+      "en": "Canberra"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Commonwealth dell'Australia"
+    ],
+    "en": [
+     "Commonwealth of Australia"
+    ]
+   },
+   "population": 27614411,
+   "area": 7692024,
+   "difficulty": 1
+  },
+  {
+   "id": "AUT",
+   "iso2": "AT",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Central Europe",
+   "names": {
+    "it": "Austria",
+    "en": "Austria"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Vienna",
+      "en": "Vienna"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica d'Austria"
+    ],
+    "en": [
+     "Republic of Austria"
+    ]
+   },
+   "population": 8979894,
+   "area": 83871,
+   "difficulty": 1
+  },
+  {
+   "id": "AZE",
+   "iso2": "AZ",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "names": {
+    "it": "Azerbaijan",
+    "en": "Azerbaijan"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Baku",
+      "en": "Baku"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica dell'Azerbaigian"
+    ],
+    "en": [
+     "Republic of Azerbaijan"
+    ]
+   },
+   "population": 10180770,
+   "area": 86600,
+   "difficulty": 1
+  },
+  {
+   "id": "BDI",
+   "iso2": "BI",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "names": {
+    "it": "Burundi",
+    "en": "Burundi"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Gitega",
+      "en": "Gitega"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica del Burundi"
+    ],
+    "en": [
+     "Republic of Burundi"
+    ]
+   },
+   "population": 13689450,
+   "area": 27834,
+   "difficulty": 4
+  },
+  {
+   "id": "BEL",
+   "iso2": "BE",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Western Europe",
+   "names": {
+    "it": "Belgio",
+    "en": "Belgium"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Bruxelles",
+      "en": "Brussels"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Regno del Belgio"
+    ],
+    "en": [
+     "Kingdom of Belgium"
+    ]
+   },
+   "population": 11825551,
+   "area": 30528,
+   "difficulty": 1
+  },
+  {
+   "id": "BEN",
+   "iso2": "BJ",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "names": {
+    "it": "Benin",
+    "en": "Benin"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Porto-Novo",
+      "en": "Porto-Novo"
+     },
+     "primary": true
+    },
+    {
+     "names": {
+      "it": "Cotonou",
+      "en": "Cotonou"
+     },
+     "primary": false
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica del Benin"
+    ],
+    "en": [
+     "Republic of Benin"
+    ]
+   },
+   "population": 14111034,
+   "area": 112622,
+   "difficulty": 4
+  },
+  {
+   "id": "BFA",
+   "iso2": "BF",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "names": {
+    "it": "Burkina Faso",
+    "en": "Burkina Faso"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Ouagadougou",
+      "en": "Ouagadougou"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": []
+   },
+   "population": 23025776,
+   "area": 272967,
+   "difficulty": 4
+  },
+  {
+   "id": "BGD",
+   "iso2": "BD",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "Southern Asia",
+   "names": {
+    "it": "Bangladesh",
+    "en": "Bangladesh"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Dacca",
+      "en": "Dhaka"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica popolare del Bangladesh"
+    ],
+    "en": [
+     "People's Republic of Bangladesh"
+    ]
+   },
+   "population": 171466990,
+   "area": 147570,
+   "difficulty": 2
+  },
+  {
+   "id": "BGR",
+   "iso2": "BG",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Southeast Europe",
+   "names": {
+    "it": "Bulgaria",
+    "en": "Bulgaria"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Sofia",
+      "en": "Sofia"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica di Bulgaria"
+    ],
+    "en": [
+     "Republic of Bulgaria"
+    ]
+   },
+   "population": 6423207,
+   "area": 110879,
+   "difficulty": 2
+  },
+  {
+   "id": "BHR",
+   "iso2": "BH",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "names": {
+    "it": "Bahrein",
+    "en": "Bahrain"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Manama",
+      "en": "Manama"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Regno del Bahrain"
+    ],
+    "en": [
+     "Kingdom of Bahrain"
+    ]
+   },
+   "population": 1569666,
+   "area": 765,
+   "difficulty": 4
+  },
+  {
+   "id": "BHS",
+   "iso2": "BS",
+   "status": "un_member",
+   "continent": "north-america",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "names": {
+    "it": "Bahamas",
+    "en": "Bahamas"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Nassau",
+      "en": "Nassau"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Commonwealth delle Bahamas"
+    ],
+    "en": [
+     "Commonwealth of the Bahamas"
+    ]
+   },
+   "population": 399440,
+   "area": 13943,
+   "difficulty": 5
+  },
+  {
+   "id": "BIH",
+   "iso2": "BA",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Southeast Europe",
+   "names": {
+    "it": "Bosnia ed Erzegovina",
+    "en": "Bosnia and Herzegovina"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Sarajevo",
+      "en": "Sarajevo"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Bosnia-Erzegovina"
+    ],
+    "en": []
+   },
+   "population": 3816459,
+   "area": 51209,
+   "difficulty": 2
+  },
+  {
+   "id": "BLR",
+   "iso2": "BY",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Eastern Europe",
+   "names": {
+    "it": "Bielorussia",
+    "en": "Belarus"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Minsk",
+      "en": "Minsk"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica di Belarus"
+    ],
+    "en": [
+     "Republic of Belarus"
+    ]
+   },
+   "population": 9056080,
+   "area": 207600,
+   "difficulty": 2
+  },
+  {
+   "id": "BLZ",
+   "iso2": "BZ",
+   "status": "un_member",
+   "continent": "north-america",
+   "region": "Americas",
+   "subregion": "Central America",
+   "names": {
+    "it": "Belize",
+    "en": "Belize"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Belmopan",
+      "en": "Belmopan"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": []
+   },
+   "population": 411106,
+   "area": 22966,
+   "difficulty": 5
+  },
+  {
+   "id": "BOL",
+   "iso2": "BO",
+   "status": "un_member",
+   "continent": "south-america",
+   "region": "Americas",
+   "subregion": "South America",
+   "names": {
+    "it": "Bolivia",
+    "en": "Bolivia"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Sucre",
+      "en": "Sucre"
+     },
+     "primary": true
+    },
+    {
+     "names": {
+      "it": "La Paz",
+      "en": "La Paz"
+     },
+     "primary": false
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Stato Plurinazionale della Bolivia"
+    ],
+    "en": [
+     "Plurinational State of Bolivia"
+    ]
+   },
+   "population": 12244159,
+   "area": 1098581,
+   "difficulty": 3
+  },
+  {
+   "id": "BRA",
+   "iso2": "BR",
+   "status": "un_member",
+   "continent": "south-america",
+   "region": "Americas",
+   "subregion": "South America",
+   "names": {
+    "it": "Brasile",
+    "en": "Brazil"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Brasilia",
+      "en": "Brasília"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica federativa del Brasile"
+    ],
+    "en": [
+     "Federative Republic of Brazil"
+    ]
+   },
+   "population": 214211951,
+   "area": 8515767,
+   "difficulty": 1
+  },
+  {
+   "id": "BRB",
+   "iso2": "BB",
+   "status": "un_member",
+   "continent": "north-america",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "names": {
+    "it": "Barbados",
+    "en": "Barbados"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Bridgetown",
+      "en": "Bridgetown"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": []
+   },
+   "population": 303431,
+   "area": 430,
+   "difficulty": 5
+  },
+  {
+   "id": "BRN",
+   "iso2": "BN",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "South-Eastern Asia",
+   "names": {
+    "it": "Brunei",
+    "en": "Brunei"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Bandar Seri Begawan",
+      "en": "Bandar Seri Begawan"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Nazione di Brunei, Dimora della Pace",
+     "Brunei Darussalam"
+    ],
+    "en": [
+     "Nation of Brunei, Abode of Peace",
+     "Brunei Darussalam"
+    ]
+   },
+   "population": 458949,
+   "area": 5765,
+   "difficulty": 4
+  },
+  {
+   "id": "BTN",
+   "iso2": "BT",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "Southern Asia",
+   "names": {
+    "it": "Bhutan",
+    "en": "Bhutan"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Thimphu",
+      "en": "Thimphu"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Regno del Bhutan"
+    ],
+    "en": [
+     "Kingdom of Bhutan"
+    ]
+   },
+   "population": 787424,
+   "area": 38394,
+   "difficulty": 4
+  },
+  {
+   "id": "BWA",
+   "iso2": "BW",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Southern Africa",
+   "names": {
+    "it": "Botswana",
+    "en": "Botswana"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Gaborone",
+      "en": "Gaborone"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica del Botswana"
+    ],
+    "en": [
+     "Republic of Botswana"
+    ]
+   },
+   "population": 2480244,
+   "area": 582000,
+   "difficulty": 3
+  },
+  {
+   "id": "CAF",
+   "iso2": "CF",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Middle Africa",
+   "names": {
+    "it": "Repubblica Centrafricana",
+    "en": "Central African Republic"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Bangui",
+      "en": "Bangui"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": []
+   },
+   "population": 5152421,
+   "area": 622984,
+   "difficulty": 4
+  },
+  {
+   "id": "CAN",
+   "iso2": "CA",
+   "status": "un_member",
+   "continent": "north-america",
+   "region": "Americas",
+   "subregion": "North America",
+   "names": {
+    "it": "Canada",
+    "en": "Canada"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Ottawa",
+      "en": "Ottawa"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": []
+   },
+   "population": 36991981,
+   "area": 9984670,
+   "difficulty": 1
+  },
+  {
+   "id": "CHE",
+   "iso2": "CH",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Western Europe",
+   "names": {
+    "it": "Svizzera",
+    "en": "Switzerland"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Berna",
+      "en": "Bern"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Confederazione svizzera"
+    ],
+    "en": [
+     "Swiss Confederation"
+    ]
+   },
+   "population": 9104063,
+   "area": 41284,
+   "difficulty": 1
+  },
+  {
+   "id": "CHL",
+   "iso2": "CL",
+   "status": "un_member",
+   "continent": "south-america",
+   "region": "Americas",
+   "subregion": "South America",
+   "names": {
+    "it": "Cile",
+    "en": "Chile"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Santiago del Cile",
+      "en": "Santiago"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica del Cile"
+    ],
+    "en": [
+     "Republic of Chile"
+    ]
+   },
+   "population": 19458000,
+   "area": 756102,
+   "difficulty": 1
+  },
+  {
+   "id": "CHN",
+   "iso2": "CN",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "Eastern Asia",
+   "names": {
+    "it": "Cina",
+    "en": "China"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Pechino",
+      "en": "Beijing"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica popolare cinese"
+    ],
+    "en": [
+     "People's Republic of China"
+    ]
+   },
+   "population": 1404890000,
+   "area": 9706961,
+   "difficulty": 1
+  },
+  {
+   "id": "CIV",
+   "iso2": "CI",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "names": {
+    "it": "Costa d'Avorio",
+    "en": "Ivory Coast"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Yamoussoukro",
+      "en": "Yamoussoukro"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica della Costa d'Avorio",
+     "Côte d'Ivoire"
+    ],
+    "en": [
+     "Republic of Côte d'Ivoire",
+     "Côte d'Ivoire"
+    ]
+   },
+   "population": 31165654,
+   "area": 322463,
+   "difficulty": 3
+  },
+  {
+   "id": "CMR",
+   "iso2": "CM",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Middle Africa",
+   "names": {
+    "it": "Camerun",
+    "en": "Cameroon"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Yaoundé",
+      "en": "Yaoundé"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica del Camerun"
+    ],
+    "en": [
+     "Republic of Cameroon"
+    ]
+   },
+   "population": 28372687,
+   "area": 475442,
+   "difficulty": 3
+  },
+  {
+   "id": "COD",
+   "iso2": "CD",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Middle Africa",
+   "names": {
+    "it": "Repubblica Democratica del Congo",
+    "en": "DR Congo"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Kinshasa",
+      "en": "Kinshasa"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "RD Congo",
+     "Congo Kinshasa"
+    ],
+    "en": [
+     "Democratic Republic of the Congo",
+     "Congo-Kinshasa",
+     "DRC"
+    ]
+   },
+   "population": 105789731,
+   "area": 2344858,
+   "difficulty": 2
+  },
+  {
+   "id": "COG",
+   "iso2": "CG",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Middle Africa",
+   "names": {
+    "it": "Repubblica del Congo",
+    "en": "Congo"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Brazzaville",
+      "en": "Brazzaville"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Congo Brazzaville"
+    ],
+    "en": [
+     "Republic of the Congo",
+     "Congo-Brazzaville"
+    ]
+   },
+   "population": 6142180,
+   "area": 342000,
+   "difficulty": 4
+  },
+  {
+   "id": "COL",
+   "iso2": "CO",
+   "status": "un_member",
+   "continent": "south-america",
+   "region": "Americas",
+   "subregion": "South America",
+   "names": {
+    "it": "Colombia",
+    "en": "Colombia"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Bogotà",
+      "en": "Bogotá"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica di Colombia"
+    ],
+    "en": [
+     "Republic of Colombia"
+    ]
+   },
+   "population": 52321152,
+   "area": 1141748,
+   "difficulty": 1
+  },
+  {
+   "id": "COM",
+   "iso2": "KM",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "names": {
+    "it": "Comore",
+    "en": "Comoros"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Moroni",
+      "en": "Moroni"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Unione delle Comore"
+    ],
+    "en": [
+     "Union of the Comoros"
+    ]
+   },
+   "population": 902348,
+   "area": 1862,
+   "difficulty": 5
+  },
+  {
+   "id": "CPV",
+   "iso2": "CV",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "names": {
+    "it": "Capo Verde",
+    "en": "Cape Verde"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Praia",
+      "en": "Praia"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica di Capo Verde"
+    ],
+    "en": [
+     "Republic of Cabo Verde"
+    ]
+   },
+   "population": 555988,
+   "area": 4033,
+   "difficulty": 4
+  },
+  {
+   "id": "CRI",
+   "iso2": "CR",
+   "status": "un_member",
+   "continent": "north-america",
+   "region": "Americas",
+   "subregion": "Central America",
+   "names": {
+    "it": "Costa Rica",
+    "en": "Costa Rica"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "San José",
+      "en": "San José"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica di Costa Rica"
+    ],
+    "en": [
+     "Republic of Costa Rica"
+    ]
+   },
+   "population": 5265575,
+   "area": 51100,
+   "difficulty": 4
+  },
+  {
+   "id": "CUB",
+   "iso2": "CU",
+   "status": "un_member",
+   "continent": "north-america",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "names": {
+    "it": "Cuba",
+    "en": "Cuba"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "L'Avana",
+      "en": "Havana"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica di Cuba"
+    ],
+    "en": [
+     "Republic of Cuba"
+    ]
+   },
+   "population": 10985974,
+   "area": 109884,
+   "difficulty": 3
+  },
+  {
+   "id": "CYP",
+   "iso2": "CY",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "names": {
+    "it": "Cipro",
+    "en": "Cyprus"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Nicosia",
+      "en": "Nicosia"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica di Cipro"
+    ],
+    "en": [
+     "Republic of Cyprus"
+    ]
+   },
+   "population": 1344976,
+   "area": 9251,
+   "difficulty": 3
+  },
+  {
+   "id": "CZE",
+   "iso2": "CZ",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Central Europe",
+   "names": {
+    "it": "Cechia",
+    "en": "Czechia"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Praga",
+      "en": "Prague"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica Ceca"
+    ],
+    "en": [
+     "Czech Republic"
+    ]
+   },
+   "population": 10909500,
+   "area": 78865,
+   "difficulty": 2
+  },
+  {
+   "id": "DEU",
+   "iso2": "DE",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Western Europe",
+   "names": {
+    "it": "Germania",
+    "en": "Germany"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Berlino",
+      "en": "Berlin"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica federale di Germania"
+    ],
+    "en": [
+     "Federal Republic of Germany"
+    ]
+   },
+   "population": 83467117,
+   "area": 357114,
+   "difficulty": 1
+  },
+  {
+   "id": "DJI",
+   "iso2": "DJ",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "names": {
+    "it": "Gibuti",
+    "en": "Djibouti"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Gibuti",
+      "en": "Djibouti"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica di Gibuti"
+    ],
+    "en": [
+     "Republic of Djibouti"
+    ]
+   },
+   "population": 1152944,
+   "area": 23200,
+   "difficulty": 4
+  },
+  {
+   "id": "DMA",
+   "iso2": "DM",
+   "status": "un_member",
+   "continent": "north-america",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "names": {
+    "it": "Dominica",
+    "en": "Dominica"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Roseau",
+      "en": "Roseau"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Commonwealth di Dominica"
+    ],
+    "en": [
+     "Commonwealth of Dominica"
+    ]
+   },
+   "population": 74656,
+   "area": 751,
+   "difficulty": 5
+  },
+  {
+   "id": "DNK",
+   "iso2": "DK",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "names": {
+    "it": "Danimarca",
+    "en": "Denmark"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Copenaghen",
+      "en": "Copenhagen"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Regno di Danimarca"
+    ],
+    "en": [
+     "Kingdom of Denmark"
+    ]
+   },
+   "population": 5822863,
+   "area": 43094,
+   "difficulty": 1
+  },
+  {
+   "id": "DOM",
+   "iso2": "DO",
+   "status": "un_member",
+   "continent": "north-america",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "names": {
+    "it": "Repubblica Dominicana",
+    "en": "Dominican Republic"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Santo Domingo",
+      "en": "Santo Domingo"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": []
+   },
+   "population": 10760028,
+   "area": 48671,
+   "difficulty": 5
+  },
+  {
+   "id": "DZA",
+   "iso2": "DZ",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Northern Africa",
+   "names": {
+    "it": "Algeria",
+    "en": "Algeria"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Algeri",
+      "en": "Algiers"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica popolare democratica di Algeria"
+    ],
+    "en": [
+     "People's Democratic Republic of Algeria"
+    ]
+   },
+   "population": 46164219,
+   "area": 2381741,
+   "difficulty": 1
+  },
+  {
+   "id": "ECU",
+   "iso2": "EC",
+   "status": "un_member",
+   "continent": "south-america",
+   "region": "Americas",
+   "subregion": "South America",
+   "names": {
+    "it": "Ecuador",
+    "en": "Ecuador"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Quito",
+      "en": "Quito"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica dell'Ecuador"
+    ],
+    "en": [
+     "Republic of Ecuador"
+    ]
+   },
+   "population": 16938986,
+   "area": 276841,
+   "difficulty": 3
+  },
+  {
+   "id": "EGY",
+   "iso2": "EG",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Northern Africa",
+   "names": {
+    "it": "Egitto",
+    "en": "Egypt"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Il Cairo",
+      "en": "Cairo"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica araba d'Egitto"
+    ],
+    "en": [
+     "Arab Republic of Egypt"
+    ]
+   },
+   "population": 114535772,
+   "area": 1002450,
+   "difficulty": 1
+  },
+  {
+   "id": "ERI",
+   "iso2": "ER",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "names": {
+    "it": "Eritrea",
+    "en": "Eritrea"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Asmara",
+      "en": "Asmara"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Stato di Eritrea"
+    ],
+    "en": [
+     "State of Eritrea"
+    ]
+   },
+   "population": 3497000,
+   "area": 117600,
+   "difficulty": 4
+  },
+  {
+   "id": "ESP",
+   "iso2": "ES",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "names": {
+    "it": "Spagna",
+    "en": "Spain"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Madrid",
+      "en": "Madrid"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Regno di Spagna"
+    ],
+    "en": [
+     "Kingdom of Spain"
+    ]
+   },
+   "population": 48592909,
+   "area": 505992,
+   "difficulty": 1
+  },
+  {
+   "id": "EST",
+   "iso2": "EE",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "names": {
+    "it": "Estonia",
+    "en": "Estonia"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Tallinn",
+      "en": "Tallinn"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica di Estonia"
+    ],
+    "en": [
+     "Republic of Estonia"
+    ]
+   },
+   "population": 1369995,
+   "area": 45227,
+   "difficulty": 2
+  },
+  {
+   "id": "ETH",
+   "iso2": "ET",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "names": {
+    "it": "Etiopia",
+    "en": "Ethiopia"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Addis Abeba",
+      "en": "Addis Ababa"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica federale democratica di Etiopia"
+    ],
+    "en": [
+     "Federal Democratic Republic of Ethiopia"
+    ]
+   },
+   "population": 128691692,
+   "area": 1104300,
+   "difficulty": 2
+  },
+  {
+   "id": "FIN",
+   "iso2": "FI",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "names": {
+    "it": "Finlandia",
+    "en": "Finland"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Helsinki",
+      "en": "Helsinki"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica di Finlandia"
+    ],
+    "en": [
+     "Republic of Finland"
+    ]
+   },
+   "population": 5652881,
+   "area": 338424,
+   "difficulty": 1
+  },
+  {
+   "id": "FJI",
+   "iso2": "FJ",
+   "status": "un_member",
+   "continent": "oceania",
+   "region": "Oceania",
+   "subregion": "Melanesia",
+   "names": {
+    "it": "Figi",
+    "en": "Fiji"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Suva",
+      "en": "Suva"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica di Figi"
+    ],
+    "en": [
+     "Republic of Fiji"
+    ]
+   },
+   "population": 926276,
+   "area": 18272,
+   "difficulty": 5
+  },
+  {
+   "id": "FRA",
+   "iso2": "FR",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Western Europe",
+   "names": {
+    "it": "Francia",
+    "en": "France"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Parigi",
+      "en": "Paris"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica francese"
+    ],
+    "en": [
+     "French Republic"
+    ]
+   },
+   "population": 68605616,
+   "area": 551695,
+   "difficulty": 1
+  },
+  {
+   "id": "FSM",
+   "iso2": "FM",
+   "status": "un_member",
+   "continent": "oceania",
+   "region": "Oceania",
+   "subregion": "Micronesia",
+   "names": {
+    "it": "Micronesia",
+    "en": "Micronesia"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Palikir",
+      "en": "Palikir"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Stati federati di Micronesia"
+    ],
+    "en": [
+     "Federated States of Micronesia"
+    ]
+   },
+   "population": 75817,
+   "area": 702,
+   "difficulty": 5
+  },
+  {
+   "id": "GAB",
+   "iso2": "GA",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Middle Africa",
+   "names": {
+    "it": "Gabon",
+    "en": "Gabon"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Libreville",
+      "en": "Libreville"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica gabonese"
+    ],
+    "en": [
+     "Gabonese Republic"
+    ]
+   },
+   "population": 2025137,
+   "area": 267668,
+   "difficulty": 4
+  },
+  {
+   "id": "GBR",
+   "iso2": "GB",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "names": {
+    "it": "Regno Unito",
+    "en": "United Kingdom"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Londra",
+      "en": "London"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Regno Unito di Gran Bretagna e Irlanda del Nord",
+     "UK",
+     "Gran Bretagna",
+     "Inghilterra"
+    ],
+    "en": [
+     "United Kingdom of Great Britain and Northern Ireland",
+     "UK",
+     "Great Britain",
+     "Britain"
+    ]
+   },
+   "population": 67326569,
+   "area": 242900,
+   "difficulty": 1
+  },
+  {
+   "id": "GEO",
+   "iso2": "GE",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "names": {
+    "it": "Georgia",
+    "en": "Georgia"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Tbilisi",
+      "en": "Tbilisi"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": []
+   },
+   "population": 3929581,
+   "area": 69700,
+   "difficulty": 2
+  },
+  {
+   "id": "GHA",
+   "iso2": "GH",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "names": {
+    "it": "Ghana",
+    "en": "Ghana"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Accra",
+      "en": "Accra"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica del Ghana"
+    ],
+    "en": [
+     "Republic of Ghana"
+    ]
+   },
+   "population": 32833031,
+   "area": 238533,
+   "difficulty": 3
+  },
+  {
+   "id": "GIN",
+   "iso2": "GN",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "names": {
+    "it": "Guinea",
+    "en": "Guinea"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Conakry",
+      "en": "Conakry"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica di Guinea"
+    ],
+    "en": [
+     "Republic of Guinea"
+    ]
+   },
+   "population": 17521167,
+   "area": 245857,
+   "difficulty": 4
+  },
+  {
+   "id": "GMB",
+   "iso2": "GM",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "names": {
+    "it": "Gambia",
+    "en": "Gambia"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Banjul",
+      "en": "Banjul"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica del Gambia"
+    ],
+    "en": [
+     "Republic of the Gambia"
+    ]
+   },
+   "population": 2639916,
+   "area": 10689,
+   "difficulty": 4
+  },
+  {
+   "id": "GNB",
+   "iso2": "GW",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "names": {
+    "it": "Guinea-Bissau",
+    "en": "Guinea-Bissau"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Bissau",
+      "en": "Bissau"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica di Guinea-Bissau"
+    ],
+    "en": [
+     "Republic of Guinea-Bissau"
+    ]
+   },
+   "population": 1861283,
+   "area": 36125,
+   "difficulty": 4
+  },
+  {
+   "id": "GNQ",
+   "iso2": "GQ",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Middle Africa",
+   "names": {
+    "it": "Guinea Equatoriale",
+    "en": "Equatorial Guinea"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Ciudad de la Paz",
+      "en": "Ciudad de la Paz"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica della Guinea Equatoriale"
+    ],
+    "en": [
+     "Republic of Equatorial Guinea"
+    ]
+   },
+   "population": 1847549,
+   "area": 28051,
+   "difficulty": 5
+  },
+  {
+   "id": "GRC",
+   "iso2": "GR",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "names": {
+    "it": "Grecia",
+    "en": "Greece"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Atene",
+      "en": "Athens"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica ellenica"
+    ],
+    "en": [
+     "Hellenic Republic"
+    ]
+   },
+   "population": 10482487,
+   "area": 131990,
+   "difficulty": 1
+  },
+  {
+   "id": "GRD",
+   "iso2": "GD",
+   "status": "un_member",
+   "continent": "north-america",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "names": {
+    "it": "Grenada",
+    "en": "Grenada"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Saint George's",
+      "en": "St. George's"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": []
+   },
+   "population": 114299,
+   "area": 344,
+   "difficulty": 5
+  },
+  {
+   "id": "GTM",
+   "iso2": "GT",
+   "status": "un_member",
+   "continent": "north-america",
+   "region": "Americas",
+   "subregion": "Central America",
+   "names": {
+    "it": "Guatemala",
+    "en": "Guatemala"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Città del Guatemala",
+      "en": "Guatemala City"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica del Guatemala"
+    ],
+    "en": [
+     "Republic of Guatemala"
+    ]
+   },
+   "population": 17263239,
+   "area": 108889,
+   "difficulty": 5
+  },
+  {
+   "id": "GUY",
+   "iso2": "GY",
+   "status": "un_member",
+   "continent": "south-america",
+   "region": "Americas",
+   "subregion": "South America",
+   "names": {
+    "it": "Guyana",
+    "en": "Guyana"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Georgetown",
+      "en": "Georgetown"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Co -operative Republic of Guyana"
+    ],
+    "en": [
+     "Co-operative Republic of Guyana"
+    ]
+   },
+   "population": 878674,
+   "area": 214969,
+   "difficulty": 5
+  },
+  {
+   "id": "HND",
+   "iso2": "HN",
+   "status": "un_member",
+   "continent": "north-america",
+   "region": "Americas",
+   "subregion": "Central America",
+   "names": {
+    "it": "Honduras",
+    "en": "Honduras"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Tegucigalpa",
+      "en": "Tegucigalpa"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica di Honduras"
+    ],
+    "en": [
+     "Republic of Honduras"
+    ]
+   },
+   "population": 8303771,
+   "area": 112492,
+   "difficulty": 4
+  },
+  {
+   "id": "HRV",
+   "iso2": "HR",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Southeast Europe",
+   "names": {
+    "it": "Croazia",
+    "en": "Croatia"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Zagabria",
+      "en": "Zagreb"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica di Croazia"
+    ],
+    "en": [
+     "Republic of Croatia"
+    ]
+   },
+   "population": 3871833,
+   "area": 56594,
+   "difficulty": 2
+  },
+  {
+   "id": "HTI",
+   "iso2": "HT",
+   "status": "un_member",
+   "continent": "north-america",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "names": {
+    "it": "Haiti",
+    "en": "Haiti"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Port-au-Prince",
+      "en": "Port-au-Prince"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica di Haiti"
+    ],
+    "en": [
+     "Republic of Haiti"
+    ]
+   },
+   "population": 10981229,
+   "area": 27750,
+   "difficulty": 4
+  },
+  {
+   "id": "HUN",
+   "iso2": "HU",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Central Europe",
+   "names": {
+    "it": "Ungheria",
+    "en": "Hungary"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Budapest",
+      "en": "Budapest"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": []
+   },
+   "population": 9603634,
+   "area": 93028,
+   "difficulty": 2
+  },
+  {
+   "id": "IDN",
+   "iso2": "ID",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "South-Eastern Asia",
+   "names": {
+    "it": "Indonesia",
+    "en": "Indonesia"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Giacarta",
+      "en": "Jakarta"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica di Indonesia"
+    ],
+    "en": [
+     "Republic of Indonesia"
+    ]
+   },
+   "population": 275439000,
+   "area": 1904569,
+   "difficulty": 1
+  },
+  {
+   "id": "IND",
+   "iso2": "IN",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "Southern Asia",
+   "names": {
+    "it": "India",
+    "en": "India"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Nuova Delhi",
+      "en": "New Delhi"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica dell'India"
+    ],
+    "en": [
+     "Republic of India"
+    ]
+   },
+   "population": 1326093247,
+   "area": 3287590,
+   "difficulty": 1
+  },
+  {
+   "id": "IRL",
+   "iso2": "IE",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "names": {
+    "it": "Irlanda",
+    "en": "Ireland"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Dublino",
+      "en": "Dublin"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica d'Irlanda"
+    ],
+    "en": [
+     "Republic of Ireland"
+    ]
+   },
+   "population": 5149139,
+   "area": 70273,
+   "difficulty": 2
+  },
+  {
+   "id": "IRN",
+   "iso2": "IR",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "Southern Asia",
+   "names": {
+    "it": "Iran",
+    "en": "Iran"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Teheran",
+      "en": "Tehran"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica islamica dell'Iran"
+    ],
+    "en": [
+     "Islamic Republic of Iran"
+    ]
+   },
+   "population": 92417700,
+   "area": 1648195,
+   "difficulty": 1
+  },
+  {
+   "id": "IRQ",
+   "iso2": "IQ",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "names": {
+    "it": "Iraq",
+    "en": "Iraq"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Baghdad",
+      "en": "Baghdad"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica dell'Iraq"
+    ],
+    "en": [
+     "Republic of Iraq"
+    ]
+   },
+   "population": 38274618,
+   "area": 438317,
+   "difficulty": 2
+  },
+  {
+   "id": "ISL",
+   "iso2": "IS",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "names": {
+    "it": "Islanda",
+    "en": "Iceland"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Reykjavík",
+      "en": "Reykjavík"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": []
+   },
+   "population": 364260,
+   "area": 103000,
+   "difficulty": 2
+  },
+  {
+   "id": "ISR",
+   "iso2": "IL",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "names": {
+    "it": "Israele",
+    "en": "Israel"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Gerusalemme",
+      "en": "Jerusalem"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Stato di Israele"
+    ],
+    "en": [
+     "State of Israel"
+    ]
+   },
+   "population": 9840000,
+   "area": 20770,
+   "difficulty": 1
+  },
+  {
+   "id": "ITA",
+   "iso2": "IT",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "names": {
+    "it": "Italia",
+    "en": "Italy"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Roma",
+      "en": "Rome"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica italiana"
+    ],
+    "en": [
+     "Italian Republic"
+    ]
+   },
+   "population": 58850717,
+   "area": 301336,
+   "difficulty": 1
+  },
+  {
+   "id": "JAM",
+   "iso2": "JM",
+   "status": "un_member",
+   "continent": "north-america",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "names": {
+    "it": "Giamaica",
+    "en": "Jamaica"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Kingston",
+      "en": "Kingston"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": []
+   },
+   "population": 2697983,
+   "area": 10991,
+   "difficulty": 5
+  },
+  {
+   "id": "JOR",
+   "iso2": "JO",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "names": {
+    "it": "Giordania",
+    "en": "Jordan"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Amman",
+      "en": "Amman"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Regno hascemita di Giordania"
+    ],
+    "en": [
+     "Hashemite Kingdom of Jordan"
+    ]
+   },
+   "population": 10428241,
+   "area": 89342,
+   "difficulty": 3
+  },
+  {
+   "id": "JPN",
+   "iso2": "JP",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "Eastern Asia",
+   "names": {
+    "it": "Giappone",
+    "en": "Japan"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Tokyo",
+      "en": "Tokyo"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": []
+   },
+   "population": 123802000,
+   "area": 377930,
+   "difficulty": 1
+  },
+  {
+   "id": "KAZ",
+   "iso2": "KZ",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "Central Asia",
+   "names": {
+    "it": "Kazakistan",
+    "en": "Kazakhstan"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Astana",
+      "en": "Astana"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica del Kazakhstan"
+    ],
+    "en": [
+     "Republic of Kazakhstan"
+    ]
+   },
+   "population": 20139914,
+   "area": 2724900,
+   "difficulty": 2
+  },
+  {
+   "id": "KEN",
+   "iso2": "KE",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "names": {
+    "it": "Kenya",
+    "en": "Kenya"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Nairobi",
+      "en": "Nairobi"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica del Kenya"
+    ],
+    "en": [
+     "Republic of Kenya"
+    ]
+   },
+   "population": 48468138,
+   "area": 580367,
+   "difficulty": 2
+  },
+  {
+   "id": "KGZ",
+   "iso2": "KG",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "Central Asia",
+   "names": {
+    "it": "Kirghizistan",
+    "en": "Kyrgyzstan"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Biškek",
+      "en": "Bishkek"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": [
+     "Kyrgyz Republic"
+    ]
+   },
+   "population": 7281800,
+   "area": 199951,
+   "difficulty": 3
+  },
+  {
+   "id": "KHM",
+   "iso2": "KH",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "South-Eastern Asia",
+   "names": {
+    "it": "Cambogia",
+    "en": "Cambodia"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Phnom Penh",
+      "en": "Phnom Penh"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Regno di Cambogia"
+    ],
+    "en": [
+     "Kingdom of Cambodia"
+    ]
+   },
+   "population": 17423880,
+   "area": 181035,
+   "difficulty": 3
+  },
+  {
+   "id": "KIR",
+   "iso2": "KI",
+   "status": "un_member",
+   "continent": "oceania",
+   "region": "Oceania",
+   "subregion": "Micronesia",
+   "names": {
+    "it": "Kiribati",
+    "en": "Kiribati"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Tarawa Sud",
+      "en": "South Tarawa"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica indipendente e sovrano di Kiribati"
+    ],
+    "en": [
+     "Independent and Sovereign Republic of Kiribati"
+    ]
+   },
+   "population": 134518,
+   "area": 811,
+   "difficulty": 5
+  },
+  {
+   "id": "KNA",
+   "iso2": "KN",
+   "status": "un_member",
+   "continent": "north-america",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "names": {
+    "it": "Saint Kitts e Nevis",
+    "en": "Saint Kitts and Nevis"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Basseterre",
+      "en": "Basseterre"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Federazione di Saint Christopher e Nevis"
+    ],
+    "en": [
+     "Federation of Saint Christopher and Nevis"
+    ]
+   },
+   "population": 46922,
+   "area": 261,
+   "difficulty": 5
+  },
+  {
+   "id": "KOR",
+   "iso2": "KR",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "Eastern Asia",
+   "names": {
+    "it": "Corea del Sud",
+    "en": "South Korea"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Seul",
+      "en": "Seoul"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica di Corea"
+    ],
+    "en": [
+     "Republic of Korea"
+    ]
+   },
+   "population": 51466201,
+   "area": 100210,
+   "difficulty": 2
+  },
+  {
+   "id": "KWT",
+   "iso2": "KW",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "names": {
+    "it": "Kuwait",
+    "en": "Kuwait"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Al Kuwait",
+      "en": "Kuwait City"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Stato del Kuwait"
+    ],
+    "en": [
+     "State of Kuwait"
+    ]
+   },
+   "population": 4464000,
+   "area": 17818,
+   "difficulty": 4
+  },
+  {
+   "id": "LAO",
+   "iso2": "LA",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "South-Eastern Asia",
+   "names": {
+    "it": "Laos",
+    "en": "Laos"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Vientiane",
+      "en": "Vientiane"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica democratica popolare del Laos"
+    ],
+    "en": [
+     "Lao People's Democratic Republic"
+    ]
+   },
+   "population": 6858160,
+   "area": 236800,
+   "difficulty": 3
+  },
+  {
+   "id": "LBN",
+   "iso2": "LB",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "names": {
+    "it": "Libano",
+    "en": "Lebanon"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Beirut",
+      "en": "Beirut"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica libanese"
+    ],
+    "en": [
+     "Lebanese Republic"
+    ]
+   },
+   "population": 6100075,
+   "area": 10452,
+   "difficulty": 3
+  },
+  {
+   "id": "LBR",
+   "iso2": "LR",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "names": {
+    "it": "Liberia",
+    "en": "Liberia"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Monrovia",
+      "en": "Monrovia"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica di Liberia"
+    ],
+    "en": [
+     "Republic of Liberia"
+    ]
+   },
+   "population": 5214030,
+   "area": 111369,
+   "difficulty": 4
+  },
+  {
+   "id": "LBY",
+   "iso2": "LY",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Northern Africa",
+   "names": {
+    "it": "Libia",
+    "en": "Libya"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Tripoli",
+      "en": "Tripoli"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Stato della Libia"
+    ],
+    "en": [
+     "State of Libya"
+    ]
+   },
+   "population": 7381023,
+   "area": 1759540,
+   "difficulty": 2
+  },
+  {
+   "id": "LCA",
+   "iso2": "LC",
+   "status": "un_member",
+   "continent": "north-america",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "names": {
+    "it": "Santa Lucia",
+    "en": "Saint Lucia"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Castries",
+      "en": "Castries"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": []
+   },
+   "population": 167591,
+   "area": 616,
+   "difficulty": 5
+  },
+  {
+   "id": "LIE",
+   "iso2": "LI",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Western Europe",
+   "names": {
+    "it": "Liechtenstein",
+    "en": "Liechtenstein"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Vaduz",
+      "en": "Vaduz"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Principato del Liechtenstein"
+    ],
+    "en": [
+     "Principality of Liechtenstein"
+    ]
+   },
+   "population": 37922,
+   "area": 160,
+   "difficulty": 3
+  },
+  {
+   "id": "LKA",
+   "iso2": "LK",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "Southern Asia",
+   "names": {
+    "it": "Sri Lanka",
+    "en": "Sri Lanka"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Colombo",
+      "en": "Colombo"
+     },
+     "primary": true
+    },
+    {
+     "names": {
+      "it": "Sri Jayawardenepura Kotte",
+      "en": "Sri Jayawardenepura Kotte"
+     },
+     "primary": false
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica democratica socialista dello Sri Lanka"
+    ],
+    "en": [
+     "Democratic Socialist Republic of Sri Lanka"
+    ]
+   },
+   "population": 21444000,
+   "area": 65610,
+   "difficulty": 4
+  },
+  {
+   "id": "LSO",
+   "iso2": "LS",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Southern Africa",
+   "names": {
+    "it": "Lesotho",
+    "en": "Lesotho"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Maseru",
+      "en": "Maseru"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Regno del Lesotho"
+    ],
+    "en": [
+     "Kingdom of Lesotho"
+    ]
+   },
+   "population": 2007201,
+   "area": 30355,
+   "difficulty": 5
+  },
+  {
+   "id": "LTU",
+   "iso2": "LT",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "names": {
+    "it": "Lituania",
+    "en": "Lithuania"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Vilnius",
+      "en": "Vilnius"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica di Lituania"
+    ],
+    "en": [
+     "Republic of Lithuania"
+    ]
+   },
+   "population": 2860002,
+   "area": 65300,
+   "difficulty": 2
+  },
+  {
+   "id": "LUX",
+   "iso2": "LU",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Western Europe",
+   "names": {
+    "it": "Lussemburgo",
+    "en": "Luxembourg"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Lussemburgo",
+      "en": "Luxembourg"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Granducato di Lussemburgo"
+    ],
+    "en": [
+     "Grand Duchy of Luxembourg"
+    ]
+   },
+   "population": 690959,
+   "area": 2586,
+   "difficulty": 2
+  },
+  {
+   "id": "LVA",
+   "iso2": "LV",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "names": {
+    "it": "Lettonia",
+    "en": "Latvia"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Riga",
+      "en": "Riga"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica di Lettonia"
+    ],
+    "en": [
+     "Republic of Latvia"
+    ]
+   },
+   "population": 1845096,
+   "area": 64559,
+   "difficulty": 2
+  },
+  {
+   "id": "MAR",
+   "iso2": "MA",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Northern Africa",
+   "names": {
+    "it": "Marocco",
+    "en": "Morocco"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Rabat",
+      "en": "Rabat"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Regno del Marocco"
+    ],
+    "en": [
+     "Kingdom of Morocco"
+    ]
+   },
+   "population": 36828330,
+   "area": 446550,
+   "difficulty": 2
+  },
+  {
+   "id": "MCO",
+   "iso2": "MC",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Western Europe",
+   "names": {
+    "it": "Monaco",
+    "en": "Monaco"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Monaco",
+      "en": "Monaco"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Principato di Monaco"
+    ],
+    "en": [
+     "Principality of Monaco"
+    ]
+   },
+   "population": 38857,
+   "area": 2.02,
+   "difficulty": 3
+  },
+  {
+   "id": "MDA",
+   "iso2": "MD",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Eastern Europe",
+   "names": {
+    "it": "Moldavia",
+    "en": "Moldova"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Chișinău",
+      "en": "Chișinău"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica di Moldova"
+    ],
+    "en": [
+     "Republic of Moldova"
+    ]
+   },
+   "population": 2409207,
+   "area": 33846,
+   "difficulty": 3
+  },
+  {
+   "id": "MDG",
+   "iso2": "MG",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "names": {
+    "it": "Madagascar",
+    "en": "Madagascar"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Antananarivo",
+      "en": "Antananarivo"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica del Madagascar"
+    ],
+    "en": [
+     "Republic of Madagascar"
+    ]
+   },
+   "population": 31964956,
+   "area": 587041,
+   "difficulty": 3
+  },
+  {
+   "id": "MDV",
+   "iso2": "MV",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "Southern Asia",
+   "names": {
+    "it": "Maldive",
+    "en": "Maldives"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Male",
+      "en": "Malé"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica delle Maldive"
+    ],
+    "en": [
+     "Republic of the Maldives"
+    ]
+   },
+   "population": 436330,
+   "area": 300,
+   "difficulty": 4
+  },
+  {
+   "id": "MEX",
+   "iso2": "MX",
+   "status": "un_member",
+   "continent": "north-america",
+   "region": "Americas",
+   "subregion": "North America",
+   "names": {
+    "it": "Messico",
+    "en": "Mexico"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Città del Messico",
+      "en": "Mexico City"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Stati Uniti del Messico"
+    ],
+    "en": [
+     "United Mexican States"
+    ]
+   },
+   "population": 132274416,
+   "area": 1964375,
+   "difficulty": 1
+  },
+  {
+   "id": "MHL",
+   "iso2": "MH",
+   "status": "un_member",
+   "continent": "oceania",
+   "region": "Oceania",
+   "subregion": "Micronesia",
+   "names": {
+    "it": "Isole Marshall",
+    "en": "Marshall Islands"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Majuro",
+      "en": "Majuro"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica delle Isole Marshall"
+    ],
+    "en": [
+     "Republic of the Marshall Islands"
+    ]
+   },
+   "population": 53127,
+   "area": 181,
+   "difficulty": 5
+  },
+  {
+   "id": "MKD",
+   "iso2": "MK",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Southeast Europe",
+   "names": {
+    "it": "Macedonia del Nord",
+    "en": "North Macedonia"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Skopje",
+      "en": "Skopje"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica di Macedonia del Nord",
+     "Macedonia"
+    ],
+    "en": [
+     "Republic of North Macedonia",
+     "Macedonia"
+    ]
+   },
+   "population": 1836713,
+   "area": 25713,
+   "difficulty": 3
+  },
+  {
+   "id": "MLI",
+   "iso2": "ML",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "names": {
+    "it": "Mali",
+    "en": "Mali"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Bamako",
+      "en": "Bamako"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica del Mali"
+    ],
+    "en": [
+     "Republic of Mali"
+    ]
+   },
+   "population": 22395489,
+   "area": 1240192,
+   "difficulty": 3
+  },
+  {
+   "id": "MLT",
+   "iso2": "MT",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "names": {
+    "it": "Malta",
+    "en": "Malta"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "La Valletta",
+      "en": "Valletta"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica di Malta"
+    ],
+    "en": [
+     "Republic of Malta"
+    ]
+   },
+   "population": 553214,
+   "area": 316,
+   "difficulty": 3
+  },
+  {
+   "id": "MMR",
+   "iso2": "MM",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "South-Eastern Asia",
+   "names": {
+    "it": "Birmania",
+    "en": "Myanmar"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Naypyidaw",
+      "en": "Naypyidaw"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica dell'Unione di Myanmar",
+     "Myanmar"
+    ],
+    "en": [
+     "Republic of the Union of Myanmar",
+     "Burma"
+    ]
+   },
+   "population": 53370609,
+   "area": 676578,
+   "difficulty": 3
+  },
+  {
+   "id": "MNE",
+   "iso2": "ME",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Southeast Europe",
+   "names": {
+    "it": "Montenegro",
+    "en": "Montenegro"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Podgorica",
+      "en": "Podgorica"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": []
+   },
+   "population": 617213,
+   "area": 13812,
+   "difficulty": 3
+  },
+  {
+   "id": "MNG",
+   "iso2": "MN",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "Eastern Asia",
+   "names": {
+    "it": "Mongolia",
+    "en": "Mongolia"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Ulan Bator",
+      "en": "Ulaanbaatar"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": []
+   },
+   "population": 3409939,
+   "area": 1564110,
+   "difficulty": 3
+  },
+  {
+   "id": "MOZ",
+   "iso2": "MZ",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "names": {
+    "it": "Mozambico",
+    "en": "Mozambique"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Maputo",
+      "en": "Maputo"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica del Mozambico"
+    ],
+    "en": [
+     "Republic of Mozambique"
+    ]
+   },
+   "population": 29668834,
+   "area": 801590,
+   "difficulty": 4
+  },
+  {
+   "id": "MRT",
+   "iso2": "MR",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "names": {
+    "it": "Mauritania",
+    "en": "Mauritania"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Nouakchott",
+      "en": "Nouakchott"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica islamica di Mauritania"
+    ],
+    "en": [
+     "Islamic Republic of Mauritania"
+    ]
+   },
+   "population": 4736139,
+   "area": 1030700,
+   "difficulty": 4
+  },
+  {
+   "id": "MUS",
+   "iso2": "MU",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "names": {
+    "it": "Mauritius",
+    "en": "Mauritius"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Port Louis",
+      "en": "Port Louis"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica di Mauritius"
+    ],
+    "en": [
+     "Republic of Mauritius"
+    ]
+   },
+   "population": 1264613,
+   "area": 2040,
+   "difficulty": 5
+  },
+  {
+   "id": "MWI",
+   "iso2": "MW",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "names": {
+    "it": "Malawi",
+    "en": "Malawi"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Lilongwe",
+      "en": "Lilongwe"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica del Malawi"
+    ],
+    "en": [
+     "Republic of Malawi"
+    ]
+   },
+   "population": 17563749,
+   "area": 118484,
+   "difficulty": 4
+  },
+  {
+   "id": "MYS",
+   "iso2": "MY",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "South-Eastern Asia",
+   "names": {
+    "it": "Malesia",
+    "en": "Malaysia"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Kuala Lumpur",
+      "en": "Kuala Lumpur"
+     },
+     "primary": true
+    },
+    {
+     "names": {
+      "it": "Putrajaya",
+      "en": "Putrajaya"
+     },
+     "primary": false
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Malaysia"
+    ],
+    "en": []
+   },
+   "population": 34231700,
+   "area": 330803,
+   "difficulty": 2
+  },
+  {
+   "id": "NAM",
+   "iso2": "NA",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Southern Africa",
+   "names": {
+    "it": "Namibia",
+    "en": "Namibia"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Windhoek",
+      "en": "Windhoek"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica di Namibia"
+    ],
+    "en": [
+     "Republic of Namibia"
+    ]
+   },
+   "population": 2533794,
+   "area": 825615,
+   "difficulty": 3
+  },
+  {
+   "id": "NER",
+   "iso2": "NE",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "names": {
+    "it": "Niger",
+    "en": "Niger"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Niamey",
+      "en": "Niamey"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica del Niger"
+    ],
+    "en": [
+     "Republic of Niger"
+    ]
+   },
+   "population": 21477348,
+   "area": 1267000,
+   "difficulty": 4
+  },
+  {
+   "id": "NGA",
+   "iso2": "NG",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "names": {
+    "it": "Nigeria",
+    "en": "Nigeria"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Abuja",
+      "en": "Abuja"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica federale di Nigeria"
+    ],
+    "en": [
+     "Federal Republic of Nigeria"
+    ]
+   },
+   "population": 211400708,
+   "area": 923768,
+   "difficulty": 2
+  },
+  {
+   "id": "NIC",
+   "iso2": "NI",
+   "status": "un_member",
+   "continent": "north-america",
+   "region": "Americas",
+   "subregion": "Central America",
+   "names": {
+    "it": "Nicaragua",
+    "en": "Nicaragua"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Managua",
+      "en": "Managua"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica del Nicaragua"
+    ],
+    "en": [
+     "Republic of Nicaragua"
+    ]
+   },
+   "population": 5142098,
+   "area": 130373,
+   "difficulty": 5
+  },
+  {
+   "id": "NLD",
+   "iso2": "NL",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Western Europe",
+   "names": {
+    "it": "Paesi Bassi",
+    "en": "Netherlands"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Amsterdam",
+      "en": "Amsterdam"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Olanda"
+    ],
+    "en": [
+     "Kingdom of the Netherlands",
+     "Holland"
+    ]
+   },
+   "population": 17942942,
+   "area": 41850,
+   "difficulty": 1
+  },
+  {
+   "id": "NOR",
+   "iso2": "NO",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "names": {
+    "it": "Norvegia",
+    "en": "Norway"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Oslo",
+      "en": "Oslo"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Regno di Norvegia"
+    ],
+    "en": [
+     "Kingdom of Norway"
+    ]
+   },
+   "population": 5627400,
+   "area": 323802,
+   "difficulty": 1
+  },
+  {
+   "id": "NPL",
+   "iso2": "NP",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "Southern Asia",
+   "names": {
+    "it": "Nepal",
+    "en": "Nepal"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Katmandu",
+      "en": "Kathmandu"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica federale democratica del Nepal"
+    ],
+    "en": [
+     "Federal Democratic Republic of Nepal"
+    ]
+   },
+   "population": 29164578,
+   "area": 147181,
+   "difficulty": 3
+  },
+  {
+   "id": "NRU",
+   "iso2": "NR",
+   "status": "un_member",
+   "continent": "oceania",
+   "region": "Oceania",
+   "subregion": "Micronesia",
+   "names": {
+    "it": "Nauru",
+    "en": "Nauru"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Yaren",
+      "en": "Yaren"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica di Nauru"
+    ],
+    "en": [
+     "Republic of Nauru"
+    ]
+   },
+   "population": 13650,
+   "area": 21,
+   "difficulty": 5
+  },
+  {
+   "id": "NZL",
+   "iso2": "NZ",
+   "status": "un_member",
+   "continent": "oceania",
+   "region": "Oceania",
+   "subregion": "Australia and New Zealand",
+   "names": {
+    "it": "Nuova Zelanda",
+    "en": "New Zealand"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Wellington",
+      "en": "Wellington"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": []
+   },
+   "population": 5307800,
+   "area": 270467,
+   "difficulty": 2
+  },
+  {
+   "id": "OMN",
+   "iso2": "OM",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "names": {
+    "it": "Oman",
+    "en": "Oman"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Mascate",
+      "en": "Muscat"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Sultanato dell'Oman"
+    ],
+    "en": [
+     "Sultanate of Oman"
+    ]
+   },
+   "population": 4829480,
+   "area": 309500,
+   "difficulty": 4
+  },
+  {
+   "id": "PAK",
+   "iso2": "PK",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "Southern Asia",
+   "names": {
+    "it": "Pakistan",
+    "en": "Pakistan"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Islamabad",
+      "en": "Islamabad"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica islamica del Pakistan"
+    ],
+    "en": [
+     "Islamic Republic of Pakistan"
+    ]
+   },
+   "population": 223773700,
+   "area": 881912,
+   "difficulty": 2
+  },
+  {
+   "id": "PAN",
+   "iso2": "PA",
+   "status": "un_member",
+   "continent": "north-america",
+   "region": "Americas",
+   "subregion": "Central America",
+   "names": {
+    "it": "Panama",
+    "en": "Panama"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Panama",
+      "en": "Panama City"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica di Panama"
+    ],
+    "en": [
+     "Republic of Panama"
+    ]
+   },
+   "population": 4570133,
+   "area": 75417,
+   "difficulty": 4
+  },
+  {
+   "id": "PER",
+   "iso2": "PE",
+   "status": "un_member",
+   "continent": "south-america",
+   "region": "Americas",
+   "subregion": "South America",
+   "names": {
+    "it": "Perù",
+    "en": "Peru"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Lima",
+      "en": "Lima"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica del Perù"
+    ],
+    "en": [
+     "Republic of Peru"
+    ]
+   },
+   "population": 34157732,
+   "area": 1285216,
+   "difficulty": 2
+  },
+  {
+   "id": "PHL",
+   "iso2": "PH",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "South-Eastern Asia",
+   "names": {
+    "it": "Filippine",
+    "en": "Philippines"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Manila",
+      "en": "Manila"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica delle Filippine"
+    ],
+    "en": [
+     "Republic of the Philippines"
+    ]
+   },
+   "population": 112729484,
+   "area": 342353,
+   "difficulty": 2
+  },
+  {
+   "id": "PLW",
+   "iso2": "PW",
+   "status": "un_member",
+   "continent": "oceania",
+   "region": "Oceania",
+   "subregion": "Micronesia",
+   "names": {
+    "it": "Palau",
+    "en": "Palau"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Ngerulmud",
+      "en": "Ngerulmud"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica di Palau"
+    ],
+    "en": [
+     "Republic of Palau"
+    ]
+   },
+   "population": 21729,
+   "area": 459,
+   "difficulty": 5
+  },
+  {
+   "id": "PNG",
+   "iso2": "PG",
+   "status": "un_member",
+   "continent": "oceania",
+   "region": "Oceania",
+   "subregion": "Melanesia",
+   "names": {
+    "it": "Papua Nuova Guinea",
+    "en": "Papua New Guinea"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Port Moresby",
+      "en": "Port Moresby"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Stato indipendente di Papua Nuova Guinea"
+    ],
+    "en": [
+     "Independent State of Papua New Guinea"
+    ]
+   },
+   "population": 8935000,
+   "area": 462840,
+   "difficulty": 5
+  },
+  {
+   "id": "POL",
+   "iso2": "PL",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Central Europe",
+   "names": {
+    "it": "Polonia",
+    "en": "Poland"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Varsavia",
+      "en": "Warsaw"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica di Polonia"
+    ],
+    "en": [
+     "Republic of Poland"
+    ]
+   },
+   "population": 37563071,
+   "area": 312679,
+   "difficulty": 1
+  },
+  {
+   "id": "PRK",
+   "iso2": "KP",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "Eastern Asia",
+   "names": {
+    "it": "Corea del Nord",
+    "en": "North Korea"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Pyongyang",
+      "en": "Pyongyang"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica democratica popolare di Corea"
+    ],
+    "en": [
+     "Democratic People's Republic of Korea"
+    ]
+   },
+   "population": 26418204,
+   "area": 120538,
+   "difficulty": 3
+  },
+  {
+   "id": "PRT",
+   "iso2": "PT",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "names": {
+    "it": "Portogallo",
+    "en": "Portugal"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Lisbona",
+      "en": "Lisbon"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica portoghese"
+    ],
+    "en": [
+     "Portuguese Republic"
+    ]
+   },
+   "population": 10347892,
+   "area": 92090,
+   "difficulty": 1
+  },
+  {
+   "id": "PRY",
+   "iso2": "PY",
+   "status": "un_member",
+   "continent": "south-america",
+   "region": "Americas",
+   "subregion": "South America",
+   "names": {
+    "it": "Paraguay",
+    "en": "Paraguay"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Asunción",
+      "en": "Asunción"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica del Paraguay"
+    ],
+    "en": [
+     "Republic of Paraguay"
+    ]
+   },
+   "population": 6811297,
+   "area": 406752,
+   "difficulty": 3
+  },
+  {
+   "id": "PSE",
+   "iso2": "PS",
+   "status": "observer",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "names": {
+    "it": "Palestina",
+    "en": "Palestine"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Ramallah",
+      "en": "Ramallah"
+     },
+     "primary": true
+    },
+    {
+     "names": {
+      "it": "Gerusalemme Est",
+      "en": "East Jerusalem"
+     },
+     "primary": false
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Stato di Palestina"
+    ],
+    "en": [
+     "State of Palestine"
+    ]
+   },
+   "population": 5227193,
+   "area": 6220,
+   "difficulty": 5
+  },
+  {
+   "id": "QAT",
+   "iso2": "QA",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "names": {
+    "it": "Qatar",
+    "en": "Qatar"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Doha",
+      "en": "Doha"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Stato del Qatar"
+    ],
+    "en": [
+     "State of Qatar"
+    ]
+   },
+   "population": 2639211,
+   "area": 11586,
+   "difficulty": 4
+  },
+  {
+   "id": "ROU",
+   "iso2": "RO",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Southeast Europe",
+   "names": {
+    "it": "Romania",
+    "en": "Romania"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Bucarest",
+      "en": "Bucharest"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": []
+   },
+   "population": 19053815,
+   "area": 238391,
+   "difficulty": 2
+  },
+  {
+   "id": "RUS",
+   "iso2": "RU",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Eastern Europe",
+   "names": {
+    "it": "Russia",
+    "en": "Russia"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Mosca",
+      "en": "Moscow"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Federazione russa"
+    ],
+    "en": [
+     "Russian Federation"
+    ]
+   },
+   "population": 146119928,
+   "area": 17098242,
+   "difficulty": 1
+  },
+  {
+   "id": "RWA",
+   "iso2": "RW",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "names": {
+    "it": "Ruanda",
+    "en": "Rwanda"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Kigali",
+      "en": "Kigali"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica del Ruanda"
+    ],
+    "en": [
+     "Republic of Rwanda"
+    ]
+   },
+   "population": 14569341,
+   "area": 26338,
+   "difficulty": 4
+  },
+  {
+   "id": "SAU",
+   "iso2": "SA",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "names": {
+    "it": "Arabia Saudita",
+    "en": "Saudi Arabia"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Riad",
+      "en": "Riyadh"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": [
+     "Kingdom of Saudi Arabia"
+    ]
+   },
+   "population": 33000000,
+   "area": 2149690,
+   "difficulty": 2
+  },
+  {
+   "id": "SDN",
+   "iso2": "SD",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Northern Africa",
+   "names": {
+    "it": "Sudan",
+    "en": "Sudan"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Khartum",
+      "en": "Khartoum"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica del Sudan"
+    ],
+    "en": [
+     "Republic of the Sudan"
+    ]
+   },
+   "population": 40533330,
+   "area": 1886068,
+   "difficulty": 2
+  },
+  {
+   "id": "SEN",
+   "iso2": "SN",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "names": {
+    "it": "Senegal",
+    "en": "Senegal"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Dakar",
+      "en": "Dakar"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica del Senegal"
+    ],
+    "en": [
+     "Republic of Senegal"
+    ]
+   },
+   "population": 16876720,
+   "area": 196722,
+   "difficulty": 4
+  },
+  {
+   "id": "SGP",
+   "iso2": "SG",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "South-Eastern Asia",
+   "names": {
+    "it": "Singapore",
+    "en": "Singapore"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Singapore",
+      "en": "Singapore"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica di Singapore"
+    ],
+    "en": [
+     "Republic of Singapore"
+    ]
+   },
+   "population": 5866139,
+   "area": 710,
+   "difficulty": 3
+  },
+  {
+   "id": "SLB",
+   "iso2": "SB",
+   "status": "un_member",
+   "continent": "oceania",
+   "region": "Oceania",
+   "subregion": "Melanesia",
+   "names": {
+    "it": "Isole Salomone",
+    "en": "Solomon Islands"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Honiara",
+      "en": "Honiara"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": []
+   },
+   "population": 611343,
+   "area": 28896,
+   "difficulty": 5
+  },
+  {
+   "id": "SLE",
+   "iso2": "SL",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "names": {
+    "it": "Sierra Leone",
+    "en": "Sierra Leone"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Freetown",
+      "en": "Freetown"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica della Sierra Leone"
+    ],
+    "en": [
+     "Republic of Sierra Leone"
+    ]
+   },
+   "population": 7557212,
+   "area": 71740,
+   "difficulty": 4
+  },
+  {
+   "id": "SLV",
+   "iso2": "SV",
+   "status": "un_member",
+   "continent": "north-america",
+   "region": "Americas",
+   "subregion": "Central America",
+   "names": {
+    "it": "El Salvador",
+    "en": "El Salvador"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "San Salvador",
+      "en": "San Salvador"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica di El Salvador"
+    ],
+    "en": [
+     "Republic of El Salvador"
+    ]
+   },
+   "population": 6029976,
+   "area": 21041,
+   "difficulty": 5
+  },
+  {
+   "id": "SMR",
+   "iso2": "SM",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "names": {
+    "it": "San Marino",
+    "en": "San Marino"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "San Marino",
+      "en": "San Marino"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Serenissima Repubblica di San Marino"
+    ],
+    "en": [
+     "Most Serene Republic of San Marino"
+    ]
+   },
+   "population": 34167,
+   "area": 61,
+   "difficulty": 3
+  },
+  {
+   "id": "SOM",
+   "iso2": "SO",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "names": {
+    "it": "Somalia",
+    "en": "Somalia"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Mogadiscio",
+      "en": "Mogadishu"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica federale di Somalia"
+    ],
+    "en": [
+     "Federal Republic of Somalia"
+    ]
+   },
+   "population": 11031386,
+   "area": 637657,
+   "difficulty": 3
+  },
+  {
+   "id": "SRB",
+   "iso2": "RS",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Southeast Europe",
+   "names": {
+    "it": "Serbia",
+    "en": "Serbia"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Belgrado",
+      "en": "Belgrade"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica di Serbia"
+    ],
+    "en": [
+     "Republic of Serbia"
+    ]
+   },
+   "population": 6605168,
+   "area": 88361,
+   "difficulty": 2
+  },
+  {
+   "id": "SSD",
+   "iso2": "SS",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Middle Africa",
+   "names": {
+    "it": "Sudan del Sud",
+    "en": "South Sudan"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Giuba",
+      "en": "Juba"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica del Sudan del Sud"
+    ],
+    "en": [
+     "Republic of South Sudan"
+    ]
+   },
+   "population": 12575714,
+   "area": 619745,
+   "difficulty": 5
+  },
+  {
+   "id": "STP",
+   "iso2": "ST",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Middle Africa",
+   "names": {
+    "it": "São Tomé e Príncipe",
+    "en": "São Tomé and Príncipe"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "São Tomé",
+      "en": "São Tomé"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica democratica di São Tomé e Príncipe"
+    ],
+    "en": [
+     "Democratic Republic of São Tomé and Príncipe"
+    ]
+   },
+   "population": 204327,
+   "area": 964,
+   "difficulty": 5
+  },
+  {
+   "id": "SUR",
+   "iso2": "SR",
+   "status": "un_member",
+   "continent": "south-america",
+   "region": "Americas",
+   "subregion": "South America",
+   "names": {
+    "it": "Suriname",
+    "en": "Suriname"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Paramaribo",
+      "en": "Paramaribo"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica del Suriname"
+    ],
+    "en": [
+     "Republic of Suriname"
+    ]
+   },
+   "population": 563402,
+   "area": 163820,
+   "difficulty": 5
+  },
+  {
+   "id": "SVK",
+   "iso2": "SK",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Central Europe",
+   "names": {
+    "it": "Slovacchia",
+    "en": "Slovakia"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Bratislava",
+      "en": "Bratislava"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica slovacca"
+    ],
+    "en": [
+     "Slovak Republic"
+    ]
+   },
+   "population": 5409407,
+   "area": 49037,
+   "difficulty": 2
+  },
+  {
+   "id": "SVN",
+   "iso2": "SI",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Central Europe",
+   "names": {
+    "it": "Slovenia",
+    "en": "Slovenia"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Lubiana",
+      "en": "Ljubljana"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica di Slovenia"
+    ],
+    "en": [
+     "Republic of Slovenia"
+    ]
+   },
+   "population": 2066880,
+   "area": 20273,
+   "difficulty": 3
+  },
+  {
+   "id": "SWE",
+   "iso2": "SE",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "names": {
+    "it": "Svezia",
+    "en": "Sweden"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Stoccolma",
+      "en": "Stockholm"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Regno di Svezia"
+    ],
+    "en": [
+     "Kingdom of Sweden"
+    ]
+   },
+   "population": 10609460,
+   "area": 450295,
+   "difficulty": 1
+  },
+  {
+   "id": "SWZ",
+   "iso2": "SZ",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Southern Africa",
+   "names": {
+    "it": "Eswatini",
+    "en": "Eswatini"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Mbabane",
+      "en": "Mbabane"
+     },
+     "primary": true
+    },
+    {
+     "names": {
+      "it": "Lobamba",
+      "en": "Lobamba"
+     },
+     "primary": false
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Regno di eSwatini",
+     "Swaziland"
+    ],
+    "en": [
+     "Kingdom of Eswatini",
+     "Swaziland"
+    ]
+   },
+   "population": 1230506,
+   "area": 17364,
+   "difficulty": 5
+  },
+  {
+   "id": "SYC",
+   "iso2": "SC",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "names": {
+    "it": "Seychelles",
+    "en": "Seychelles"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Victoria",
+      "en": "Victoria"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica delle Seychelles"
+    ],
+    "en": [
+     "Republic of Seychelles"
+    ]
+   },
+   "population": 119773,
+   "area": 452,
+   "difficulty": 5
+  },
+  {
+   "id": "SYR",
+   "iso2": "SY",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "names": {
+    "it": "Siria",
+    "en": "Syria"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Damasco",
+      "en": "Damascus"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica araba siriana"
+    ],
+    "en": [
+     "Syrian Arab Republic"
+    ]
+   },
+   "population": 23865423,
+   "area": 185180,
+   "difficulty": 2
+  },
+  {
+   "id": "TCD",
+   "iso2": "TD",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Middle Africa",
+   "names": {
+    "it": "Ciad",
+    "en": "Chad"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "N’Djamena",
+      "en": "N'Djamena"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica del Ciad"
+    ],
+    "en": [
+     "Republic of Chad"
+    ]
+   },
+   "population": 19319064,
+   "area": 1284000,
+   "difficulty": 3
+  },
+  {
+   "id": "TGO",
+   "iso2": "TG",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "names": {
+    "it": "Togo",
+    "en": "Togo"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Lomé",
+      "en": "Lomé"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica del Togo"
+    ],
+    "en": [
+     "Togolese Republic"
+    ]
+   },
+   "population": 7797694,
+   "area": 56785,
+   "difficulty": 4
+  },
+  {
+   "id": "THA",
+   "iso2": "TH",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "South-Eastern Asia",
+   "names": {
+    "it": "Tailandia",
+    "en": "Thailand"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Bangkok",
+      "en": "Bangkok"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Regno di Thailandia"
+    ],
+    "en": [
+     "Kingdom of Thailand"
+    ]
+   },
+   "population": 66188503,
+   "area": 513120,
+   "difficulty": 2
+  },
+  {
+   "id": "TJK",
+   "iso2": "TJ",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "Central Asia",
+   "names": {
+    "it": "Tagikistan",
+    "en": "Tajikistan"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Dušanbe",
+      "en": "Dushanbe"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica del Tajikistan"
+    ],
+    "en": [
+     "Republic of Tajikistan"
+    ]
+   },
+   "population": 9504000,
+   "area": 143100,
+   "difficulty": 4
+  },
+  {
+   "id": "TKM",
+   "iso2": "TM",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "Central Asia",
+   "names": {
+    "it": "Turkmenistan",
+    "en": "Turkmenistan"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Aşgabat",
+      "en": "Ashgabat"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": []
+   },
+   "population": 6117933,
+   "area": 488100,
+   "difficulty": 4
+  },
+  {
+   "id": "TLS",
+   "iso2": "TL",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "South-Eastern Asia",
+   "names": {
+    "it": "Timor Est",
+    "en": "Timor-Leste"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Dili",
+      "en": "Dili"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica Democratica di Timor Est"
+    ],
+    "en": [
+     "Democratic Republic of Timor-Leste",
+     "East Timor"
+    ]
+   },
+   "population": 1400638,
+   "area": 14874,
+   "difficulty": 4
+  },
+  {
+   "id": "TON",
+   "iso2": "TO",
+   "status": "un_member",
+   "continent": "oceania",
+   "region": "Oceania",
+   "subregion": "Polynesia",
+   "names": {
+    "it": "Tonga",
+    "en": "Tonga"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Nukuʻalofa",
+      "en": "Nukuʻalofa"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Regno di Tonga"
+    ],
+    "en": [
+     "Kingdom of Tonga"
+    ]
+   },
+   "population": 108020,
+   "area": 747,
+   "difficulty": 5
+  },
+  {
+   "id": "TTO",
+   "iso2": "TT",
+   "status": "un_member",
+   "continent": "north-america",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "names": {
+    "it": "Trinidad e Tobago",
+    "en": "Trinidad and Tobago"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Port of Spain",
+      "en": "Port of Spain"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica di Trinidad e Tobago"
+    ],
+    "en": [
+     "Republic of Trinidad and Tobago"
+    ]
+   },
+   "population": 1369125,
+   "area": 5130,
+   "difficulty": 5
+  },
+  {
+   "id": "TUN",
+   "iso2": "TN",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Northern Africa",
+   "names": {
+    "it": "Tunisia",
+    "en": "Tunisia"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Tunisi",
+      "en": "Tunis"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica tunisina"
+    ],
+    "en": [
+     "Tunisian Republic"
+    ]
+   },
+   "population": 11565204,
+   "area": 163610,
+   "difficulty": 3
+  },
+  {
+   "id": "TUR",
+   "iso2": "TR",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "names": {
+    "it": "Turchia",
+    "en": "Türkiye"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Ankara",
+      "en": "Ankara"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica di Turchia",
+     "Turkiye"
+    ],
+    "en": [
+     "Republic of Türkiye"
+    ]
+   },
+   "population": 85372377,
+   "area": 783562,
+   "difficulty": 1
+  },
+  {
+   "id": "TUV",
+   "iso2": "TV",
+   "status": "un_member",
+   "continent": "oceania",
+   "region": "Oceania",
+   "subregion": "Polynesia",
+   "names": {
+    "it": "Tuvalu",
+    "en": "Tuvalu"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Funafuti",
+      "en": "Funafuti"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": []
+   },
+   "population": 10643,
+   "area": 26,
+   "difficulty": 5
+  },
+  {
+   "id": "TWN",
+   "iso2": "TW",
+   "status": "partially_recognized",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "Eastern Asia",
+   "names": {
+    "it": "Taiwan",
+    "en": "Taiwan"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Taipei",
+      "en": "Taipei"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica cinese (Taiwan)",
+     "Repubblica di Cina"
+    ],
+    "en": [
+     "Republic of China (Taiwan)",
+     "Republic of China"
+    ]
+   },
+   "population": 23262544,
+   "area": 36193,
+   "difficulty": 3
+  },
+  {
+   "id": "TZA",
+   "iso2": "TZ",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "names": {
+    "it": "Tanzania",
+    "en": "Tanzania"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Dodoma",
+      "en": "Dodoma"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica Unita di Tanzania"
+    ],
+    "en": [
+     "United Republic of Tanzania"
+    ]
+   },
+   "population": 57310019,
+   "area": 945087,
+   "difficulty": 3
+  },
+  {
+   "id": "UGA",
+   "iso2": "UG",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "names": {
+    "it": "Uganda",
+    "en": "Uganda"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Kampala",
+      "en": "Kampala"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica di Uganda"
+    ],
+    "en": [
+     "Republic of Uganda"
+    ]
+   },
+   "population": 47123531,
+   "area": 241550,
+   "difficulty": 4
+  },
+  {
+   "id": "UKR",
+   "iso2": "UA",
+   "status": "un_member",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Eastern Europe",
+   "names": {
+    "it": "Ucraina",
+    "en": "Ukraine"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Kiev",
+      "en": "Kyiv"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": []
+   },
+   "population": 41167335,
+   "area": 603500,
+   "difficulty": 1
+  },
+  {
+   "id": "URY",
+   "iso2": "UY",
+   "status": "un_member",
+   "continent": "south-america",
+   "region": "Americas",
+   "subregion": "South America",
+   "names": {
+    "it": "Uruguay",
+    "en": "Uruguay"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Montevideo",
+      "en": "Montevideo"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica Orientale dell'Uruguay"
+    ],
+    "en": [
+     "Oriental Republic of Uruguay"
+    ]
+   },
+   "population": 3444263,
+   "area": 181034,
+   "difficulty": 3
+  },
+  {
+   "id": "USA",
+   "iso2": "US",
+   "status": "un_member",
+   "continent": "north-america",
+   "region": "Americas",
+   "subregion": "North America",
+   "names": {
+    "it": "Stati Uniti d'America",
+    "en": "United States"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Washington D.C.",
+      "en": "Washington, D.C."
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "USA"
+    ],
+    "en": [
+     "United States of America",
+     "USA",
+     "America"
+    ]
+   },
+   "population": 340110988,
+   "area": 9372610,
+   "difficulty": 1
+  },
+  {
+   "id": "UZB",
+   "iso2": "UZ",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "Central Asia",
+   "names": {
+    "it": "Uzbekistan",
+    "en": "Uzbekistan"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Tashkent",
+      "en": "Tashkent"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica di Uzbekistan"
+    ],
+    "en": [
+     "Republic of Uzbekistan"
+    ]
+   },
+   "population": 34915100,
+   "area": 447400,
+   "difficulty": 4
+  },
+  {
+   "id": "VAT",
+   "iso2": "VA",
+   "status": "observer",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "names": {
+    "it": "Città del Vaticano",
+    "en": "Vatican City"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Città del Vaticano",
+      "en": "Vatican City"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Vaticano",
+     "Santa Sede",
+     "Stato della Città del Vaticano"
+    ],
+    "en": [
+     "Vatican City State",
+     "Vatican",
+     "Holy See"
+    ]
+   },
+   "population": 949,
+   "area": 0.44,
+   "difficulty": 2
+  },
+  {
+   "id": "VCT",
+   "iso2": "VC",
+   "status": "un_member",
+   "continent": "north-america",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "names": {
+    "it": "Saint Vincent e Grenadine",
+    "en": "Saint Vincent and the Grenadines"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Kingstown",
+      "en": "Kingstown"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": []
+   },
+   "population": 109296,
+   "area": 389,
+   "difficulty": 5
+  },
+  {
+   "id": "VEN",
+   "iso2": "VE",
+   "status": "un_member",
+   "continent": "south-america",
+   "region": "Americas",
+   "subregion": "South America",
+   "names": {
+    "it": "Venezuela",
+    "en": "Venezuela"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Caracas",
+      "en": "Caracas"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica Bolivariana del Venezuela"
+    ],
+    "en": [
+     "Bolivarian Republic of Venezuela"
+    ]
+   },
+   "population": 31250306,
+   "area": 916445,
+   "difficulty": 2
+  },
+  {
+   "id": "VNM",
+   "iso2": "VN",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "South-Eastern Asia",
+   "names": {
+    "it": "Vietnam",
+    "en": "Vietnam"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Hanoi",
+      "en": "Hanoi"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica socialista del Vietnam"
+    ],
+    "en": [
+     "Socialist Republic of Vietnam"
+    ]
+   },
+   "population": 96208984,
+   "area": 331212,
+   "difficulty": 1
+  },
+  {
+   "id": "VUT",
+   "iso2": "VU",
+   "status": "un_member",
+   "continent": "oceania",
+   "region": "Oceania",
+   "subregion": "Melanesia",
+   "names": {
+    "it": "Vanuatu",
+    "en": "Vanuatu"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Port Vila",
+      "en": "Port Vila"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica di Vanuatu"
+    ],
+    "en": [
+     "Republic of Vanuatu"
+    ]
+   },
+   "population": 300019,
+   "area": 12189,
+   "difficulty": 5
+  },
+  {
+   "id": "WSM",
+   "iso2": "WS",
+   "status": "un_member",
+   "continent": "oceania",
+   "region": "Oceania",
+   "subregion": "Polynesia",
+   "names": {
+    "it": "Samoa",
+    "en": "Samoa"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Apia",
+      "en": "Apia"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Stato indipendente di Samoa"
+    ],
+    "en": [
+     "Independent State of Samoa"
+    ]
+   },
+   "population": 200010,
+   "area": 2842,
+   "difficulty": 5
+  },
+  {
+   "id": "XKX",
+   "iso2": "XK",
+   "status": "partially_recognized",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Southeast Europe",
+   "names": {
+    "it": "Kosovo",
+    "en": "Kosovo"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Priština",
+      "en": "Pristina"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica del Kosovo"
+    ],
+    "en": [
+     "Republic of Kosovo"
+    ]
+   },
+   "population": 1586659,
+   "area": 10908,
+   "difficulty": 5
+  },
+  {
+   "id": "YEM",
+   "iso2": "YE",
+   "status": "un_member",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "names": {
+    "it": "Yemen",
+    "en": "Yemen"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Sana'a",
+      "en": "Sanaa"
+     },
+     "primary": true
+    },
+    {
+     "names": {
+      "it": "Aden",
+      "en": "Aden"
+     },
+     "primary": false
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica dello Yemen"
+    ],
+    "en": [
+     "Republic of Yemen"
+    ]
+   },
+   "population": 28250420,
+   "area": 527968,
+   "difficulty": 3
+  },
+  {
+   "id": "ZAF",
+   "iso2": "ZA",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Southern Africa",
+   "names": {
+    "it": "Sudafrica",
+    "en": "South Africa"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Pretoria",
+      "en": "Pretoria"
+     },
+     "primary": true
+    },
+    {
+     "names": {
+      "it": "Città del Capo",
+      "en": "Cape Town"
+     },
+     "primary": false
+    },
+    {
+     "names": {
+      "it": "Bloemfontein",
+      "en": "Bloemfontein"
+     },
+     "primary": false
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica del Sud Africa"
+    ],
+    "en": [
+     "Republic of South Africa"
+    ]
+   },
+   "population": 62027503,
+   "area": 1221037,
+   "difficulty": 1
+  },
+  {
+   "id": "ZMB",
+   "iso2": "ZM",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "names": {
+    "it": "Zambia",
+    "en": "Zambia"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Lusaka",
+      "en": "Lusaka"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica di Zambia"
+    ],
+    "en": [
+     "Republic of Zambia"
+    ]
+   },
+   "population": 19610769,
+   "area": 752612,
+   "difficulty": 4
+  },
+  {
+   "id": "ZWE",
+   "iso2": "ZW",
+   "status": "un_member",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "names": {
+    "it": "Zimbabwe",
+    "en": "Zimbabwe"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Harare",
+      "en": "Harare"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Repubblica dello Zimbabwe"
+    ],
+    "en": [
+     "Republic of Zimbabwe"
+    ]
+   },
+   "population": 15178979,
+   "area": 390757,
+   "difficulty": 3
+  }
+ ]
+}
