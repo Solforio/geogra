@@ -65,6 +65,11 @@ const countrySchema = z.object({
   aliases: z.object({ it: z.array(z.string()), en: z.array(z.string()) }),
   population: z.number().min(0),
   area: z.number().min(0),
+  sovereignId: z
+    .string()
+    .regex(/^[A-Z]{3}$/)
+    .optional(),
+  flagKey: z.string().regex(/^[0-9a-f]{12}$/),
   difficulty: z.union([z.literal(1), z.literal(2), z.literal(3), z.literal(4), z.literal(5)]),
 });
 
@@ -114,15 +119,22 @@ export function buildCountries(sources: {
   wikidata: unknown[];
   overrides: Overrides;
   aliases: AliasMap;
+  /** Whitelist of dependencies: id -> sovereign state id. */
+  dependencies: Record<string, string>;
+  /** Visual flag identity per id (see flag-key.ts). */
+  flagKeys: Record<string, string>;
 }): Country[] {
-  const { overrides, aliases } = sources;
+  const { overrides, aliases, dependencies, flagKeys } = sources;
   const wd = new Map((sources.wikidata as WikidataRow[]).map((r) => [r.iso3, r]));
 
   const partial = (sources.mledoze as MledozeRow[]).flatMap((m) => {
     const id = ID_REMAP[m.cca3] ?? m.cca3;
     const ov = overrides[id] ?? {};
+    const isDependency = id in dependencies;
     const included =
-      m.unMember || (ov.status !== undefined && INCLUDE_OVERRIDE_STATUSES.includes(ov.status));
+      m.unMember ||
+      isDependency ||
+      (ov.status !== undefined && INCLUDE_OVERRIDE_STATUSES.includes(ov.status));
     if (!included) return [];
     const w = wd.get(id);
 
@@ -150,7 +162,8 @@ export function buildCountries(sources: {
         country: {
           id,
           iso2: ov.iso2 ?? m.cca2,
-          status: ov.status ?? 'un_member',
+          status: isDependency ? 'dependency' : (ov.status ?? 'un_member'),
+          ...(isDependency ? { sovereignId: dependencies[id] } : {}),
           continent: ov.continent ?? defaultContinent(m),
           region: ov.region ?? m.region,
           subregion: ov.subregion ?? m.subregion ?? '',
@@ -161,15 +174,25 @@ export function buildCountries(sources: {
             en: dedupeAliases(names.en, [m.name.official, ...al.en]),
           },
           population: ov.population ?? w?.population ?? 0,
-          area: ov.area ?? m.area ?? 0,
+          area: Math.max(0, ov.area ?? m.area ?? 0), // mledoze uses -1 for unknown
+          flagKey: flagKeys[id],
         },
+        isDependency,
         difficultyOverride: ov.difficulty,
       },
     ];
   });
 
-  const diff = assignDifficulty(partial.map((p) => ({ id: p.id, sitelinks: p.sitelinks })));
-  return partial
+  // Sovereign entries and dependencies are ranked separately so adding dependencies never
+  // changes the difficulty of the sovereign entries.
+  const rank = (dep: boolean) =>
+    assignDifficulty(
+      partial
+        .filter((p) => p.isDependency === dep)
+        .map((p) => ({ id: p.id, sitelinks: p.sitelinks })),
+    );
+  const diff = { ...rank(false), ...rank(true) };
+  const built = partial
     .map(
       (p) =>
         countrySchema.parse({
@@ -178,6 +201,12 @@ export function buildCountries(sources: {
         }) as Country,
     )
     .sort((a, b) => (a.id < b.id ? -1 : 1));
+  const sovereigns = new Set(built.filter((c) => c.status !== 'dependency').map((c) => c.id));
+  for (const c of built) {
+    if (c.status === 'dependency' && !sovereigns.has(c.sovereignId ?? ''))
+      throw new Error(`Dependency ${c.id}: sovereign ${c.sovereignId} is not in the dataset`);
+  }
+  return built;
 }
 
 export function datasetHash(countries: Country[]): string {

@@ -23,6 +23,10 @@ export interface Country {
   population: number;
   area: number;
   difficulty: 1 | 2 | 3 | 4 | 5;
+  /** Set iff status === 'dependency': id of the sovereign state. */
+  sovereignId?: string;
+  /** Visual identity of the flag (rendered-image hash); equal keys = indistinguishable flags. */
+  flagKey: string;
 }
 
 export interface Dataset {

@@ -5,6 +5,8 @@ import world from '../../src/data/world.json';
 
 const data = world as unknown as Dataset;
 const all = data.countries;
+const sov = all.filter((c) => c.status !== 'dependency');
+const deps = all.filter((c) => c.status === 'dependency');
 const get = (id: string) => all.find((c) => c.id === id)!;
 const primary = (id: string) => get(id).capitals.find((c) => c.primary)!;
 
@@ -12,11 +14,13 @@ describe('world.json', () => {
   test('has a version hash', () => {
     expect(data.version).toMatch(/^[0-9a-f]{12}$/);
   });
-  test('197 countries: 193 UN members + VAT, PSE, TWN, XKX; unique alpha-3 ids', () => {
-    expect(all).toHaveLength(197);
-    expect(all.filter((c) => c.status === 'un_member')).toHaveLength(193);
+  test('242 entries: 197 sovereign (193 UN members + VAT, PSE, TWN, XKX) + 45 dependencies; unique alpha-3 ids', () => {
+    expect(all).toHaveLength(242);
+    expect(sov).toHaveLength(197);
+    expect(deps).toHaveLength(45);
+    expect(sov.filter((c) => c.status === 'un_member')).toHaveLength(193);
     for (const id of ['VAT', 'PSE', 'TWN', 'XKX']) expect(get(id)).toBeDefined();
-    expect(new Set(all.map((c) => c.id)).size).toBe(197);
+    expect(new Set(all.map((c) => c.id)).size).toBe(242);
     for (const c of all) expect(c.id).toMatch(/^[A-Z]{3}$/);
   });
   test('every country has it/en names, a primary capital with both names, continent, difficulty', () => {
@@ -67,5 +71,62 @@ describe('world.json', () => {
   });
   test('every country has a flag svg', () => {
     for (const c of all) expect(existsSync(`public/flags/${c.id}.svg`), c.id).toBe(true);
+  });
+});
+
+describe('dependencies', () => {
+  test('each has a sovereignId pointing to an existing sovereign entry', () => {
+    for (const d of deps) {
+      expect(d.sovereignId, d.id).toBeTruthy();
+      const sovereign = get(d.sovereignId!);
+      expect(sovereign, d.id).toBeDefined();
+      expect(sovereign.status, d.id).not.toBe('dependency');
+    }
+    for (const c of sov) expect(c.sovereignId, c.id).toBeUndefined();
+  });
+  test('spot checks: Greenland, Puerto Rico, Hong Kong, Macao', () => {
+    expect(get('GRL').sovereignId).toBe('DNK');
+    expect(primary('GRL').names.en).toBe('Nuuk');
+    expect(get('PRI').sovereignId).toBe('USA');
+    expect(primary('PRI').names.en).toBe('San Juan');
+    expect(get('HKG').sovereignId).toBe('CHN');
+    expect(primary('MAC').names.en).toBe('Macao');
+  });
+  test('Falkland Islands and French Guiana are south-american', () => {
+    expect(get('FLK').continent).toBe('south-america');
+    expect(get('GUF').continent).toBe('south-america');
+  });
+  test('excluded territories are absent', () => {
+    for (const id of ['ATA', 'BVT', 'HMD', 'SGS', 'UMI', 'ATF', 'IOT', 'ESH']) {
+      expect(
+        all.some((c) => c.id === id),
+        id,
+      ).toBe(false);
+    }
+  });
+  test('primary capitals pinned for multi-capital sovereigns', () => {
+    expect(primary('BEN').names.en).toBe('Porto-Novo');
+    expect(primary('MYS').names.en).toBe('Kuala Lumpur');
+    expect(primary('PSE').names.en).toBe('Ramallah');
+    expect(primary('SWZ').names.en).toBe('Mbabane');
+    expect(primary('YEM').names.en).toBe('Sanaa');
+    expect(primary('ZAF').names.en).toBe('Pretoria');
+  });
+});
+
+describe('flagKey', () => {
+  test('every entry has a 12-hex flagKey', () => {
+    for (const c of all) expect(c.flagKey, c.id).toMatch(/^[0-9a-f]{12}$/);
+  });
+  test('known look-alike groups share keys: France with its overseas territories, Norway/Svalbard', () => {
+    for (const id of ['BLM', 'GLP', 'GUF', 'MAF', 'MYT', 'REU', 'SPM', 'WLF']) {
+      expect(get(id).flagKey, id).toBe(get('FRA').flagKey);
+    }
+    expect(get('SJM').flagKey).toBe(get('NOR').flagKey);
+    expect(get('BES').flagKey).toBe(get('NLD').flagKey);
+    expect(get('SHN').flagKey).toBe(get('GBR').flagKey);
+  });
+  test('no two sovereign entries share a flagKey', () => {
+    expect(new Set(sov.map((c) => c.flagKey)).size).toBe(sov.length);
   });
 });

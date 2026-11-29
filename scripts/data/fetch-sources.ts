@@ -1,6 +1,6 @@
 // Manual network step: `npm run data:fetch`. Writes committed snapshots into data/sources/.
 // Uses a generic User-Agent on purpose (no personal details in outgoing requests).
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import type { WikidataRow } from './build-dataset';
 
 const UA = 'geogra-data-pipeline';
@@ -36,19 +36,30 @@ async function sparql(query: string) {
 
 const qidOf = (uri: string) => uri.split('/').pop()!;
 
+// `--dependencies`: fetch only the whitelisted dependencies into a separate snapshot and leave the
+// sovereign snapshots untouched (so the 197 sovereign entries never drift).
+const DEPS_MODE = process.argv.includes('--dependencies');
+
 async function main() {
   mkdirSync(OUT, { recursive: true });
 
-  const res = await fetch(MLEDOZE_URL, { headers: { 'User-Agent': UA } });
-  if (!res.ok) throw new Error(`mledoze ${res.status}`);
-  const text = await res.text();
-  writeFileSync(`${OUT}/mledoze-countries.json`, text);
-  const mledoze = JSON.parse(text) as Mledozes;
-  const codes = mledoze
-    .filter((m) => m.unMember || EXTRA.has(m.cca3))
-    .map((m) => (m.cca3 === 'UNK' ? 'XKX' : m.cca3));
+  let codes: string[];
+  let specialQids: Record<string, string> = SPECIAL_QIDS;
+  if (DEPS_MODE) {
+    codes = Object.keys(JSON.parse(readFileSync('data/overrides/dependencies.json', 'utf8')));
+    specialQids = {};
+  } else {
+    const res = await fetch(MLEDOZE_URL, { headers: { 'User-Agent': UA } });
+    if (!res.ok) throw new Error(`mledoze ${res.status}`);
+    const text = await res.text();
+    writeFileSync(`${OUT}/mledoze-countries.json`, text);
+    const mledoze = JSON.parse(text) as Mledozes;
+    codes = mledoze
+      .filter((m) => m.unMember || EXTRA.has(m.cca3))
+      .map((m) => (m.cca3 === 'UNK' ? 'XKX' : m.cca3));
+  }
 
-  const special = Object.keys(SPECIAL_QIDS);
+  const special = Object.keys(specialQids);
   const values = codes
     .filter((c) => !special.includes(c))
     .map((c) => `"${c}"`)
@@ -60,11 +71,13 @@ async function main() {
       ?item wikibase:sitelinks ?sl .
       OPTIONAL { ?item wdt:P1082 ?pop }
     }`);
-  const qidToIso = new Map(Object.entries(SPECIAL_QIDS).map(([iso, q]) => [q, iso]));
+  const qidToIso = new Map(Object.entries(specialQids).map(([iso, q]) => [q, iso]));
   const rows2 = (
-    await sparql(`
+    special.length === 0
+      ? []
+      : await sparql(`
     SELECT ?item ?sl ?pop WHERE {
-      VALUES ?item { ${Object.values(SPECIAL_QIDS)
+      VALUES ?item { ${Object.values(specialQids)
         .map((q) => 'wd:' + q)
         .join(' ')} }
       ?item wikibase:sitelinks ?sl .
@@ -140,9 +153,12 @@ async function main() {
       capitals: caps.map((c) => ({ it: c.it, en: c.en })),
     };
   });
-  writeFileSync(`${OUT}/wikidata-countries.json`, JSON.stringify(rows, null, 1));
   writeFileSync(
-    `${OUT}/meta.json`,
+    `${OUT}/${DEPS_MODE ? 'wikidata-dependencies' : 'wikidata-countries'}.json`,
+    JSON.stringify(rows, null, 1),
+  );
+  writeFileSync(
+    `${OUT}/${DEPS_MODE ? 'meta-dependencies' : 'meta'}.json`,
     JSON.stringify({ fetchedAt: new Date().toISOString(), countries: rows.length }, null, 2),
   );
   console.log(

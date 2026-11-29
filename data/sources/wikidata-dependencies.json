@@ -1,0 +1,521 @@
+[
+ {
+  "iso3": "ABW",
+  "qid": "Q21203",
+  "sitelinks": 200,
+  "population": 106739,
+  "capitals": [
+   {
+    "it": "Oranjestad",
+    "en": "Oranjestad"
+   }
+  ]
+ },
+ {
+  "iso3": "AIA",
+  "qid": "Q25228",
+  "sitelinks": 170,
+  "population": 16293,
+  "capitals": [
+   {
+    "it": "The Valley",
+    "en": "The Valley"
+   }
+  ]
+ },
+ {
+  "iso3": "ALA",
+  "qid": "Q5689",
+  "sitelinks": 161,
+  "population": 30836,
+  "capitals": [
+   {
+    "it": "Mariehamn",
+    "en": "Mariehamn"
+   }
+  ]
+ },
+ {
+  "iso3": "ASM",
+  "qid": "Q16641",
+  "sitelinks": 180,
+  "population": 49710,
+  "capitals": [
+   {
+    "it": "Pago Pago",
+    "en": "Pago Pago"
+   }
+  ]
+ },
+ {
+  "iso3": "BES",
+  "qid": "Q27561",
+  "sitelinks": 83,
+  "population": 29418,
+  "capitals": []
+ },
+ {
+  "iso3": "BLM",
+  "qid": "Q25362",
+  "sitelinks": 120,
+  "population": 10124,
+  "capitals": [
+   {
+    "it": "Gustavia",
+    "en": "Gustavia"
+   }
+  ]
+ },
+ {
+  "iso3": "BMU",
+  "qid": "Q23635",
+  "sitelinks": 193,
+  "population": 65636,
+  "capitals": [
+   {
+    "it": "Hamilton",
+    "en": "Hamilton"
+   }
+  ]
+ },
+ {
+  "iso3": "CCK",
+  "qid": "Q36004",
+  "sitelinks": 135,
+  "population": 602,
+  "capitals": [
+   {
+    "it": "West Island",
+    "en": "West Island"
+   }
+  ]
+ },
+ {
+  "iso3": "COK",
+  "qid": "Q26988",
+  "sitelinks": 188,
+  "population": 14222,
+  "capitals": [
+   {
+    "it": "Avarua",
+    "en": "Avarua"
+   }
+  ]
+ },
+ {
+  "iso3": "CUW",
+  "qid": "Q25279",
+  "sitelinks": 167,
+  "population": 152849,
+  "capitals": [
+   {
+    "it": "Willemstad",
+    "en": "Willemstad"
+   }
+  ]
+ },
+ {
+  "iso3": "CXR",
+  "qid": "Q31063",
+  "sitelinks": 153,
+  "population": 1692,
+  "capitals": [
+   {
+    "it": "Flying Fish Cove",
+    "en": "Flying Fish Cove"
+   }
+  ]
+ },
+ {
+  "iso3": "CYM",
+  "qid": "Q5785",
+  "sitelinks": 177,
+  "population": 88833,
+  "capitals": [
+   {
+    "it": "George Town",
+    "en": "George Town"
+   }
+  ]
+ },
+ {
+  "iso3": "FLK",
+  "qid": "Q9648",
+  "sitelinks": 204,
+  "population": 3662,
+  "capitals": [
+   {
+    "it": "Stanley",
+    "en": "Stanley"
+   }
+  ]
+ },
+ {
+  "iso3": "FRO",
+  "qid": "Q4628",
+  "sitelinks": 213,
+  "population": 54149,
+  "capitals": [
+   {
+    "it": "Tórshavn",
+    "en": "Tórshavn"
+   }
+  ]
+ },
+ {
+  "iso3": "GGY",
+  "qid": "Q25230",
+  "sitelinks": 142,
+  "population": 67787,
+  "capitals": [
+   {
+    "it": "Saint Peter Port",
+    "en": "Saint Peter Port"
+   }
+  ]
+ },
+ {
+  "iso3": "GIB",
+  "qid": "Q1410",
+  "sitelinks": 221,
+  "population": 34003,
+  "capitals": [
+   {
+    "it": "Gibilterra",
+    "en": "Gibraltar"
+   }
+  ]
+ },
+ {
+  "iso3": "GLP",
+  "qid": "Q17012",
+  "sitelinks": 179,
+  "population": 384160,
+  "capitals": [
+   {
+    "it": "Basse-Terre",
+    "en": "Basse-Terre"
+   }
+  ]
+ },
+ {
+  "iso3": "GRL",
+  "qid": "Q223",
+  "sitelinks": 258,
+  "population": 56609,
+  "capitals": [
+   {
+    "it": "Nuuk",
+    "en": "Nuuk"
+   }
+  ]
+ },
+ {
+  "iso3": "GUF",
+  "qid": "Q3769",
+  "sitelinks": 223,
+  "population": 293996,
+  "capitals": [
+   {
+    "it": "Caienna",
+    "en": "Cayenne"
+   }
+  ]
+ },
+ {
+  "iso3": "GUM",
+  "qid": "Q16635",
+  "sitelinks": 196,
+  "population": 153836,
+  "capitals": [
+   {
+    "it": "Hagåtña",
+    "en": "Hagåtña"
+   }
+  ]
+ },
+ {
+  "iso3": "HKG",
+  "qid": "Q8646",
+  "sitelinks": 304,
+  "population": 7413070,
+  "capitals": []
+ },
+ {
+  "iso3": "IMN",
+  "qid": "Q9676",
+  "sitelinks": 179,
+  "population": 84523,
+  "capitals": [
+   {
+    "it": "Douglas",
+    "en": "Douglas"
+   }
+  ]
+ },
+ {
+  "iso3": "JEY",
+  "qid": "Q785",
+  "sitelinks": 143,
+  "population": 103267,
+  "capitals": [
+   {
+    "it": "Saint Helier",
+    "en": "Saint Helier"
+   }
+  ]
+ },
+ {
+  "iso3": "MAC",
+  "qid": "Q14773",
+  "sitelinks": 226,
+  "population": 682100,
+  "capitals": []
+ },
+ {
+  "iso3": "MAF",
+  "qid": "Q126125",
+  "sitelinks": 102,
+  "population": 32358,
+  "capitals": [
+   {
+    "it": "Marigot",
+    "en": "Marigot"
+   }
+  ]
+ },
+ {
+  "iso3": "MNP",
+  "qid": "Q16644",
+  "sitelinks": 164,
+  "population": 47329,
+  "capitals": [
+   {
+    "it": null,
+    "en": "Saipan"
+   }
+  ]
+ },
+ {
+  "iso3": "MSR",
+  "qid": "Q13353",
+  "sitelinks": 158,
+  "population": 5440,
+  "capitals": [
+   {
+    "it": "Plymouth",
+    "en": "Plymouth"
+   },
+   {
+    "it": "Brades",
+    "en": "Brades"
+   }
+  ]
+ },
+ {
+  "iso3": "MTQ",
+  "qid": "Q17054",
+  "sitelinks": 187,
+  "population": 360630,
+  "capitals": [
+   {
+    "it": "Fort-de-France",
+    "en": "Fort-de-France"
+   }
+  ]
+ },
+ {
+  "iso3": "MYT",
+  "qid": "Q17063",
+  "sitelinks": 166,
+  "population": 320901,
+  "capitals": [
+   {
+    "it": "Mamoudzou",
+    "en": "Mamoudzou"
+   }
+  ]
+ },
+ {
+  "iso3": "NCL",
+  "qid": "Q33788",
+  "sitelinks": 189,
+  "population": 278500,
+  "capitals": [
+   {
+    "it": "Numea",
+    "en": "Nouméa"
+   }
+  ]
+ },
+ {
+  "iso3": "NFK",
+  "qid": "Q31057",
+  "sitelinks": 144,
+  "population": 2188,
+  "capitals": [
+   {
+    "it": "Kingston",
+    "en": "Kingston"
+   }
+  ]
+ },
+ {
+  "iso3": "NIU",
+  "qid": "Q34020",
+  "sitelinks": 180,
+  "population": 1821,
+  "capitals": [
+   {
+    "it": "Alofi",
+    "en": "Alofi"
+   }
+  ]
+ },
+ {
+  "iso3": "PCN",
+  "qid": "Q35672",
+  "sitelinks": 158,
+  "population": 50,
+  "capitals": [
+   {
+    "it": "Adamstown",
+    "en": "Adamstown"
+   }
+  ]
+ },
+ {
+  "iso3": "PRI",
+  "qid": "Q1183",
+  "sitelinks": 223,
+  "population": 3285874,
+  "capitals": [
+   {
+    "it": "San Juan",
+    "en": "San Juan"
+   }
+  ]
+ },
+ {
+  "iso3": "PYF",
+  "qid": "Q30971",
+  "sitelinks": 174,
+  "population": 278786,
+  "capitals": [
+   {
+    "it": "Papeete",
+    "en": "Papeete"
+   }
+  ]
+ },
+ {
+  "iso3": "REU",
+  "qid": "Q17070",
+  "sitelinks": 183,
+  "population": 889679,
+  "capitals": [
+   {
+    "it": "Saint-Denis",
+    "en": "Saint-Denis"
+   }
+  ]
+ },
+ {
+  "iso3": "SHN",
+  "qid": "Q192184",
+  "sitelinks": 103,
+  "population": 5633,
+  "capitals": [
+   {
+    "it": "Jamestown",
+    "en": "Jamestown"
+   }
+  ]
+ },
+ {
+  "iso3": "SJM",
+  "qid": "Q842829",
+  "sitelinks": 50,
+  "population": 2905,
+  "capitals": []
+ },
+ {
+  "iso3": "SPM",
+  "qid": "Q34617",
+  "sitelinks": 144,
+  "population": 5974,
+  "capitals": [
+   {
+    "it": "Saint-Pierre",
+    "en": "Saint-Pierre"
+   }
+  ]
+ },
+ {
+  "iso3": "SXM",
+  "qid": "Q26273",
+  "sitelinks": 126,
+  "population": 43847,
+  "capitals": [
+   {
+    "it": "Philipsburg",
+    "en": "Philipsburg"
+   }
+  ]
+ },
+ {
+  "iso3": "TCA",
+  "qid": "Q18221",
+  "sitelinks": 155,
+  "population": 44542,
+  "capitals": [
+   {
+    "it": "Cockburn Town",
+    "en": "Cockburn Town"
+   }
+  ]
+ },
+ {
+  "iso3": "TKL",
+  "qid": "Q36823",
+  "sitelinks": 156,
+  "population": 1910,
+  "capitals": []
+ },
+ {
+  "iso3": "VGB",
+  "qid": "Q25305",
+  "sitelinks": 159,
+  "population": 39369,
+  "capitals": [
+   {
+    "it": "Road Town",
+    "en": "Road Town"
+   }
+  ]
+ },
+ {
+  "iso3": "VIR",
+  "qid": "Q11703",
+  "sitelinks": 155,
+  "population": 87146,
+  "capitals": [
+   {
+    "it": "Charlotte Amalie",
+    "en": "Charlotte Amalie"
+   }
+  ]
+ },
+ {
+  "iso3": "WLF",
+  "qid": "Q35555",
+  "sitelinks": 147,
+  "population": 11558,
+  "capitals": [
+   {
+    "it": "Mata Utu",
+    "en": "Mata-Utu"
+   }
+  ]
+ }
+]

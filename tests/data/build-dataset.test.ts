@@ -20,8 +20,15 @@ const aliases: AliasMap = {
   MMR: { it: ['Myanmar'], en: ['Burma'] },
   CIV: { it: [], en: ["Côte d'Ivoire", 'Ivory Coast'] },
 };
-const build = (o: Overrides = overrides, a: AliasMap = aliases) =>
-  buildCountries({ mledoze, wikidata, overrides: o, aliases: a });
+const deps: Record<string, string> = { GUM: 'USA' };
+const flagKeys = Object.fromEntries(
+  [...mledoze.map((m) => (m.cca3 === 'UNK' ? 'XKX' : m.cca3))].map((id, i) => [
+    id,
+    i.toString(16).padStart(12, '0'),
+  ]),
+);
+const build = (o: Overrides = overrides, a: AliasMap = aliases, d: Record<string, string> = deps) =>
+  buildCountries({ mledoze, wikidata, overrides: o, aliases: a, dependencies: d, flagKeys });
 const byId = (id: string) => build().find((c) => c.id === id)!;
 
 describe('assignDifficulty', () => {
@@ -48,9 +55,21 @@ describe('assignDifficulty', () => {
 });
 
 describe('buildCountries', () => {
-  test('keeps UN members plus the four override entities, drops dependencies, sorted by id', () => {
+  test('keeps UN members, the four override entities and whitelisted dependencies, sorted by id', () => {
     const ids = build().map((c) => c.id);
-    expect(ids).toEqual(['CIV', 'ITA', 'MMR', 'PSE', 'RUS', 'TWN', 'VAT', 'XKX', 'ZAF']);
+    expect(ids).toEqual([
+      'CIV',
+      'GUM',
+      'ITA',
+      'MMR',
+      'PSE',
+      'RUS',
+      'TWN',
+      'USA',
+      'VAT',
+      'XKX',
+      'ZAF',
+    ]);
   });
   test('remaps Kosovo mledoze code UNK to XKX', () => {
     expect(byId('XKX').names.en).toBe('Kosovo');
@@ -106,6 +125,33 @@ describe('buildCountries', () => {
     const all = build();
     for (const c of all) expect([1, 2, 3, 4, 5]).toContain(c.difficulty);
     expect(byId('RUS').difficulty).toBe(1);
+  });
+});
+
+describe('dependencies', () => {
+  test('a whitelisted dependency is built with status dependency and its sovereignId', () => {
+    const gum = byId('GUM');
+    expect(gum.status).toBe('dependency');
+    expect(gum.sovereignId).toBe('USA');
+    expect(gum.names.it).toBe('Guam');
+  });
+  test('a non-whitelisted dependency is dropped', () => {
+    expect(build(overrides, aliases, {}).map((c) => c.id)).not.toContain('GUM');
+  });
+  test('a dependency whose sovereign is missing from the output throws', () => {
+    expect(() => build(overrides, aliases, { GUM: 'FRA' })).toThrow();
+  });
+  test('sovereign entries never carry a sovereignId', () => {
+    expect(byId('ITA').sovereignId).toBeUndefined();
+  });
+  test('sovereign difficulty is identical with and without dependencies (separate ranking)', () => {
+    const withDeps = build();
+    const without = build(overrides, aliases, {});
+    for (const c of without)
+      expect(withDeps.find((x) => x.id === c.id)!.difficulty).toBe(c.difficulty);
+  });
+  test('flagKey comes from the provided flagKeys map', () => {
+    expect(byId('ITA').flagKey).toBe(flagKeys.ITA);
   });
 });
 

@@ -4,28 +4,48 @@
     "qid": "Q38",
     "sitelinks": 400,
     "population": 59000000,
-    "capitals": [{ "it": "Roma", "en": "Rome" }]
+    "capitals": [
+      {
+        "it": "Roma",
+        "en": "Rome"
+      }
+    ]
   },
   {
     "iso3": "VAT",
     "qid": "Q237",
     "sitelinks": 300,
     "population": 800,
-    "capitals": [{ "it": "Città del Vaticano", "en": "Vatican City" }]
+    "capitals": [
+      {
+        "it": "Città del Vaticano",
+        "en": "Vatican City"
+      }
+    ]
   },
   {
     "iso3": "TWN",
     "qid": "Q865",
     "sitelinks": 250,
     "population": 23000000,
-    "capitals": [{ "it": "Taipei", "en": "Taipei" }]
+    "capitals": [
+      {
+        "it": "Taipei",
+        "en": "Taipei"
+      }
+    ]
   },
   {
     "iso3": "XKX",
     "qid": "Q1246",
     "sitelinks": 200,
     "population": 1700000,
-    "capitals": [{ "it": "Pristina", "en": "Pristina" }]
+    "capitals": [
+      {
+        "it": "Pristina",
+        "en": "Pristina"
+      }
+    ]
   },
   {
     "iso3": "ZAF",
@@ -33,9 +53,18 @@
     "sitelinks": 350,
     "population": 60000000,
     "capitals": [
-      { "it": "Pretoria", "en": "Pretoria" },
-      { "it": "Città del Capo", "en": "Cape Town" },
-      { "it": "Bloemfontein", "en": "Bloemfontein" }
+      {
+        "it": "Pretoria",
+        "en": "Pretoria"
+      },
+      {
+        "it": "Città del Capo",
+        "en": "Cape Town"
+      },
+      {
+        "it": "Bloemfontein",
+        "en": "Bloemfontein"
+      }
     ]
   },
   {
@@ -43,27 +72,71 @@
     "qid": "Q836",
     "sitelinks": 280,
     "population": 54000000,
-    "capitals": [{ "it": "Naypyidaw", "en": "Naypyidaw" }]
+    "capitals": [
+      {
+        "it": "Naypyidaw",
+        "en": "Naypyidaw"
+      }
+    ]
   },
   {
     "iso3": "CIV",
     "qid": "Q1008",
     "sitelinks": 260,
     "population": 28000000,
-    "capitals": [{ "it": "Yamoussoukro", "en": "Yamoussoukro" }]
+    "capitals": [
+      {
+        "it": "Yamoussoukro",
+        "en": "Yamoussoukro"
+      }
+    ]
   },
   {
     "iso3": "RUS",
     "qid": "Q159",
     "sitelinks": 450,
     "population": 146000000,
-    "capitals": [{ "it": "Mosca", "en": "Moscow" }]
+    "capitals": [
+      {
+        "it": "Mosca",
+        "en": "Moscow"
+      }
+    ]
   },
   {
     "iso3": "PSE",
     "qid": "Q219060",
     "sitelinks": 240,
     "population": 5000000,
-    "capitals": [{ "it": "Ramallah", "en": "Ramallah" }]
+    "capitals": [
+      {
+        "it": "Ramallah",
+        "en": "Ramallah"
+      }
+    ]
+  },
+  {
+    "iso3": "USA",
+    "qid": "Q30",
+    "sitelinks": 500,
+    "population": 331000000,
+    "capitals": [
+      {
+        "it": "Washington",
+        "en": "Washington, D.C."
+      }
+    ]
+  },
+  {
+    "iso3": "GUM",
+    "qid": "Q16635",
+    "sitelinks": 150,
+    "population": 170000,
+    "capitals": [
+      {
+        "it": "Hagåtña",
+        "en": "Hagåtña"
+      }
+    ]
   }
 ]

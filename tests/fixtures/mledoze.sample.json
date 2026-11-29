@@ -198,5 +198,25 @@
       }
     },
     "area": 6220
+  },
+  {
+    "name": {
+      "common": "United States",
+      "official": "United States of America"
+    },
+    "cca2": "US",
+    "cca3": "USA",
+    "independent": true,
+    "unMember": true,
+    "capital": ["Washington D.C."],
+    "region": "Americas",
+    "subregion": "North America",
+    "translations": {
+      "ita": {
+        "official": "Stati Uniti d'America",
+        "common": "Stati Uniti d'America"
+      }
+    },
+    "area": 9372610
   }
 ]

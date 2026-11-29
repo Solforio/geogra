@@ -3,7 +3,23 @@
     "status": "observer"
   },
   "PSE": {
-    "status": "observer"
+    "status": "observer",
+    "capitals": [
+      {
+        "names": {
+          "it": "Ramallah",
+          "en": "Ramallah"
+        },
+        "primary": true
+      },
+      {
+        "names": {
+          "it": "Gerusalemme Est",
+          "en": "East Jerusalem"
+        },
+        "primary": false
+      }
+    ]
   },
   "TWN": {
     "status": "partially_recognized"
@@ -102,7 +118,30 @@
   "ZAF": {
     "names": {
       "it": "Sudafrica"
-    }
+    },
+    "capitals": [
+      {
+        "names": {
+          "it": "Pretoria",
+          "en": "Pretoria"
+        },
+        "primary": true
+      },
+      {
+        "names": {
+          "it": "Città del Capo",
+          "en": "Cape Town"
+        },
+        "primary": false
+      },
+      {
+        "names": {
+          "it": "Bloemfontein",
+          "en": "Bloemfontein"
+        },
+        "primary": false
+      }
+    ]
   },
   "SSD": {
     "names": {
@@ -112,7 +151,23 @@
   "SWZ": {
     "names": {
       "it": "Eswatini"
-    }
+    },
+    "capitals": [
+      {
+        "names": {
+          "it": "Mbabane",
+          "en": "Mbabane"
+        },
+        "primary": true
+      },
+      {
+        "names": {
+          "it": "Lobamba",
+          "en": "Lobamba"
+        },
+        "primary": false
+      }
+    ]
   },
   "COD": {
     "names": {
@@ -133,6 +188,82 @@
         "names": {
           "it": "Monaco",
           "en": "Monaco"
+        },
+        "primary": true
+      }
+    ]
+  },
+  "BEN": {
+    "capitals": [
+      {
+        "names": {
+          "it": "Porto-Novo",
+          "en": "Porto-Novo"
+        },
+        "primary": true
+      },
+      {
+        "names": {
+          "it": "Cotonou",
+          "en": "Cotonou"
+        },
+        "primary": false
+      }
+    ]
+  },
+  "MYS": {
+    "capitals": [
+      {
+        "names": {
+          "it": "Kuala Lumpur",
+          "en": "Kuala Lumpur"
+        },
+        "primary": true
+      },
+      {
+        "names": {
+          "it": "Putrajaya",
+          "en": "Putrajaya"
+        },
+        "primary": false
+      }
+    ]
+  },
+  "YEM": {
+    "capitals": [
+      {
+        "names": {
+          "it": "Sana'a",
+          "en": "Sanaa"
+        },
+        "primary": true
+      },
+      {
+        "names": {
+          "it": "Aden",
+          "en": "Aden"
+        },
+        "primary": false
+      }
+    ]
+  },
+  "HKG": {
+    "capitals": [
+      {
+        "names": {
+          "it": "Hong Kong",
+          "en": "Hong Kong"
+        },
+        "primary": true
+      }
+    ]
+  },
+  "MAC": {
+    "capitals": [
+      {
+        "names": {
+          "it": "Macao",
+          "en": "Macao"
         },
         "primary": true
       }

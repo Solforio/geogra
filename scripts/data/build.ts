@@ -2,6 +2,7 @@
 // and copies flag SVGs into public/flags/{id}.svg. Never edit world.json by hand: use data/overrides.
 import { copyFileSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import type { Dataset } from '../../src/data/types';
+import { flagKey } from './flag-key';
 import {
   buildCountries,
   datasetHash,
@@ -12,9 +13,22 @@ import {
 
 const readJson = <T>(path: string): T => JSON.parse(readFileSync(path, 'utf8')) as T;
 
+const mledoze = readJson<{ cca3: string; cca2: string }[]>('data/sources/mledoze-countries.json');
+const flagSvgPath = (iso2: string) => `node_modules/flag-icons/flags/4x3/${iso2.toLowerCase()}.svg`;
+const flagKeys: Record<string, string> = {};
+for (const m of mledoze) {
+  const id = m.cca3 === 'UNK' ? 'XKX' : m.cca3; // same remap as build-dataset
+  flagKeys[id] = flagKey(readFileSync(flagSvgPath(m.cca2)));
+}
+
 const countries = buildCountries({
-  mledoze: readJson<unknown[]>('data/sources/mledoze-countries.json'),
-  wikidata: readJson<WikidataRow[]>('data/sources/wikidata-countries.json'),
+  mledoze,
+  wikidata: [
+    ...readJson<WikidataRow[]>('data/sources/wikidata-countries.json'),
+    ...readJson<WikidataRow[]>('data/sources/wikidata-dependencies.json'),
+  ],
+  dependencies: readJson<Record<string, string>>('data/overrides/dependencies.json'),
+  flagKeys,
   overrides: readJson<Overrides>('data/overrides/overrides.json'),
   aliases: readJson<AliasMap>('data/overrides/aliases.json'),
 });

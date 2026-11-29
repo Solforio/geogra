@@ -1,5 +1,13 @@
 import { describe, expect, test } from 'vitest';
-import { datasetVersion, getCountries, getCountry, primaryCapital } from '../../src/data';
+import {
+  datasetVersion,
+  getAllCountries,
+  getCountries,
+  getCountry,
+  getDependencies,
+  isFlagUnique,
+  primaryCapital,
+} from '../../src/data';
 
 describe('data loader', () => {
   test('getCountries returns 197 entries sorted by id', () => {
@@ -7,6 +15,20 @@ describe('data loader', () => {
     expect(all).toHaveLength(197);
     const ids = all.map((c) => c.id);
     expect(ids).toEqual([...ids].sort());
+  });
+  test('getDependencies returns the 45 dependencies, getAllCountries all 242', () => {
+    expect(getDependencies()).toHaveLength(45);
+    expect(getAllCountries()).toHaveLength(242);
+    expect(getCountries().some((c) => c.status === 'dependency')).toBe(false);
+    expect(getCountry('GRL').sovereignId).toBe('DNK');
+  });
+  test('isFlagUnique: dependencies sharing a flag are not unique, their sovereign stays eligible', () => {
+    expect(isFlagUnique(getCountry('GLP'))).toBe(false);
+    expect(isFlagUnique(getCountry('SJM'))).toBe(false);
+    expect(isFlagUnique(getCountry('FRA'))).toBe(true);
+    expect(isFlagUnique(getCountry('NOR'))).toBe(true);
+    expect(isFlagUnique(getCountry('ITA'))).toBe(true);
+    expect(isFlagUnique(getCountry('GRL'))).toBe(true);
   });
   test('getCountry finds by id and throws on unknown ids', () => {
     expect(getCountry('ITA').names.en).toBe('Italy');

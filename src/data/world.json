@@ -1,6 +1,36 @@
 {
- "version": "ab3807c5e7df",
+ "version": "dbcfc3a8f29f",
  "countries": [
+  {
+   "id": "ABW",
+   "iso2": "AW",
+   "status": "dependency",
+   "continent": "north-america",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "names": {
+    "it": "Aruba",
+    "en": "Aruba"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Oranjestad",
+      "en": "Oranjestad"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": []
+   },
+   "population": 106739,
+   "area": 180,
+   "sovereignId": "NLD",
+   "flagKey": "fbdb2b96a072",
+   "difficulty": 1
+  },
   {
    "id": "AFG",
    "iso2": "AF",
@@ -31,6 +61,7 @@
    },
    "population": 41454761,
    "area": 652230,
+   "flagKey": "8d5e6adc7af8",
    "difficulty": 1
   },
   {
@@ -63,6 +94,67 @@
    },
    "population": 36749906,
    "area": 1246700,
+   "flagKey": "432b218c91b3",
+   "difficulty": 3
+  },
+  {
+   "id": "AIA",
+   "iso2": "AI",
+   "status": "dependency",
+   "continent": "north-america",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "names": {
+    "it": "Anguilla",
+    "en": "Anguilla"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "The Valley",
+      "en": "The Valley"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": []
+   },
+   "population": 16293,
+   "area": 91,
+   "sovereignId": "GBR",
+   "flagKey": "7c58ab688092",
+   "difficulty": 3
+  },
+  {
+   "id": "ALA",
+   "iso2": "AX",
+   "status": "dependency",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "names": {
+    "it": "Isole Aland",
+    "en": "Åland Islands"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Mariehamn",
+      "en": "Mariehamn"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": []
+   },
+   "population": 30836,
+   "area": 1580,
+   "sovereignId": "FIN",
+   "flagKey": "3a379c6e88c4",
    "difficulty": 3
   },
   {
@@ -95,6 +187,7 @@
    },
    "population": 2811655,
    "area": 28748,
+   "flagKey": "7fe639fd895f",
    "difficulty": 1
   },
   {
@@ -127,6 +220,7 @@
    },
    "population": 89752,
    "area": 468,
+   "flagKey": "ba6a8ea527aa",
    "difficulty": 2
   },
   {
@@ -159,6 +253,7 @@
    },
    "population": 9890400,
    "area": 83600,
+   "flagKey": "7f36c1509039",
    "difficulty": 3
   },
   {
@@ -191,6 +286,7 @@
    },
    "population": 47327407,
    "area": 2780400,
+   "flagKey": "6928ef355a50",
    "difficulty": 1
   },
   {
@@ -223,6 +319,37 @@
    },
    "population": 2930450,
    "area": 29743,
+   "flagKey": "ef7ae4a042de",
+   "difficulty": 2
+  },
+  {
+   "id": "ASM",
+   "iso2": "AS",
+   "status": "dependency",
+   "continent": "oceania",
+   "region": "Oceania",
+   "subregion": "Polynesia",
+   "names": {
+    "it": "Samoa Americane",
+    "en": "American Samoa"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Pago Pago",
+      "en": "Pago Pago"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": []
+   },
+   "population": 49710,
+   "area": 199,
+   "sovereignId": "USA",
+   "flagKey": "673285bdb177",
    "difficulty": 2
   },
   {
@@ -251,6 +378,7 @@
    },
    "population": 101489,
    "area": 442,
+   "flagKey": "9a00b2983f8b",
    "difficulty": 5
   },
   {
@@ -283,6 +411,7 @@
    },
    "population": 27614411,
    "area": 7692024,
+   "flagKey": "4be85acd7f9b",
    "difficulty": 1
   },
   {
@@ -315,6 +444,7 @@
    },
    "population": 8979894,
    "area": 83871,
+   "flagKey": "67f8101809ea",
    "difficulty": 1
   },
   {
@@ -347,6 +477,7 @@
    },
    "population": 10180770,
    "area": 86600,
+   "flagKey": "c7745a1ea9b3",
    "difficulty": 1
   },
   {
@@ -379,6 +510,7 @@
    },
    "population": 13689450,
    "area": 27834,
+   "flagKey": "b40dd9f623d2",
    "difficulty": 4
   },
   {
@@ -411,6 +543,7 @@
    },
    "population": 11825551,
    "area": 30528,
+   "flagKey": "dbcc0c7d4ccc",
    "difficulty": 1
   },
   {
@@ -450,7 +583,56 @@
    },
    "population": 14111034,
    "area": 112622,
+   "flagKey": "532fc5c2b1b3",
    "difficulty": 4
+  },
+  {
+   "id": "BES",
+   "iso2": "BQ",
+   "status": "dependency",
+   "continent": "north-america",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "names": {
+    "it": "Paesi Bassi caraibici",
+    "en": "Caribbean Netherlands"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Kralendijk",
+      "en": "Kralendijk"
+     },
+     "primary": true
+    },
+    {
+     "names": {
+      "it": "Oranjestad",
+      "en": "Oranjestad"
+     },
+     "primary": false
+    },
+    {
+     "names": {
+      "it": "The Bottom",
+      "en": "The Bottom"
+     },
+     "primary": false
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Bonaire, Sint Eustatius e Saba"
+    ],
+    "en": [
+     "Bonaire, Sint Eustatius and Saba"
+    ]
+   },
+   "population": 29418,
+   "area": 328,
+   "sovereignId": "NLD",
+   "flagKey": "c13951090030",
+   "difficulty": 5
   },
   {
    "id": "BFA",
@@ -478,6 +660,7 @@
    },
    "population": 23025776,
    "area": 272967,
+   "flagKey": "306c3cdf28bf",
    "difficulty": 4
   },
   {
@@ -510,6 +693,7 @@
    },
    "population": 171466990,
    "area": 147570,
+   "flagKey": "dc82a21468c9",
    "difficulty": 2
   },
   {
@@ -542,6 +726,7 @@
    },
    "population": 6423207,
    "area": 110879,
+   "flagKey": "1cb0414d6357",
    "difficulty": 2
   },
   {
@@ -574,6 +759,7 @@
    },
    "population": 1569666,
    "area": 765,
+   "flagKey": "b9719221baeb",
    "difficulty": 4
   },
   {
@@ -606,6 +792,7 @@
    },
    "population": 399440,
    "area": 13943,
+   "flagKey": "06f34affd958",
    "difficulty": 5
   },
   {
@@ -636,7 +823,42 @@
    },
    "population": 3816459,
    "area": 51209,
+   "flagKey": "7affc08691b0",
    "difficulty": 2
+  },
+  {
+   "id": "BLM",
+   "iso2": "BL",
+   "status": "dependency",
+   "continent": "north-america",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "names": {
+    "it": "Antille Francesi",
+    "en": "Saint Barthélemy"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Gustavia",
+      "en": "Gustavia"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Collettività di Saint Barthélemy"
+    ],
+    "en": [
+     "Collectivity of Saint Barthélemy"
+    ]
+   },
+   "population": 10124,
+   "area": 21,
+   "sovereignId": "FRA",
+   "flagKey": "94896f351156",
+   "difficulty": 5
   },
   {
    "id": "BLR",
@@ -668,6 +890,7 @@
    },
    "population": 9056080,
    "area": 207600,
+   "flagKey": "6e2fa5499bbc",
    "difficulty": 2
   },
   {
@@ -696,7 +919,38 @@
    },
    "population": 411106,
    "area": 22966,
+   "flagKey": "f6954dc1ea51",
    "difficulty": 5
+  },
+  {
+   "id": "BMU",
+   "iso2": "BM",
+   "status": "dependency",
+   "continent": "north-america",
+   "region": "Americas",
+   "subregion": "North America",
+   "names": {
+    "it": "Bermuda",
+    "en": "Bermuda"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Hamilton",
+      "en": "Hamilton"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": []
+   },
+   "population": 65636,
+   "area": 54,
+   "sovereignId": "GBR",
+   "flagKey": "2608a05b6ccf",
+   "difficulty": 2
   },
   {
    "id": "BOL",
@@ -735,6 +989,7 @@
    },
    "population": 12244159,
    "area": 1098581,
+   "flagKey": "1e9314dcb979",
    "difficulty": 3
   },
   {
@@ -767,6 +1022,7 @@
    },
    "population": 214211951,
    "area": 8515767,
+   "flagKey": "2dc14bebac01",
    "difficulty": 1
   },
   {
@@ -795,6 +1051,7 @@
    },
    "population": 303431,
    "area": 430,
+   "flagKey": "18edea92b6f9",
    "difficulty": 5
   },
   {
@@ -829,6 +1086,7 @@
    },
    "population": 458949,
    "area": 5765,
+   "flagKey": "eb55d7a880a1",
    "difficulty": 4
   },
   {
@@ -861,6 +1119,7 @@
    },
    "population": 787424,
    "area": 38394,
+   "flagKey": "ef9e51ad73a3",
    "difficulty": 4
   },
   {
@@ -893,6 +1152,7 @@
    },
    "population": 2480244,
    "area": 582000,
+   "flagKey": "043e430965e6",
    "difficulty": 3
   },
   {
@@ -921,6 +1181,7 @@
    },
    "population": 5152421,
    "area": 622984,
+   "flagKey": "0dfb5f174353",
    "difficulty": 4
   },
   {
@@ -949,7 +1210,42 @@
    },
    "population": 36991981,
    "area": 9984670,
+   "flagKey": "b6e3309c437f",
    "difficulty": 1
+  },
+  {
+   "id": "CCK",
+   "iso2": "CC",
+   "status": "dependency",
+   "continent": "oceania",
+   "region": "Oceania",
+   "subregion": "Australia and New Zealand",
+   "names": {
+    "it": "Isole Cocos e Keeling",
+    "en": "Cocos (Keeling) Islands"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "West Island",
+      "en": "West Island"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Territorio della (Keeling) Isole Cocos"
+    ],
+    "en": [
+     "Territory of the Cocos (Keeling) Islands"
+    ]
+   },
+   "population": 602,
+   "area": 14,
+   "sovereignId": "AUS",
+   "flagKey": "a6197a1540d5",
+   "difficulty": 5
   },
   {
    "id": "CHE",
@@ -981,6 +1277,7 @@
    },
    "population": 9104063,
    "area": 41284,
+   "flagKey": "5215a6b3b32d",
    "difficulty": 1
   },
   {
@@ -1013,6 +1310,7 @@
    },
    "population": 19458000,
    "area": 756102,
+   "flagKey": "189b9a3cb4f4",
    "difficulty": 1
   },
   {
@@ -1045,6 +1343,7 @@
    },
    "population": 1404890000,
    "area": 9706961,
+   "flagKey": "7b9ea4ddfb33",
    "difficulty": 1
   },
   {
@@ -1079,6 +1378,7 @@
    },
    "population": 31165654,
    "area": 322463,
+   "flagKey": "1dca5e90db2d",
    "difficulty": 3
   },
   {
@@ -1111,6 +1411,7 @@
    },
    "population": 28372687,
    "area": 475442,
+   "flagKey": "0aa3e1279f96",
    "difficulty": 3
   },
   {
@@ -1146,6 +1447,7 @@
    },
    "population": 105789731,
    "area": 2344858,
+   "flagKey": "6448c973af3d",
    "difficulty": 2
   },
   {
@@ -1179,7 +1481,38 @@
    },
    "population": 6142180,
    "area": 342000,
+   "flagKey": "ea34c5bae75b",
    "difficulty": 4
+  },
+  {
+   "id": "COK",
+   "iso2": "CK",
+   "status": "dependency",
+   "continent": "oceania",
+   "region": "Oceania",
+   "subregion": "Polynesia",
+   "names": {
+    "it": "Isole Cook",
+    "en": "Cook Islands"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Avarua",
+      "en": "Avarua"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": []
+   },
+   "population": 14222,
+   "area": 236,
+   "sovereignId": "NZL",
+   "flagKey": "fc42238ea0b3",
+   "difficulty": 2
   },
   {
    "id": "COL",
@@ -1211,6 +1544,7 @@
    },
    "population": 52321152,
    "area": 1141748,
+   "flagKey": "79bd09603962",
    "difficulty": 1
   },
   {
@@ -1243,6 +1577,7 @@
    },
    "population": 902348,
    "area": 1862,
+   "flagKey": "8cdcd08694e8",
    "difficulty": 5
   },
   {
@@ -1275,6 +1610,7 @@
    },
    "population": 555988,
    "area": 4033,
+   "flagKey": "fc38337c9c2a",
    "difficulty": 4
   },
   {
@@ -1307,6 +1643,7 @@
    },
    "population": 5265575,
    "area": 51100,
+   "flagKey": "3dba386b6857",
    "difficulty": 4
   },
   {
@@ -1339,6 +1676,105 @@
    },
    "population": 10985974,
    "area": 109884,
+   "flagKey": "a76029127dec",
+   "difficulty": 3
+  },
+  {
+   "id": "CUW",
+   "iso2": "CW",
+   "status": "dependency",
+   "continent": "north-america",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "names": {
+    "it": "Curaçao",
+    "en": "Curaçao"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Willemstad",
+      "en": "Willemstad"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Paese di Curaçao"
+    ],
+    "en": [
+     "Country of Curaçao"
+    ]
+   },
+   "population": 152849,
+   "area": 444,
+   "sovereignId": "NLD",
+   "flagKey": "075e857459e7",
+   "difficulty": 3
+  },
+  {
+   "id": "CXR",
+   "iso2": "CX",
+   "status": "dependency",
+   "continent": "oceania",
+   "region": "Oceania",
+   "subregion": "Australia and New Zealand",
+   "names": {
+    "it": "Isola di Natale",
+    "en": "Christmas Island"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Flying Fish Cove",
+      "en": "Flying Fish Cove"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Territorio di Christmas Island"
+    ],
+    "en": [
+     "Territory of Christmas Island"
+    ]
+   },
+   "population": 1692,
+   "area": 135,
+   "sovereignId": "AUS",
+   "flagKey": "f67cb6f46246",
+   "difficulty": 4
+  },
+  {
+   "id": "CYM",
+   "iso2": "KY",
+   "status": "dependency",
+   "continent": "north-america",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "names": {
+    "it": "Isole Cayman",
+    "en": "Cayman Islands"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "George Town",
+      "en": "George Town"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": []
+   },
+   "population": 88833,
+   "area": 264,
+   "sovereignId": "GBR",
+   "flagKey": "eb27a5098f62",
    "difficulty": 3
   },
   {
@@ -1371,6 +1807,7 @@
    },
    "population": 1344976,
    "area": 9251,
+   "flagKey": "4d518caa8420",
    "difficulty": 3
   },
   {
@@ -1403,6 +1840,7 @@
    },
    "population": 10909500,
    "area": 78865,
+   "flagKey": "420d9213950e",
    "difficulty": 2
   },
   {
@@ -1435,6 +1873,7 @@
    },
    "population": 83467117,
    "area": 357114,
+   "flagKey": "4009b8c35200",
    "difficulty": 1
   },
   {
@@ -1467,6 +1906,7 @@
    },
    "population": 1152944,
    "area": 23200,
+   "flagKey": "47305cd32531",
    "difficulty": 4
   },
   {
@@ -1499,6 +1939,7 @@
    },
    "population": 74656,
    "area": 751,
+   "flagKey": "6c4394817e44",
    "difficulty": 5
   },
   {
@@ -1531,6 +1972,7 @@
    },
    "population": 5822863,
    "area": 43094,
+   "flagKey": "0174479a8708",
    "difficulty": 1
   },
   {
@@ -1559,6 +2001,7 @@
    },
    "population": 10760028,
    "area": 48671,
+   "flagKey": "233429ed4859",
    "difficulty": 5
   },
   {
@@ -1591,6 +2034,7 @@
    },
    "population": 46164219,
    "area": 2381741,
+   "flagKey": "51cacfe917cf",
    "difficulty": 1
   },
   {
@@ -1623,6 +2067,7 @@
    },
    "population": 16938986,
    "area": 276841,
+   "flagKey": "df2ed5e87954",
    "difficulty": 3
   },
   {
@@ -1655,6 +2100,7 @@
    },
    "population": 114535772,
    "area": 1002450,
+   "flagKey": "1c85dcf27bd2",
    "difficulty": 1
   },
   {
@@ -1687,6 +2133,7 @@
    },
    "population": 3497000,
    "area": 117600,
+   "flagKey": "4d7d094b8a25",
    "difficulty": 4
   },
   {
@@ -1719,6 +2166,7 @@
    },
    "population": 48592909,
    "area": 505992,
+   "flagKey": "c1ad1c4c75ef",
    "difficulty": 1
   },
   {
@@ -1751,6 +2199,7 @@
    },
    "population": 1369995,
    "area": 45227,
+   "flagKey": "6e83942be902",
    "difficulty": 2
   },
   {
@@ -1783,6 +2232,7 @@
    },
    "population": 128691692,
    "area": 1104300,
+   "flagKey": "b0377145ba2f",
    "difficulty": 2
   },
   {
@@ -1815,6 +2265,7 @@
    },
    "population": 5652881,
    "area": 338424,
+   "flagKey": "37e30df2f43c",
    "difficulty": 1
   },
   {
@@ -1847,7 +2298,40 @@
    },
    "population": 926276,
    "area": 18272,
+   "flagKey": "0f49ab31c706",
    "difficulty": 5
+  },
+  {
+   "id": "FLK",
+   "iso2": "FK",
+   "status": "dependency",
+   "continent": "south-america",
+   "region": "Americas",
+   "subregion": "South America",
+   "names": {
+    "it": "Isole Falkland o Isole Malvine",
+    "en": "Falkland Islands"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Stanley",
+      "en": "Stanley"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Isole Falkland"
+    ],
+    "en": []
+   },
+   "population": 3662,
+   "area": 12173,
+   "sovereignId": "GBR",
+   "flagKey": "e231150b3e4d",
+   "difficulty": 1
   },
   {
    "id": "FRA",
@@ -1879,6 +2363,39 @@
    },
    "population": 68605616,
    "area": 551695,
+   "flagKey": "94896f351156",
+   "difficulty": 1
+  },
+  {
+   "id": "FRO",
+   "iso2": "FO",
+   "status": "dependency",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "names": {
+    "it": "Isole Far Oer",
+    "en": "Faroe Islands"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Tórshavn",
+      "en": "Tórshavn"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Isole Faroe"
+    ],
+    "en": []
+   },
+   "population": 54149,
+   "area": 1393,
+   "sovereignId": "DNK",
+   "flagKey": "1688ae034812",
    "difficulty": 1
   },
   {
@@ -1911,6 +2428,7 @@
    },
    "population": 75817,
    "area": 702,
+   "flagKey": "e1b68116231d",
    "difficulty": 5
   },
   {
@@ -1943,6 +2461,7 @@
    },
    "population": 2025137,
    "area": 267668,
+   "flagKey": "f1bfb86c5340",
    "difficulty": 4
   },
   {
@@ -1981,6 +2500,7 @@
    },
    "population": 67326569,
    "area": 242900,
+   "flagKey": "7c94282a3033",
    "difficulty": 1
   },
   {
@@ -2009,7 +2529,42 @@
    },
    "population": 3929581,
    "area": 69700,
+   "flagKey": "ec2c2f1c1e77",
    "difficulty": 2
+  },
+  {
+   "id": "GGY",
+   "iso2": "GG",
+   "status": "dependency",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "names": {
+    "it": "Guernsey",
+    "en": "Guernsey"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Saint Peter Port",
+      "en": "Saint Peter Port"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Baliato di Guernsey"
+    ],
+    "en": [
+     "Bailiwick of Guernsey"
+    ]
+   },
+   "population": 67787,
+   "area": 78,
+   "sovereignId": "GBR",
+   "flagKey": "dcdfcb77f904",
+   "difficulty": 5
   },
   {
    "id": "GHA",
@@ -2041,7 +2596,38 @@
    },
    "population": 32833031,
    "area": 238533,
+   "flagKey": "41782cadb99d",
    "difficulty": 3
+  },
+  {
+   "id": "GIB",
+   "iso2": "GI",
+   "status": "dependency",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "names": {
+    "it": "Gibilterra",
+    "en": "Gibraltar"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Gibilterra",
+      "en": "Gibraltar"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": []
+   },
+   "population": 34003,
+   "area": 6,
+   "sovereignId": "GBR",
+   "flagKey": "dd2ef9edac89",
+   "difficulty": 1
   },
   {
    "id": "GIN",
@@ -2073,7 +2659,40 @@
    },
    "population": 17521167,
    "area": 245857,
+   "flagKey": "861b9596a4bf",
    "difficulty": 4
+  },
+  {
+   "id": "GLP",
+   "iso2": "GP",
+   "status": "dependency",
+   "continent": "north-america",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "names": {
+    "it": "Guadeloupa",
+    "en": "Guadeloupe"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Basse-Terre",
+      "en": "Basse-Terre"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Guadeloupe"
+    ],
+    "en": []
+   },
+   "population": 384160,
+   "area": 1628,
+   "sovereignId": "FRA",
+   "flagKey": "94896f351156",
+   "difficulty": 2
   },
   {
    "id": "GMB",
@@ -2105,6 +2724,7 @@
    },
    "population": 2639916,
    "area": 10689,
+   "flagKey": "1390499d1cb8",
    "difficulty": 4
   },
   {
@@ -2137,6 +2757,7 @@
    },
    "population": 1861283,
    "area": 36125,
+   "flagKey": "915a4c71a251",
    "difficulty": 4
   },
   {
@@ -2169,6 +2790,7 @@
    },
    "population": 1847549,
    "area": 28051,
+   "flagKey": "c860a664c363",
    "difficulty": 5
   },
   {
@@ -2201,6 +2823,7 @@
    },
    "population": 10482487,
    "area": 131990,
+   "flagKey": "5dff14e88001",
    "difficulty": 1
   },
   {
@@ -2229,7 +2852,38 @@
    },
    "population": 114299,
    "area": 344,
+   "flagKey": "5dbf8a08241b",
    "difficulty": 5
+  },
+  {
+   "id": "GRL",
+   "iso2": "GL",
+   "status": "dependency",
+   "continent": "north-america",
+   "region": "Americas",
+   "subregion": "North America",
+   "names": {
+    "it": "Groenlandia",
+    "en": "Greenland"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Nuuk",
+      "en": "Nuuk"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": []
+   },
+   "population": 56609,
+   "area": 2166086,
+   "sovereignId": "DNK",
+   "flagKey": "3d728c500796",
+   "difficulty": 1
   },
   {
    "id": "GTM",
@@ -2261,7 +2915,72 @@
    },
    "population": 17263239,
    "area": 108889,
+   "flagKey": "5d33ad048306",
    "difficulty": 5
+  },
+  {
+   "id": "GUF",
+   "iso2": "GF",
+   "status": "dependency",
+   "continent": "south-america",
+   "region": "Americas",
+   "subregion": "South America",
+   "names": {
+    "it": "Guyana francese",
+    "en": "French Guiana"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Caienna",
+      "en": "Cayenne"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Guiana"
+    ],
+    "en": [
+     "Guiana"
+    ]
+   },
+   "population": 293996,
+   "area": 83534,
+   "sovereignId": "FRA",
+   "flagKey": "94896f351156",
+   "difficulty": 1
+  },
+  {
+   "id": "GUM",
+   "iso2": "GU",
+   "status": "dependency",
+   "continent": "oceania",
+   "region": "Oceania",
+   "subregion": "Micronesia",
+   "names": {
+    "it": "Guam",
+    "en": "Guam"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Hagåtña",
+      "en": "Hagåtña"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": []
+   },
+   "population": 153836,
+   "area": 549,
+   "sovereignId": "USA",
+   "flagKey": "2ff327ddacab",
+   "difficulty": 2
   },
   {
    "id": "GUY",
@@ -2293,7 +3012,42 @@
    },
    "population": 878674,
    "area": 214969,
+   "flagKey": "b4c2b0f1d5bb",
    "difficulty": 5
+  },
+  {
+   "id": "HKG",
+   "iso2": "HK",
+   "status": "dependency",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "Eastern Asia",
+   "names": {
+    "it": "Hong Kong",
+    "en": "Hong Kong"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Hong Kong",
+      "en": "Hong Kong"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Hong Kong Regione amministrativa speciale della Repubblica Popolare Cinese"
+    ],
+    "en": [
+     "Hong Kong Special Administrative Region of the People's Republic of China"
+    ]
+   },
+   "population": 7413070,
+   "area": 1104,
+   "sovereignId": "CHN",
+   "flagKey": "459819cd9f85",
+   "difficulty": 1
   },
   {
    "id": "HND",
@@ -2325,6 +3079,7 @@
    },
    "population": 8303771,
    "area": 112492,
+   "flagKey": "4d23e3e35d23",
    "difficulty": 4
   },
   {
@@ -2357,6 +3112,7 @@
    },
    "population": 3871833,
    "area": 56594,
+   "flagKey": "3e2fc5608ab9",
    "difficulty": 2
   },
   {
@@ -2389,6 +3145,7 @@
    },
    "population": 10981229,
    "area": 27750,
+   "flagKey": "e82d53d4a342",
    "difficulty": 4
   },
   {
@@ -2417,6 +3174,7 @@
    },
    "population": 9603634,
    "area": 93028,
+   "flagKey": "b65be07e0ed4",
    "difficulty": 2
   },
   {
@@ -2449,7 +3207,38 @@
    },
    "population": 275439000,
    "area": 1904569,
+   "flagKey": "8e32d3d600fc",
    "difficulty": 1
+  },
+  {
+   "id": "IMN",
+   "iso2": "IM",
+   "status": "dependency",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "names": {
+    "it": "Isola di Man",
+    "en": "Isle of Man"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Douglas",
+      "en": "Douglas"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": []
+   },
+   "population": 84523,
+   "area": 572,
+   "sovereignId": "GBR",
+   "flagKey": "fc5526b580bb",
+   "difficulty": 3
   },
   {
    "id": "IND",
@@ -2481,6 +3270,7 @@
    },
    "population": 1326093247,
    "area": 3287590,
+   "flagKey": "41fde26069ff",
    "difficulty": 1
   },
   {
@@ -2513,6 +3303,7 @@
    },
    "population": 5149139,
    "area": 70273,
+   "flagKey": "9c7c685e3da3",
    "difficulty": 2
   },
   {
@@ -2545,6 +3336,7 @@
    },
    "population": 92417700,
    "area": 1648195,
+   "flagKey": "79605a87cda2",
    "difficulty": 1
   },
   {
@@ -2577,6 +3369,7 @@
    },
    "population": 38274618,
    "area": 438317,
+   "flagKey": "6e629838660c",
    "difficulty": 2
   },
   {
@@ -2605,6 +3398,7 @@
    },
    "population": 364260,
    "area": 103000,
+   "flagKey": "1218642f50a4",
    "difficulty": 2
   },
   {
@@ -2637,6 +3431,7 @@
    },
    "population": 9840000,
    "area": 20770,
+   "flagKey": "60162228846c",
    "difficulty": 1
   },
   {
@@ -2669,6 +3464,7 @@
    },
    "population": 58850717,
    "area": 301336,
+   "flagKey": "575d797dba99",
    "difficulty": 1
   },
   {
@@ -2697,6 +3493,41 @@
    },
    "population": 2697983,
    "area": 10991,
+   "flagKey": "7185c25fabcc",
+   "difficulty": 5
+  },
+  {
+   "id": "JEY",
+   "iso2": "JE",
+   "status": "dependency",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "names": {
+    "it": "Isola di Jersey",
+    "en": "Jersey"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Saint Helier",
+      "en": "Saint Helier"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Baliato di Jersey"
+    ],
+    "en": [
+     "Bailiwick of Jersey"
+    ]
+   },
+   "population": 103267,
+   "area": 116,
+   "sovereignId": "GBR",
+   "flagKey": "7ad8b891c0c8",
    "difficulty": 5
   },
   {
@@ -2729,6 +3560,7 @@
    },
    "population": 10428241,
    "area": 89342,
+   "flagKey": "425a2c9d8c52",
    "difficulty": 3
   },
   {
@@ -2757,6 +3589,7 @@
    },
    "population": 123802000,
    "area": 377930,
+   "flagKey": "c5c1c5baf7cb",
    "difficulty": 1
   },
   {
@@ -2789,6 +3622,7 @@
    },
    "population": 20139914,
    "area": 2724900,
+   "flagKey": "d3efe0bf1d83",
    "difficulty": 2
   },
   {
@@ -2821,6 +3655,7 @@
    },
    "population": 48468138,
    "area": 580367,
+   "flagKey": "3d642df111e9",
    "difficulty": 2
   },
   {
@@ -2851,6 +3686,7 @@
    },
    "population": 7281800,
    "area": 199951,
+   "flagKey": "b77a57d77f9a",
    "difficulty": 3
   },
   {
@@ -2883,6 +3719,7 @@
    },
    "population": 17423880,
    "area": 181035,
+   "flagKey": "6f21d9cecc83",
    "difficulty": 3
   },
   {
@@ -2915,6 +3752,7 @@
    },
    "population": 134518,
    "area": 811,
+   "flagKey": "9a067cb796df",
    "difficulty": 5
   },
   {
@@ -2947,6 +3785,7 @@
    },
    "population": 46922,
    "area": 261,
+   "flagKey": "218fa3b70756",
    "difficulty": 5
   },
   {
@@ -2979,6 +3818,7 @@
    },
    "population": 51466201,
    "area": 100210,
+   "flagKey": "a7dafdef735d",
    "difficulty": 2
   },
   {
@@ -3011,6 +3851,7 @@
    },
    "population": 4464000,
    "area": 17818,
+   "flagKey": "b4f6f44bcb28",
    "difficulty": 4
   },
   {
@@ -3043,6 +3884,7 @@
    },
    "population": 6858160,
    "area": 236800,
+   "flagKey": "4c5cbd68c0c8",
    "difficulty": 3
   },
   {
@@ -3075,6 +3917,7 @@
    },
    "population": 6100075,
    "area": 10452,
+   "flagKey": "24cbb2879839",
    "difficulty": 3
   },
   {
@@ -3107,6 +3950,7 @@
    },
    "population": 5214030,
    "area": 111369,
+   "flagKey": "6ebffac2a88b",
    "difficulty": 4
   },
   {
@@ -3139,6 +3983,7 @@
    },
    "population": 7381023,
    "area": 1759540,
+   "flagKey": "fe8fd605d0bc",
    "difficulty": 2
   },
   {
@@ -3167,6 +4012,7 @@
    },
    "population": 167591,
    "area": 616,
+   "flagKey": "dd43069581a1",
    "difficulty": 5
   },
   {
@@ -3199,6 +4045,7 @@
    },
    "population": 37922,
    "area": 160,
+   "flagKey": "bae4a496310b",
    "difficulty": 3
   },
   {
@@ -3238,6 +4085,7 @@
    },
    "population": 21444000,
    "area": 65610,
+   "flagKey": "6edef692776e",
    "difficulty": 4
   },
   {
@@ -3270,6 +4118,7 @@
    },
    "population": 2007201,
    "area": 30355,
+   "flagKey": "8e834eff25bf",
    "difficulty": 5
   },
   {
@@ -3302,6 +4151,7 @@
    },
    "population": 2860002,
    "area": 65300,
+   "flagKey": "19c8be6cb20e",
    "difficulty": 2
   },
   {
@@ -3334,6 +4184,7 @@
    },
    "population": 690959,
    "area": 2586,
+   "flagKey": "f98ddcc01544",
    "difficulty": 2
   },
   {
@@ -3366,7 +4217,72 @@
    },
    "population": 1845096,
    "area": 64559,
+   "flagKey": "997529ddf62b",
    "difficulty": 2
+  },
+  {
+   "id": "MAC",
+   "iso2": "MO",
+   "status": "dependency",
+   "continent": "asia",
+   "region": "Asia",
+   "subregion": "Eastern Asia",
+   "names": {
+    "it": "Macao",
+    "en": "Macau"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Macao",
+      "en": "Macao"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Macao Regione amministrativa speciale della Repubblica Popolare Cinese"
+    ],
+    "en": [
+     "Macao Special Administrative Region of the People's Republic of China"
+    ]
+   },
+   "population": 682100,
+   "area": 30,
+   "sovereignId": "CHN",
+   "flagKey": "c6d9904ecdec",
+   "difficulty": 1
+  },
+  {
+   "id": "MAF",
+   "iso2": "MF",
+   "status": "dependency",
+   "continent": "north-america",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "names": {
+    "it": "Saint Martin",
+    "en": "Saint Martin"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Marigot",
+      "en": "Marigot"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": []
+   },
+   "population": 32358,
+   "area": 53,
+   "sovereignId": "FRA",
+   "flagKey": "94896f351156",
+   "difficulty": 5
   },
   {
    "id": "MAR",
@@ -3398,6 +4314,7 @@
    },
    "population": 36828330,
    "area": 446550,
+   "flagKey": "7ccba87ca203",
    "difficulty": 2
   },
   {
@@ -3430,6 +4347,7 @@
    },
    "population": 38857,
    "area": 2.02,
+   "flagKey": "93266a954435",
    "difficulty": 3
   },
   {
@@ -3462,6 +4380,7 @@
    },
    "population": 2409207,
    "area": 33846,
+   "flagKey": "1e604f12bf9b",
    "difficulty": 3
   },
   {
@@ -3494,6 +4413,7 @@
    },
    "population": 31964956,
    "area": 587041,
+   "flagKey": "ac3fcc6a70c8",
    "difficulty": 3
   },
   {
@@ -3526,6 +4446,7 @@
    },
    "population": 436330,
    "area": 300,
+   "flagKey": "e3b966875bf3",
    "difficulty": 4
   },
   {
@@ -3558,6 +4479,7 @@
    },
    "population": 132274416,
    "area": 1964375,
+   "flagKey": "3c7218f88c6e",
    "difficulty": 1
   },
   {
@@ -3590,6 +4512,7 @@
    },
    "population": 53127,
    "area": 181,
+   "flagKey": "d4dfcab6953f",
    "difficulty": 5
   },
   {
@@ -3624,6 +4547,7 @@
    },
    "population": 1836713,
    "area": 25713,
+   "flagKey": "e8a247492600",
    "difficulty": 3
   },
   {
@@ -3656,6 +4580,7 @@
    },
    "population": 22395489,
    "area": 1240192,
+   "flagKey": "01fc753a7d3e",
    "difficulty": 3
   },
   {
@@ -3688,6 +4613,7 @@
    },
    "population": 553214,
    "area": 316,
+   "flagKey": "66f8d17044ae",
    "difficulty": 3
   },
   {
@@ -3722,6 +4648,7 @@
    },
    "population": 53370609,
    "area": 676578,
+   "flagKey": "ca16a21c8f42",
    "difficulty": 3
   },
   {
@@ -3750,6 +4677,7 @@
    },
    "population": 617213,
    "area": 13812,
+   "flagKey": "b91ff5b7eded",
    "difficulty": 3
   },
   {
@@ -3778,6 +4706,41 @@
    },
    "population": 3409939,
    "area": 1564110,
+   "flagKey": "742910f73c0f",
+   "difficulty": 3
+  },
+  {
+   "id": "MNP",
+   "iso2": "MP",
+   "status": "dependency",
+   "continent": "oceania",
+   "region": "Oceania",
+   "subregion": "Micronesia",
+   "names": {
+    "it": "Isole Marianne Settentrionali",
+    "en": "Northern Mariana Islands"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Saipan",
+      "en": "Saipan"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Commonwealth delle Isole Marianne Settentrionali"
+    ],
+    "en": [
+     "Commonwealth of the Northern Mariana Islands"
+    ]
+   },
+   "population": 47329,
+   "area": 464,
+   "sovereignId": "USA",
+   "flagKey": "a5ef4cc19db6",
    "difficulty": 3
   },
   {
@@ -3810,6 +4773,7 @@
    },
    "population": 29668834,
    "area": 801590,
+   "flagKey": "fc24db9cb24c",
    "difficulty": 4
   },
   {
@@ -3842,7 +4806,77 @@
    },
    "population": 4736139,
    "area": 1030700,
+   "flagKey": "3fe11e4ace90",
    "difficulty": 4
+  },
+  {
+   "id": "MSR",
+   "iso2": "MS",
+   "status": "dependency",
+   "continent": "north-america",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "names": {
+    "it": "Montserrat",
+    "en": "Montserrat"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Plymouth",
+      "en": "Plymouth"
+     },
+     "primary": true
+    },
+    {
+     "names": {
+      "it": "Brades",
+      "en": "Brades"
+     },
+     "primary": false
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": []
+   },
+   "population": 5440,
+   "area": 102,
+   "sovereignId": "GBR",
+   "flagKey": "9d0d53a9f096",
+   "difficulty": 4
+  },
+  {
+   "id": "MTQ",
+   "iso2": "MQ",
+   "status": "dependency",
+   "continent": "north-america",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "names": {
+    "it": "Martinica",
+    "en": "Martinique"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Fort-de-France",
+      "en": "Fort-de-France"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Martinique"
+    ],
+    "en": []
+   },
+   "population": 360630,
+   "area": 1128,
+   "sovereignId": "FRA",
+   "flagKey": "eb87dfd635f8",
+   "difficulty": 2
   },
   {
    "id": "MUS",
@@ -3874,6 +4908,7 @@
    },
    "population": 1264613,
    "area": 2040,
+   "flagKey": "17d3ea9ff668",
    "difficulty": 5
   },
   {
@@ -3906,6 +4941,7 @@
    },
    "population": 17563749,
    "area": 118484,
+   "flagKey": "19f584cdcc73",
    "difficulty": 4
   },
   {
@@ -3943,7 +4979,42 @@
    },
    "population": 34231700,
    "area": 330803,
+   "flagKey": "a5e7ff73ebeb",
    "difficulty": 2
+  },
+  {
+   "id": "MYT",
+   "iso2": "YT",
+   "status": "dependency",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "names": {
+    "it": "Mayotte",
+    "en": "Mayotte"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Mamoudzou",
+      "en": "Mamoudzou"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Dipartimento di Mayotte"
+    ],
+    "en": [
+     "Department of Mayotte"
+    ]
+   },
+   "population": 320901,
+   "area": 374,
+   "sovereignId": "FRA",
+   "flagKey": "94896f351156",
+   "difficulty": 3
   },
   {
    "id": "NAM",
@@ -3975,7 +5046,38 @@
    },
    "population": 2533794,
    "area": 825615,
+   "flagKey": "6678d798d228",
    "difficulty": 3
+  },
+  {
+   "id": "NCL",
+   "iso2": "NC",
+   "status": "dependency",
+   "continent": "oceania",
+   "region": "Oceania",
+   "subregion": "Melanesia",
+   "names": {
+    "it": "Nuova Caledonia",
+    "en": "New Caledonia"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Numea",
+      "en": "Nouméa"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": []
+   },
+   "population": 278500,
+   "area": 18575,
+   "sovereignId": "FRA",
+   "flagKey": "29cbdc5e6444",
+   "difficulty": 2
   },
   {
    "id": "NER",
@@ -4007,6 +5109,41 @@
    },
    "population": 21477348,
    "area": 1267000,
+   "flagKey": "03a5d1adef4f",
+   "difficulty": 4
+  },
+  {
+   "id": "NFK",
+   "iso2": "NF",
+   "status": "dependency",
+   "continent": "oceania",
+   "region": "Oceania",
+   "subregion": "Australia and New Zealand",
+   "names": {
+    "it": "Isola Norfolk",
+    "en": "Norfolk Island"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Kingston",
+      "en": "Kingston"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Territorio di Norfolk Island"
+    ],
+    "en": [
+     "Territory of Norfolk Island"
+    ]
+   },
+   "population": 2188,
+   "area": 36,
+   "sovereignId": "AUS",
+   "flagKey": "d1f799391534",
    "difficulty": 4
   },
   {
@@ -4039,6 +5176,7 @@
    },
    "population": 211400708,
    "area": 923768,
+   "flagKey": "a273b6d6a3ce",
    "difficulty": 2
   },
   {
@@ -4071,7 +5209,38 @@
    },
    "population": 5142098,
    "area": 130373,
+   "flagKey": "bb3073b830e0",
    "difficulty": 5
+  },
+  {
+   "id": "NIU",
+   "iso2": "NU",
+   "status": "dependency",
+   "continent": "oceania",
+   "region": "Oceania",
+   "subregion": "Polynesia",
+   "names": {
+    "it": "Niue",
+    "en": "Niue"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Alofi",
+      "en": "Alofi"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": []
+   },
+   "population": 1821,
+   "area": 260,
+   "sovereignId": "NZL",
+   "flagKey": "c5b37a24885c",
+   "difficulty": 2
   },
   {
    "id": "NLD",
@@ -4104,6 +5273,7 @@
    },
    "population": 17942942,
    "area": 41850,
+   "flagKey": "c13951090030",
    "difficulty": 1
   },
   {
@@ -4136,6 +5306,7 @@
    },
    "population": 5627400,
    "area": 323802,
+   "flagKey": "03574af0bdd1",
    "difficulty": 1
   },
   {
@@ -4168,6 +5339,7 @@
    },
    "population": 29164578,
    "area": 147181,
+   "flagKey": "aa058a51d379",
    "difficulty": 3
   },
   {
@@ -4200,6 +5372,7 @@
    },
    "population": 13650,
    "area": 21,
+   "flagKey": "9225bd2046ff",
    "difficulty": 5
   },
   {
@@ -4228,6 +5401,7 @@
    },
    "population": 5307800,
    "area": 270467,
+   "flagKey": "7f0671b2db18",
    "difficulty": 2
   },
   {
@@ -4260,6 +5434,7 @@
    },
    "population": 4829480,
    "area": 309500,
+   "flagKey": "53b931ed3d26",
    "difficulty": 4
   },
   {
@@ -4292,6 +5467,7 @@
    },
    "population": 223773700,
    "area": 881912,
+   "flagKey": "89561da7325b",
    "difficulty": 2
   },
   {
@@ -4324,6 +5500,41 @@
    },
    "population": 4570133,
    "area": 75417,
+   "flagKey": "67168b85a8cd",
+   "difficulty": 4
+  },
+  {
+   "id": "PCN",
+   "iso2": "PN",
+   "status": "dependency",
+   "continent": "oceania",
+   "region": "Oceania",
+   "subregion": "Polynesia",
+   "names": {
+    "it": "Isole Pitcairn",
+    "en": "Pitcairn Islands"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Adamstown",
+      "en": "Adamstown"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Pitcairn gruppo di isole"
+    ],
+    "en": [
+     "Pitcairn Group of Islands"
+    ]
+   },
+   "population": 50,
+   "area": 47,
+   "sovereignId": "GBR",
+   "flagKey": "b06f8840a5d3",
    "difficulty": 4
   },
   {
@@ -4356,6 +5567,7 @@
    },
    "population": 34157732,
    "area": 1285216,
+   "flagKey": "042a5efcb857",
    "difficulty": 2
   },
   {
@@ -4388,6 +5600,7 @@
    },
    "population": 112729484,
    "area": 342353,
+   "flagKey": "fa04a0cf9fb1",
    "difficulty": 2
   },
   {
@@ -4420,6 +5633,7 @@
    },
    "population": 21729,
    "area": 459,
+   "flagKey": "df944e03d160",
    "difficulty": 5
   },
   {
@@ -4452,6 +5666,7 @@
    },
    "population": 8935000,
    "area": 462840,
+   "flagKey": "aa51071785ef",
    "difficulty": 5
   },
   {
@@ -4484,6 +5699,41 @@
    },
    "population": 37563071,
    "area": 312679,
+   "flagKey": "48834c8ccc4f",
+   "difficulty": 1
+  },
+  {
+   "id": "PRI",
+   "iso2": "PR",
+   "status": "dependency",
+   "continent": "north-america",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "names": {
+    "it": "Porto Rico",
+    "en": "Puerto Rico"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "San Juan",
+      "en": "San Juan"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Commonwealth di Porto Rico"
+    ],
+    "en": [
+     "Commonwealth of Puerto Rico"
+    ]
+   },
+   "population": 3285874,
+   "area": 8870,
+   "sovereignId": "USA",
+   "flagKey": "c65469a35742",
    "difficulty": 1
   },
   {
@@ -4516,6 +5766,7 @@
    },
    "population": 26418204,
    "area": 120538,
+   "flagKey": "476cde0ac0ee",
    "difficulty": 3
   },
   {
@@ -4548,6 +5799,7 @@
    },
    "population": 10347892,
    "area": 92090,
+   "flagKey": "9e8c51474135",
    "difficulty": 1
   },
   {
@@ -4580,6 +5832,7 @@
    },
    "population": 6811297,
    "area": 406752,
+   "flagKey": "33fc57f6ea45",
    "difficulty": 3
   },
   {
@@ -4619,7 +5872,38 @@
    },
    "population": 5227193,
    "area": 6220,
+   "flagKey": "f43a29160c05",
    "difficulty": 5
+  },
+  {
+   "id": "PYF",
+   "iso2": "PF",
+   "status": "dependency",
+   "continent": "oceania",
+   "region": "Oceania",
+   "subregion": "Polynesia",
+   "names": {
+    "it": "Polinesia Francese",
+    "en": "French Polynesia"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Papeete",
+      "en": "Papeete"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": []
+   },
+   "population": 278786,
+   "area": 4167,
+   "sovereignId": "FRA",
+   "flagKey": "ccec584324b8",
+   "difficulty": 3
   },
   {
    "id": "QAT",
@@ -4651,7 +5935,42 @@
    },
    "population": 2639211,
    "area": 11586,
+   "flagKey": "c817fcb2be12",
    "difficulty": 4
+  },
+  {
+   "id": "REU",
+   "iso2": "RE",
+   "status": "dependency",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "names": {
+    "it": "Riunione",
+    "en": "Réunion"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Saint-Denis",
+      "en": "Saint-Denis"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Réunion"
+    ],
+    "en": [
+     "Réunion Island"
+    ]
+   },
+   "population": 889679,
+   "area": 2511,
+   "sovereignId": "FRA",
+   "flagKey": "94896f351156",
+   "difficulty": 2
   },
   {
    "id": "ROU",
@@ -4679,6 +5998,7 @@
    },
    "population": 19053815,
    "area": 238391,
+   "flagKey": "49c2ddbd445f",
    "difficulty": 2
   },
   {
@@ -4711,6 +6031,7 @@
    },
    "population": 146119928,
    "area": 17098242,
+   "flagKey": "a0dd63d40528",
    "difficulty": 1
   },
   {
@@ -4743,6 +6064,7 @@
    },
    "population": 14569341,
    "area": 26338,
+   "flagKey": "f454616dcf83",
    "difficulty": 4
   },
   {
@@ -4773,6 +6095,7 @@
    },
    "population": 33000000,
    "area": 2149690,
+   "flagKey": "c69c671b5a9d",
    "difficulty": 2
   },
   {
@@ -4805,6 +6128,7 @@
    },
    "population": 40533330,
    "area": 1886068,
+   "flagKey": "57ff12666eb3",
    "difficulty": 2
   },
   {
@@ -4837,6 +6161,7 @@
    },
    "population": 16876720,
    "area": 196722,
+   "flagKey": "4434e35e68e1",
    "difficulty": 4
   },
   {
@@ -4869,7 +6194,72 @@
    },
    "population": 5866139,
    "area": 710,
+   "flagKey": "e50e243687de",
    "difficulty": 3
+  },
+  {
+   "id": "SHN",
+   "iso2": "SH",
+   "status": "dependency",
+   "continent": "africa",
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "names": {
+    "it": "Sant'Elena, Ascensione e Tristan da Cunha",
+    "en": "Saint Helena, Ascension and Tristan da Cunha"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Jamestown",
+      "en": "Jamestown"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": []
+   },
+   "population": 5633,
+   "area": 394,
+   "sovereignId": "GBR",
+   "flagKey": "7c94282a3033",
+   "difficulty": 5
+  },
+  {
+   "id": "SJM",
+   "iso2": "SJ",
+   "status": "dependency",
+   "continent": "europe",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "names": {
+    "it": "Svalbard e Jan Mayen",
+    "en": "Svalbard and Jan Mayen"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Longyearbyen",
+      "en": "Longyearbyen"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Svalbard og Jan Mayen"
+    ],
+    "en": [
+     "Svalbard og Jan Mayen"
+    ]
+   },
+   "population": 2905,
+   "area": 0,
+   "sovereignId": "NOR",
+   "flagKey": "03574af0bdd1",
+   "difficulty": 5
   },
   {
    "id": "SLB",
@@ -4897,6 +6287,7 @@
    },
    "population": 611343,
    "area": 28896,
+   "flagKey": "b83fff2c8d07",
    "difficulty": 5
   },
   {
@@ -4929,6 +6320,7 @@
    },
    "population": 7557212,
    "area": 71740,
+   "flagKey": "77d3a2afed32",
    "difficulty": 4
   },
   {
@@ -4961,6 +6353,7 @@
    },
    "population": 6029976,
    "area": 21041,
+   "flagKey": "1e6033669056",
    "difficulty": 5
   },
   {
@@ -4993,6 +6386,7 @@
    },
    "population": 34167,
    "area": 61,
+   "flagKey": "e353f94f2b97",
    "difficulty": 3
   },
   {
@@ -5025,7 +6419,38 @@
    },
    "population": 11031386,
    "area": 637657,
+   "flagKey": "77081b796108",
    "difficulty": 3
+  },
+  {
+   "id": "SPM",
+   "iso2": "PM",
+   "status": "dependency",
+   "continent": "north-america",
+   "region": "Americas",
+   "subregion": "North America",
+   "names": {
+    "it": "Saint-Pierre e Miquelon",
+    "en": "Saint Pierre and Miquelon"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Saint-Pierre",
+      "en": "Saint-Pierre"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": []
+   },
+   "population": 5974,
+   "area": 242,
+   "sovereignId": "FRA",
+   "flagKey": "94896f351156",
+   "difficulty": 4
   },
   {
    "id": "SRB",
@@ -5057,6 +6482,7 @@
    },
    "population": 6605168,
    "area": 88361,
+   "flagKey": "7e73a872100b",
    "difficulty": 2
   },
   {
@@ -5089,6 +6515,7 @@
    },
    "population": 12575714,
    "area": 619745,
+   "flagKey": "6589f7d1c5f3",
    "difficulty": 5
   },
   {
@@ -5121,6 +6548,7 @@
    },
    "population": 204327,
    "area": 964,
+   "flagKey": "1276928cf21a",
    "difficulty": 5
   },
   {
@@ -5153,6 +6581,7 @@
    },
    "population": 563402,
    "area": 163820,
+   "flagKey": "a050ca386b5b",
    "difficulty": 5
   },
   {
@@ -5185,6 +6614,7 @@
    },
    "population": 5409407,
    "area": 49037,
+   "flagKey": "8f40c18bd1ed",
    "difficulty": 2
   },
   {
@@ -5217,6 +6647,7 @@
    },
    "population": 2066880,
    "area": 20273,
+   "flagKey": "c3dcceb67294",
    "difficulty": 3
   },
   {
@@ -5249,6 +6680,7 @@
    },
    "population": 10609460,
    "area": 450295,
+   "flagKey": "fd0d033f33fc",
    "difficulty": 1
   },
   {
@@ -5290,6 +6722,37 @@
    },
    "population": 1230506,
    "area": 17364,
+   "flagKey": "3e7b59d0211e",
+   "difficulty": 5
+  },
+  {
+   "id": "SXM",
+   "iso2": "SX",
+   "status": "dependency",
+   "continent": "north-america",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "names": {
+    "it": "Sint Maarten",
+    "en": "Sint Maarten"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Philipsburg",
+      "en": "Philipsburg"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [],
+    "en": []
+   },
+   "population": 43847,
+   "area": 34,
+   "sovereignId": "NLD",
+   "flagKey": "2101325dcb25",
    "difficulty": 5
   },
   {
@@ -5322,6 +6785,7 @@
    },
    "population": 119773,
    "area": 452,
+   "flagKey": "777aeae9895d",
    "difficulty": 5
   },
   {
@@ -5354,7 +6818,40 @@
    },
    "population": 23865423,
    "area": 185180,
+   "flagKey": "43144c0bd6b4",
    "difficulty": 2
+  },
+  {
+   "id": "TCA",
+   "iso2": "TC",
+   "status": "dependency",
+   "continent": "north-america",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "names": {
+    "it": "Isole Turks e Caicos",
+    "en": "Turks and Caicos Islands"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Cockburn Town",
+      "en": "Cockburn Town"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Turks e Caicos"
+    ],
+    "en": []
+   },
+   "population": 44542,
+   "area": 948,
+   "sovereignId": "GBR",
+   "flagKey": "271fc56831b2",
+   "difficulty": 4
   },
   {
    "id": "TCD",
@@ -5386,6 +6883,7 @@
    },
    "population": 19319064,
    "area": 1284000,
+   "flagKey": "bbe292a57c91",
    "difficulty": 3
   },
   {
@@ -5418,6 +6916,7 @@
    },
    "population": 7797694,
    "area": 56785,
+   "flagKey": "3778a82cdfd7",
    "difficulty": 4
   },
   {
@@ -5450,6 +6949,7 @@
    },
    "population": 66188503,
    "area": 513120,
+   "flagKey": "d8fe80de4541",
    "difficulty": 2
   },
   {
@@ -5482,6 +6982,39 @@
    },
    "population": 9504000,
    "area": 143100,
+   "flagKey": "da7fff756fd8",
+   "difficulty": 4
+  },
+  {
+   "id": "TKL",
+   "iso2": "TK",
+   "status": "dependency",
+   "continent": "oceania",
+   "region": "Oceania",
+   "subregion": "Polynesia",
+   "names": {
+    "it": "Isole Tokelau",
+    "en": "Tokelau"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Fakaofo",
+      "en": "Fakaofo"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Tokelau"
+    ],
+    "en": []
+   },
+   "population": 1910,
+   "area": 12,
+   "sovereignId": "NZL",
+   "flagKey": "ca54a8f17105",
    "difficulty": 4
   },
   {
@@ -5510,6 +7043,7 @@
    },
    "population": 6117933,
    "area": 488100,
+   "flagKey": "1710e6ed23b8",
    "difficulty": 4
   },
   {
@@ -5543,6 +7077,7 @@
    },
    "population": 1400638,
    "area": 14874,
+   "flagKey": "8f8b44133dcc",
    "difficulty": 4
   },
   {
@@ -5575,6 +7110,7 @@
    },
    "population": 108020,
    "area": 747,
+   "flagKey": "fa6563dacc08",
    "difficulty": 5
   },
   {
@@ -5607,6 +7143,7 @@
    },
    "population": 1369125,
    "area": 5130,
+   "flagKey": "9fe251218f02",
    "difficulty": 5
   },
   {
@@ -5639,6 +7176,7 @@
    },
    "population": 11565204,
    "area": 163610,
+   "flagKey": "c40fadc01b4b",
    "difficulty": 3
   },
   {
@@ -5672,6 +7210,7 @@
    },
    "population": 85372377,
    "area": 783562,
+   "flagKey": "1fcde54a9c61",
    "difficulty": 1
   },
   {
@@ -5700,6 +7239,7 @@
    },
    "population": 10643,
    "area": 26,
+   "flagKey": "2931dc094655",
    "difficulty": 5
   },
   {
@@ -5734,6 +7274,7 @@
    },
    "population": 23262544,
    "area": 36193,
+   "flagKey": "08645b8a2631",
    "difficulty": 3
   },
   {
@@ -5766,6 +7307,7 @@
    },
    "population": 57310019,
    "area": 945087,
+   "flagKey": "54b448e040ec",
    "difficulty": 3
   },
   {
@@ -5798,6 +7340,7 @@
    },
    "population": 47123531,
    "area": 241550,
+   "flagKey": "15011cc4c27b",
    "difficulty": 4
   },
   {
@@ -5826,6 +7369,7 @@
    },
    "population": 41167335,
    "area": 603500,
+   "flagKey": "4cd3f38fcdd3",
    "difficulty": 1
   },
   {
@@ -5858,6 +7402,7 @@
    },
    "population": 3444263,
    "area": 181034,
+   "flagKey": "9f4466a70be6",
    "difficulty": 3
   },
   {
@@ -5892,6 +7437,7 @@
    },
    "population": 340110988,
    "area": 9372610,
+   "flagKey": "873ec0f5950f",
    "difficulty": 1
   },
   {
@@ -5924,6 +7470,7 @@
    },
    "population": 34915100,
    "area": 447400,
+   "flagKey": "3f090f760dd8",
    "difficulty": 4
   },
   {
@@ -5960,6 +7507,7 @@
    },
    "population": 949,
    "area": 0.44,
+   "flagKey": "1f91433e042d",
    "difficulty": 2
   },
   {
@@ -5988,6 +7536,7 @@
    },
    "population": 109296,
    "area": 389,
+   "flagKey": "9fe11c3ff341",
    "difficulty": 5
   },
   {
@@ -6020,7 +7569,76 @@
    },
    "population": 31250306,
    "area": 916445,
+   "flagKey": "ebcd45f9b183",
    "difficulty": 2
+  },
+  {
+   "id": "VGB",
+   "iso2": "VG",
+   "status": "dependency",
+   "continent": "north-america",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "names": {
+    "it": "Isole Vergini Britanniche",
+    "en": "British Virgin Islands"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Road Town",
+      "en": "Road Town"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Isole Vergini"
+    ],
+    "en": [
+     "Virgin Islands"
+    ]
+   },
+   "population": 39369,
+   "area": 151,
+   "sovereignId": "GBR",
+   "flagKey": "0b43b1f3c6a1",
+   "difficulty": 3
+  },
+  {
+   "id": "VIR",
+   "iso2": "VI",
+   "status": "dependency",
+   "continent": "north-america",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "names": {
+    "it": "Isole Vergini americane",
+    "en": "United States Virgin Islands"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Charlotte Amalie",
+      "en": "Charlotte Amalie"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Isole Vergini degli Stati Uniti"
+    ],
+    "en": [
+     "Virgin Islands of the United States"
+    ]
+   },
+   "population": 87146,
+   "area": 347,
+   "sovereignId": "USA",
+   "flagKey": "1bd947eb5fae",
+   "difficulty": 4
   },
   {
    "id": "VNM",
@@ -6052,6 +7670,7 @@
    },
    "population": 96208984,
    "area": 331212,
+   "flagKey": "eecff737de9b",
    "difficulty": 1
   },
   {
@@ -6084,7 +7703,42 @@
    },
    "population": 300019,
    "area": 12189,
+   "flagKey": "c1241120f5ae",
    "difficulty": 5
+  },
+  {
+   "id": "WLF",
+   "iso2": "WF",
+   "status": "dependency",
+   "continent": "oceania",
+   "region": "Oceania",
+   "subregion": "Polynesia",
+   "names": {
+    "it": "Wallis e Futuna",
+    "en": "Wallis and Futuna"
+   },
+   "capitals": [
+    {
+     "names": {
+      "it": "Mata Utu",
+      "en": "Mata-Utu"
+     },
+     "primary": true
+    }
+   ],
+   "aliases": {
+    "it": [
+     "Territorio delle Isole Wallis e Futuna"
+    ],
+    "en": [
+     "Territory of the Wallis and Futuna Islands"
+    ]
+   },
+   "population": 11558,
+   "area": 142,
+   "sovereignId": "FRA",
+   "flagKey": "94896f351156",
+   "difficulty": 4
   },
   {
    "id": "WSM",
@@ -6116,6 +7770,7 @@
    },
    "population": 200010,
    "area": 2842,
+   "flagKey": "b7066285321c",
    "difficulty": 5
   },
   {
@@ -6148,6 +7803,7 @@
    },
    "population": 1586659,
    "area": 10908,
+   "flagKey": "78a4082488e3",
    "difficulty": 5
   },
   {
@@ -6187,6 +7843,7 @@
    },
    "population": 28250420,
    "area": 527968,
+   "flagKey": "32492baafdee",
    "difficulty": 3
   },
   {
@@ -6233,6 +7890,7 @@
    },
    "population": 62027503,
    "area": 1221037,
+   "flagKey": "84ba6ea478ab",
    "difficulty": 1
   },
   {
@@ -6265,6 +7923,7 @@
    },
    "population": 19610769,
    "area": 752612,
+   "flagKey": "7e897f51a479",
    "difficulty": 4
   },
   {
@@ -6297,6 +7956,7 @@
    },
    "population": 15178979,
    "area": 390757,
+   "flagKey": "03e007080475",
    "difficulty": 3
   }
  ]

@@ -35,3 +35,25 @@ Taken from mledoze translations, with overrides where the source form is non-sta
 ## Flag assets
 
 `public/flags/` = 197 SVGs, about 1.6 MB uncompressed (measured at M1). Needed for the M7 precache vs. runtime-cache decision.
+
+## Dependencies (M2)
+
+45 dependencies are in the dataset (status `dependency`, `sovereignId` set), whitelisted with their sovereign in
+`data/overrides/dependencies.json`. They are only used when the quiz filter says "include dependencies".
+Excluded: Antarctica and uninhabited or sub-Antarctic territories (ATA, BVT, HMD, SGS, UMI, ATF, IOT) and
+Western Sahara (ESH, disputed: it will join the "de facto" group later). Hong Kong and Macao have the capital set by
+override (the source lists none). `data/sources/wikidata-dependencies.json` is a separate snapshot
+(`npm run data:fetch:deps`), so the 197 sovereign entries are unaffected. Difficulty is ranked separately inside the
+dependency group. mledoze reports area -1 for unknown (Svalbard): stored as 0.
+
+## Look-alike flags (`flagKey`)
+
+`flagKey` is a hash of the *rendered* flag (coarse color grid), not of the SVG source, because several SVGs differ in
+source but are visually identical. Groups found: France with BLM, GLP, GUF, MAF, MYT, REU, SPM, WLF; United Kingdom
+with SHN; Netherlands with BES; Norway with SJM. Rule (`isFlagUnique` in `src/data/index.ts`): a dependency that
+shares its look with any entity is excluded from flag questions; a sovereign entity is compared only with other
+sovereign entities (no sovereign pair collides), so France, the UK, the Netherlands and Norway keep their flag
+questions. Near-identical pairs that differ in a few pixels (e.g. Chad/Romania) are not detected: that is the
+"similar flags" feature planned for later.
+
+Flag assets: 242 SVGs after M2 (size measured with `du`, see the commit message of the M2 data task).

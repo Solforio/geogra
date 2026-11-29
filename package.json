@@ -16,10 +16,12 @@
     "format": "prettier --write .",
     "test": "vitest run",
     "data:fetch": "tsx scripts/data/fetch-sources.ts",
-    "data:build": "tsx scripts/data/build.ts"
+    "data:build": "tsx scripts/data/build.ts",
+    "data:fetch:deps": "tsx scripts/data/fetch-sources.ts --dependencies"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
+    "@resvg/resvg-js": "^2.6.2",
     "@sveltejs/vite-plugin-svelte": "^7.3.2",
     "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/svelte": "^5.4.2",
