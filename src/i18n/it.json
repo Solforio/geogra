@@ -23,5 +23,7 @@
   "summary.playAgain": "Gioca ancora",
   "summary.yourAnswer": "La tua risposta",
   "summary.correctAnswer": "Risposta corretta",
-  "nav.home": "Home"
+  "nav.home": "Home",
+  "lang.it": "Italiano",
+  "lang.en": "English"
 }
