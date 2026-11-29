@@ -1,5 +1,5 @@
 {
- "version": "2a99e2786452",
+ "version": "8aa7571c01d1",
  "countries": [
   {
    "id": "ABW",
@@ -34,6 +34,7 @@
    ],
    "sovereignId": "NLD",
    "flagKey": "fbdb2b96a072",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -79,6 +80,7 @@
     65
    ],
    "flagKey": "8d5e6adc7af8",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -122,6 +124,7 @@
     18.5
    ],
    "flagKey": "432b218c91b3",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -157,6 +160,7 @@
    ],
    "sovereignId": "GBR",
    "flagKey": "7c58ab688092",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -192,6 +196,7 @@
    ],
    "sovereignId": "FIN",
    "flagKey": "3a379c6e88c4",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -235,6 +240,7 @@
     20
    ],
    "flagKey": "7fe639fd895f",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -276,6 +282,7 @@
     1.5
    ],
    "flagKey": "ba6a8ea527aa",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -317,6 +324,7 @@
     54
    ],
    "flagKey": "7f36c1509039",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -361,6 +369,7 @@
     -64
    ],
    "flagKey": "6928ef355a50",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -404,6 +413,7 @@
     45
    ],
    "flagKey": "ef7ae4a042de",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -439,6 +449,7 @@
    ],
    "sovereignId": "USA",
    "flagKey": "673285bdb177",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -473,6 +484,7 @@
     -61.8
    ],
    "flagKey": "9a00b2983f8b",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -511,6 +523,7 @@
     133
    ],
    "flagKey": "4be85acd7f9b",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -558,6 +571,7 @@
     13.33333333
    ],
    "flagKey": "67f8101809ea",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -602,6 +616,7 @@
     47.5
    ],
    "flagKey": "c7745a1ea9b3",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -644,6 +659,7 @@
     30
    ],
    "flagKey": "b40dd9f623d2",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -687,6 +703,7 @@
     4
    ],
    "flagKey": "dbcc0c7d4ccc",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -737,6 +754,7 @@
     2.25
    ],
    "flagKey": "532fc5c2b1b3",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -790,6 +808,7 @@
    ],
    "sovereignId": "NLD",
    "flagKey": "c13951090030",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -831,6 +850,7 @@
     -2
    ],
    "flagKey": "306c3cdf28bf",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -872,6 +892,7 @@
     90
    ],
    "flagKey": "dc82a21468c9",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -916,6 +937,7 @@
     25
    ],
    "flagKey": "1cb0414d6357",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -954,6 +976,7 @@
     50.55
    ],
    "flagKey": "b9719221baeb",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -992,6 +1015,7 @@
     -76
    ],
    "flagKey": "06f34affd958",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -1032,6 +1056,7 @@
     18
    ],
    "flagKey": "7affc08691b0",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -1071,6 +1096,7 @@
    ],
    "sovereignId": "FRA",
    "flagKey": "94896f351156",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -1115,6 +1141,7 @@
     28
    ],
    "flagKey": "6e2fa5499bbc",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -1152,6 +1179,7 @@
     -88.75
    ],
    "flagKey": "f6954dc1ea51",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -1187,6 +1215,7 @@
    ],
    "sovereignId": "GBR",
    "flagKey": "2608a05b6ccf",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -1238,6 +1267,7 @@
     -65
    ],
    "flagKey": "1e9314dcb979",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -1287,6 +1317,7 @@
     -55
    ],
    "flagKey": "2dc14bebac01",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -1321,6 +1352,7 @@
     -59.53333333
    ],
    "flagKey": "18edea92b6f9",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -1363,6 +1395,7 @@
     114.66666666
    ],
    "flagKey": "eb55d7a880a1",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -1404,6 +1437,7 @@
     90.5
    ],
    "flagKey": "ef9e51ad73a3",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -1447,6 +1481,7 @@
     24
    ],
    "flagKey": "043e430965e6",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -1488,6 +1523,7 @@
     21
    ],
    "flagKey": "0dfb5f174353",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -1524,6 +1560,7 @@
     -95
    ],
    "flagKey": "b6e3309c437f",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -1563,6 +1600,7 @@
    ],
    "sovereignId": "AUS",
    "flagKey": "a6197a1540d5",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -1607,6 +1645,7 @@
     8
    ],
    "flagKey": "5215a6b3b32d",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -1649,6 +1688,7 @@
     -71
    ],
    "flagKey": "189b9a3cb4f4",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -1704,6 +1744,7 @@
     105
    ],
    "flagKey": "7b9ea4ddfb33",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -1750,6 +1791,7 @@
     -5
    ],
    "flagKey": "1dca5e90db2d",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -1795,6 +1837,7 @@
     12
    ],
    "flagKey": "0aa3e1279f96",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -1846,6 +1889,7 @@
     25
    ],
    "flagKey": "6448c973af3d",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -1891,6 +1935,7 @@
     15
    ],
    "flagKey": "ea34c5bae75b",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -1926,6 +1971,7 @@
    ],
    "sovereignId": "NZL",
    "flagKey": "fc42238ea0b3",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -1970,6 +2016,7 @@
     -72
    ],
    "flagKey": "79bd09603962",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -2008,6 +2055,7 @@
     44.25
    ],
    "flagKey": "8cdcd08694e8",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -2046,6 +2094,7 @@
     -24
    ],
    "flagKey": "fc38337c9c2a",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -2087,6 +2136,7 @@
     -84
    ],
    "flagKey": "3dba386b6857",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -2125,6 +2175,7 @@
     -80
    ],
    "flagKey": "a76029127dec",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -2164,6 +2215,7 @@
    ],
    "sovereignId": "NLD",
    "flagKey": "075e857459e7",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -2203,6 +2255,7 @@
    ],
    "sovereignId": "AUS",
    "flagKey": "f67cb6f46246",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -2238,6 +2291,7 @@
    ],
    "sovereignId": "GBR",
    "flagKey": "eb27a5098f62",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -2276,6 +2330,7 @@
     33
    ],
    "flagKey": "4d518caa8420",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -2319,6 +2374,7 @@
     15.5
    ],
    "flagKey": "420d9213950e",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -2367,6 +2423,7 @@
     9
    ],
    "flagKey": "4009b8c35200",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -2409,6 +2466,7 @@
     43
    ],
    "flagKey": "47305cd32531",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -2447,6 +2505,7 @@
     -61.33333333
    ],
    "flagKey": "6c4394817e44",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -2487,6 +2546,7 @@
     10
    ],
    "flagKey": "0174479a8708",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -2523,6 +2583,7 @@
     -70.66666666
    ],
    "flagKey": "233429ed4859",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -2568,6 +2629,7 @@
     3
    ],
    "flagKey": "51cacfe917cf",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -2609,6 +2671,7 @@
     -77.5
    ],
    "flagKey": "df2ed5e87954",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -2652,6 +2715,7 @@
     30
    ],
    "flagKey": "1c85dcf27bd2",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -2694,6 +2758,7 @@
     39
    ],
    "flagKey": "4d7d094b8a25",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -2738,6 +2803,7 @@
     -4
    ],
    "flagKey": "c1ad1c4c75ef",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -2779,6 +2845,7 @@
     26
    ],
    "flagKey": "6e83942be902",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -2824,6 +2891,7 @@
     38
    ],
    "flagKey": "b0377145ba2f",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -2866,6 +2934,7 @@
     26
    ],
    "flagKey": "37e30df2f43c",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -2904,6 +2973,7 @@
     175
    ],
    "flagKey": "0f49ab31c706",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -2941,6 +3011,7 @@
    ],
    "sovereignId": "GBR",
    "flagKey": "e231150b3e4d",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -2988,6 +3059,7 @@
     2
    ],
    "flagKey": "94896f351156",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -3025,6 +3097,7 @@
    ],
    "sovereignId": "DNK",
    "flagKey": "1688ae034812",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -3063,6 +3136,7 @@
     158.25
    ],
    "flagKey": "e1b68116231d",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -3105,6 +3179,7 @@
     11.75
    ],
    "flagKey": "f1bfb86c5340",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -3151,6 +3226,7 @@
     -2
    ],
    "flagKey": "7c94282a3033",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -3190,6 +3266,7 @@
     43.5
    ],
    "flagKey": "ec2c2f1c1e77",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -3229,6 +3306,7 @@
    ],
    "sovereignId": "GBR",
    "flagKey": "dcdfcb77f904",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -3271,6 +3349,7 @@
     -2
    ],
    "flagKey": "41782cadb99d",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -3308,6 +3387,7 @@
    ],
    "sovereignId": "GBR",
    "flagKey": "dd2ef9edac89",
+   "hasShape": false,
    "difficulty": 1
   },
   {
@@ -3353,6 +3433,7 @@
     -10
    ],
    "flagKey": "861b9596a4bf",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -3390,6 +3471,7 @@
    ],
    "sovereignId": "FRA",
    "flagKey": "94896f351156",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -3430,6 +3512,7 @@
     -16.56666666
    ],
    "flagKey": "1390499d1cb8",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -3471,6 +3554,7 @@
     -15
    ],
    "flagKey": "915a4c71a251",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -3512,6 +3596,7 @@
     10
    ],
    "flagKey": "c860a664c363",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -3555,6 +3640,7 @@
     22
    ],
    "flagKey": "5dff14e88001",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -3589,6 +3675,7 @@
     -61.66666666
    ],
    "flagKey": "5dbf8a08241b",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -3624,6 +3711,7 @@
    ],
    "sovereignId": "DNK",
    "flagKey": "3d728c500796",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -3667,6 +3755,7 @@
     -90.25
    ],
    "flagKey": "5d33ad048306",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -3709,6 +3798,7 @@
    ],
    "sovereignId": "FRA",
    "flagKey": "94896f351156",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -3744,6 +3834,7 @@
    ],
    "sovereignId": "USA",
    "flagKey": "2ff327ddacab",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -3786,6 +3877,7 @@
     -59
    ],
    "flagKey": "b4c2b0f1d5bb",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -3827,6 +3919,7 @@
    ],
    "sovereignId": "CHN",
    "flagKey": "459819cd9f85",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -3869,6 +3962,7 @@
     -86.5
    ],
    "flagKey": "4d23e3e35d23",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -3913,6 +4007,7 @@
     15.5
    ],
    "flagKey": "3e2fc5608ab9",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -3953,6 +4048,7 @@
     -72.41666666
    ],
    "flagKey": "e82d53d4a342",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -3995,6 +4091,7 @@
     20
    ],
    "flagKey": "b65be07e0ed4",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -4037,6 +4134,7 @@
     120
    ],
    "flagKey": "93266a954435",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -4072,6 +4170,7 @@
    ],
    "sovereignId": "GBR",
    "flagKey": "fc5526b580bb",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -4117,6 +4216,7 @@
     77
    ],
    "flagKey": "41fde26069ff",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -4157,6 +4257,7 @@
     -8
    ],
    "flagKey": "9c7c685e3da3",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -4203,6 +4304,7 @@
     53
    ],
    "flagKey": "79605a87cda2",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -4248,6 +4350,7 @@
     44
    ],
    "flagKey": "6e629838660c",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -4282,6 +4385,7 @@
     -18
    ],
    "flagKey": "1218642f50a4",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -4326,6 +4430,7 @@
     35.13
    ],
    "flagKey": "60162228846c",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -4371,6 +4476,7 @@
     12.83333333
    ],
    "flagKey": "575d797dba99",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -4405,6 +4511,7 @@
     -77.5
    ],
    "flagKey": "7185c25fabcc",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -4444,6 +4551,7 @@
    ],
    "sovereignId": "GBR",
    "flagKey": "7ad8b891c0c8",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -4488,6 +4596,7 @@
     36
    ],
    "flagKey": "425a2c9d8c52",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -4522,6 +4631,7 @@
     138
    ],
    "flagKey": "c5c1c5baf7cb",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -4566,6 +4676,7 @@
     68
    ],
    "flagKey": "d3efe0bf1d83",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -4610,6 +4721,7 @@
     38
    ],
    "flagKey": "3d642df111e9",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -4651,6 +4763,7 @@
     75
    ],
    "flagKey": "b77a57d77f9a",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -4693,6 +4806,7 @@
     105
    ],
    "flagKey": "6f21d9cecc83",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -4731,6 +4845,7 @@
     173
    ],
    "flagKey": "9a067cb796df",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -4769,6 +4884,7 @@
     -62.75
    ],
    "flagKey": "218fa3b70756",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -4809,6 +4925,7 @@
     127.5
    ],
    "flagKey": "a7dafdef735d",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -4850,6 +4967,7 @@
     45.75
    ],
    "flagKey": "b4f6f44bcb28",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -4894,6 +5012,7 @@
     105
    ],
    "flagKey": "4c5cbd68c0c8",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -4935,6 +5054,7 @@
     35.83333333
    ],
    "flagKey": "24cbb2879839",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -4977,6 +5097,7 @@
     -9.5
    ],
    "flagKey": "6ebffac2a88b",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -5022,6 +5143,7 @@
     17
    ],
    "flagKey": "fe8fd605d0bc",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -5056,6 +5178,7 @@
     -60.96666666
    ],
    "flagKey": "dd43069581a1",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -5097,6 +5220,7 @@
     9.53333333
    ],
    "flagKey": "bae4a496310b",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -5142,6 +5266,7 @@
     81
    ],
    "flagKey": "6edef692776e",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -5182,6 +5307,7 @@
     28.5
    ],
    "flagKey": "8e834eff25bf",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -5225,6 +5351,7 @@
     24
    ],
    "flagKey": "19c8be6cb20e",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -5267,6 +5394,7 @@
     6.16666666
    ],
    "flagKey": "f98ddcc01544",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -5310,6 +5438,7 @@
     25
    ],
    "flagKey": "997529ddf62b",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -5351,6 +5480,7 @@
    ],
    "sovereignId": "CHN",
    "flagKey": "c6d9904ecdec",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -5388,6 +5518,7 @@
    ],
    "sovereignId": "FRA",
    "flagKey": "94896f351156",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -5429,6 +5560,7 @@
     -5
    ],
    "flagKey": "7ccba87ca203",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -5469,6 +5601,7 @@
     7.4
    ],
    "flagKey": "93266a954435",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -5510,6 +5643,7 @@
     29
    ],
    "flagKey": "1e604f12bf9b",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -5548,6 +5682,7 @@
     47
    ],
    "flagKey": "ac3fcc6a70c8",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -5586,6 +5721,7 @@
     73
    ],
    "flagKey": "e3b966875bf3",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -5628,6 +5764,7 @@
     -102
    ],
    "flagKey": "3c7218f88c6e",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -5666,6 +5803,7 @@
     168
    ],
    "flagKey": "d4dfcab6953f",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -5712,6 +5850,7 @@
     22
    ],
    "flagKey": "e8a247492600",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -5758,6 +5897,7 @@
     -4
    ],
    "flagKey": "01fc753a7d3e",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -5796,6 +5936,7 @@
     14.58333333
    ],
    "flagKey": "66f8d17044ae",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -5842,6 +5983,7 @@
     98
    ],
    "flagKey": "ca16a21c8f42",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -5882,6 +6024,7 @@
     19.3
    ],
    "flagKey": "b91ff5b7eded",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -5919,6 +6062,7 @@
     105
    ],
    "flagKey": "742910f73c0f",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -5958,6 +6102,7 @@
    ],
    "sovereignId": "USA",
    "flagKey": "a5ef4cc19db6",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -6003,6 +6148,7 @@
     35
    ],
    "flagKey": "fc24db9cb24c",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -6045,6 +6191,7 @@
     -12
    ],
    "flagKey": "3fe11e4ace90",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -6087,6 +6234,7 @@
    ],
    "sovereignId": "GBR",
    "flagKey": "9d0d53a9f096",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -6124,6 +6272,7 @@
    ],
    "sovereignId": "FRA",
    "flagKey": "eb87dfd635f8",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -6162,6 +6311,7 @@
     57.55
    ],
    "flagKey": "17d3ea9ff668",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -6204,6 +6354,7 @@
     34
    ],
    "flagKey": "19f584cdcc73",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -6251,6 +6402,7 @@
     112.5
    ],
    "flagKey": "a5e7ff73ebeb",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -6290,6 +6442,7 @@
    ],
    "sovereignId": "FRA",
    "flagKey": "94896f351156",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -6333,6 +6486,7 @@
     17
    ],
    "flagKey": "6678d798d228",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -6368,6 +6522,7 @@
    ],
    "sovereignId": "FRA",
    "flagKey": "29cbdc5e6444",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -6414,6 +6569,7 @@
     8
    ],
    "flagKey": "03a5d1adef4f",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -6453,6 +6609,7 @@
    ],
    "sovereignId": "AUS",
    "flagKey": "d1f799391534",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -6496,6 +6653,7 @@
     8
    ],
    "flagKey": "a273b6d6a3ce",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -6537,6 +6695,7 @@
     -85
    ],
    "flagKey": "bb3073b830e0",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -6572,6 +6731,7 @@
    ],
    "sovereignId": "NZL",
    "flagKey": "c5b37a24885c",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -6614,6 +6774,7 @@
     5.75
    ],
    "flagKey": "c13951090030",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -6656,6 +6817,7 @@
     10
    ],
    "flagKey": "03574af0bdd1",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -6697,6 +6859,7 @@
     84
    ],
    "flagKey": "aa058a51d379",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -6735,6 +6898,7 @@
     166.91666666
    ],
    "flagKey": "9225bd2046ff",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -6769,6 +6933,7 @@
     174
    ],
    "flagKey": "7f0671b2db18",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -6811,6 +6976,7 @@
     57
    ],
    "flagKey": "53b931ed3d26",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -6854,6 +7020,7 @@
     70
    ],
    "flagKey": "89561da7325b",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -6895,6 +7062,7 @@
     -80
    ],
    "flagKey": "67168b85a8cd",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -6934,6 +7102,7 @@
    ],
    "sovereignId": "GBR",
    "flagKey": "b06f8840a5d3",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -6978,6 +7147,7 @@
     -76
    ],
    "flagKey": "042a5efcb857",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -7016,6 +7186,7 @@
     122
    ],
    "flagKey": "fa04a0cf9fb1",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -7054,6 +7225,7 @@
     134.5
    ],
    "flagKey": "df944e03d160",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -7094,6 +7266,7 @@
     147
    ],
    "flagKey": "aa51071785ef",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -7140,6 +7313,7 @@
     20
    ],
    "flagKey": "48834c8ccc4f",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -7179,6 +7353,7 @@
    ],
    "sovereignId": "USA",
    "flagKey": "c65469a35742",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -7221,6 +7396,7 @@
     127
    ],
    "flagKey": "476cde0ac0ee",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -7261,6 +7437,7 @@
     -8
    ],
    "flagKey": "9e8c51474135",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -7303,6 +7480,7 @@
     -58
    ],
    "flagKey": "33fc57f6ea45",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -7352,6 +7530,7 @@
     35.2
    ],
    "flagKey": "f43a29160c05",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -7387,6 +7566,7 @@
    ],
    "sovereignId": "FRA",
    "flagKey": "ccec584324b8",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -7427,6 +7607,7 @@
     51.25
    ],
    "flagKey": "c817fcb2be12",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -7466,6 +7647,7 @@
    ],
    "sovereignId": "FRA",
    "flagKey": "94896f351156",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -7506,6 +7688,7 @@
     25
    ],
    "flagKey": "49c2ddbd445f",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -7559,6 +7742,7 @@
     100
    ],
    "flagKey": "a0dd63d40528",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -7602,6 +7786,7 @@
     30
    ],
    "flagKey": "f454616dcf83",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -7646,6 +7831,7 @@
     45
    ],
    "flagKey": "c69c671b5a9d",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -7692,6 +7878,7 @@
     30
    ],
    "flagKey": "57ff12666eb3",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -7736,6 +7923,7 @@
     -14
    ],
    "flagKey": "4434e35e68e1",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -7774,6 +7962,7 @@
     103.8
    ],
    "flagKey": "e50e243687de",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -7809,6 +7998,7 @@
    ],
    "sovereignId": "GBR",
    "flagKey": "7c94282a3033",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -7848,6 +8038,7 @@
    ],
    "sovereignId": "NOR",
    "flagKey": "03574af0bdd1",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -7882,6 +8073,7 @@
     159
    ],
    "flagKey": "b83fff2c8d07",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -7923,6 +8115,7 @@
     -11.5
    ],
    "flagKey": "77d3a2afed32",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -7964,6 +8157,7 @@
     -88.91666666
    ],
    "flagKey": "1e6033669056",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -8004,6 +8198,7 @@
     12.41666666
    ],
    "flagKey": "e353f94f2b97",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -8046,6 +8241,7 @@
     49
    ],
    "flagKey": "77081b796108",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -8081,6 +8277,7 @@
    ],
    "sovereignId": "FRA",
    "flagKey": "94896f351156",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -8128,6 +8325,7 @@
     21
    ],
    "flagKey": "7e73a872100b",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -8173,6 +8371,7 @@
     30
    ],
    "flagKey": "6589f7d1c5f3",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -8211,6 +8410,7 @@
     7
    ],
    "flagKey": "1276928cf21a",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -8253,6 +8453,7 @@
     -56
    ],
    "flagKey": "a050ca386b5b",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -8297,6 +8498,7 @@
     19.5
    ],
    "flagKey": "8f40c18bd1ed",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -8340,6 +8542,7 @@
     14.81666666
    ],
    "flagKey": "c3dcceb67294",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -8381,6 +8584,7 @@
     15
    ],
    "flagKey": "fd0d033f33fc",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -8431,6 +8635,7 @@
     31.5
    ],
    "flagKey": "3e7b59d0211e",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -8468,6 +8673,7 @@
    ],
    "sovereignId": "NLD",
    "flagKey": "2101325dcb25",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -8506,6 +8712,7 @@
     55.66666666
    ],
    "flagKey": "777aeae9895d",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -8550,6 +8757,7 @@
     38
    ],
    "flagKey": "43144c0bd6b4",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -8587,6 +8795,7 @@
    ],
    "sovereignId": "GBR",
    "flagKey": "271fc56831b2",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -8632,6 +8841,7 @@
     19
    ],
    "flagKey": "bbe292a57c91",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -8674,6 +8884,7 @@
     1.16666666
    ],
    "flagKey": "3778a82cdfd7",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -8717,6 +8928,7 @@
     100
    ],
    "flagKey": "d8fe80de4541",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -8760,6 +8972,7 @@
     71
    ],
    "flagKey": "da7fff756fd8",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -8797,6 +9010,7 @@
    ],
    "sovereignId": "NZL",
    "flagKey": "ca54a8f17105",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -8836,6 +9050,7 @@
     60
    ],
    "flagKey": "1710e6ed23b8",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -8877,6 +9092,7 @@
     125.91666666
    ],
    "flagKey": "8f8b44133dcc",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -8915,6 +9131,7 @@
     -175
    ],
    "flagKey": "fa6563dacc08",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -8953,6 +9170,7 @@
     -61
    ],
    "flagKey": "9fe251218f02",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -8994,6 +9212,7 @@
     9
    ],
    "flagKey": "c40fadc01b4b",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -9042,6 +9261,7 @@
     35
    ],
    "flagKey": "1fcde54a9c61",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -9076,6 +9296,7 @@
     178
    ],
    "flagKey": "2931dc094655",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -9116,6 +9337,7 @@
     121
    ],
    "flagKey": "08645b8a2631",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -9163,6 +9385,7 @@
     35
    ],
    "flagKey": "54b448e040ec",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -9207,6 +9430,7 @@
     32
    ],
    "flagKey": "15011cc4c27b",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -9249,6 +9473,7 @@
     32
    ],
    "flagKey": "4cd3f38fcdd3",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -9290,6 +9515,7 @@
     -56
    ],
    "flagKey": "9f4466a70be6",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -9333,6 +9559,7 @@
     -97
    ],
    "flagKey": "873ec0f5950f",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -9377,6 +9604,7 @@
     64
    ],
    "flagKey": "3f090f760dd8",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -9421,6 +9649,7 @@
     12.45
    ],
    "flagKey": "1f91433e042d",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -9455,6 +9684,7 @@
     -61.2
    ],
    "flagKey": "9fe11c3ff341",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -9497,6 +9727,7 @@
     -66
    ],
    "flagKey": "ebcd45f9b183",
+   "hasShape": true,
    "difficulty": 2
   },
   {
@@ -9536,6 +9767,7 @@
    ],
    "sovereignId": "GBR",
    "flagKey": "0b43b1f3c6a1",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -9575,6 +9807,7 @@
    ],
    "sovereignId": "USA",
    "flagKey": "1bd947eb5fae",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -9617,6 +9850,7 @@
     107.83333333
    ],
    "flagKey": "eecff737de9b",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -9655,6 +9889,7 @@
     167
    ],
    "flagKey": "c1241120f5ae",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -9694,6 +9929,7 @@
    ],
    "sovereignId": "FRA",
    "flagKey": "94896f351156",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -9732,6 +9968,7 @@
     -172.33333333
    ],
    "flagKey": "b7066285321c",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -9775,6 +10012,7 @@
     21.166667
    ],
    "flagKey": "78a4082488e3",
+   "hasShape": true,
    "difficulty": 5
   },
   {
@@ -9823,6 +10061,7 @@
     48
    ],
    "flagKey": "32492baafdee",
+   "hasShape": true,
    "difficulty": 3
   },
   {
@@ -9882,6 +10121,7 @@
     24
    ],
    "flagKey": "84ba6ea478ab",
+   "hasShape": true,
    "difficulty": 1
   },
   {
@@ -9929,6 +10169,7 @@
     30
    ],
    "flagKey": "7e897f51a479",
+   "hasShape": true,
    "difficulty": 4
   },
   {
@@ -9972,6 +10213,7 @@
     30
    ],
    "flagKey": "03e007080475",
+   "hasShape": true,
    "difficulty": 3
   }
  ]

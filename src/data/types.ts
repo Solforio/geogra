@@ -27,6 +27,8 @@ export interface Country {
   sovereignId?: string;
   /** Visual identity of the flag (rendered-image hash); equal keys = indistinguishable flags. */
   flagKey: string;
+  /** True when the world topology has a polygon for this entity (false e.g. for Gibraltar at 50m). */
+  hasShape: boolean;
   /** Ids of bordering entries (sorted, symmetric). Islands have none. */
   borders: string[];
   /** [latitude, longitude] of the country (source: mledoze). */

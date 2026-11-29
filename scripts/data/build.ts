@@ -35,6 +35,11 @@ const countries = buildCountries({
   ],
   dependencies: readJson<Record<string, string>>('data/overrides/dependencies.json'),
   flagKeys,
+  shapeIds: new Set(
+    readJson<{ objects: { countries: { geometries: { id: string }[] } } }>(
+      'public/map/world-50m.topo.json',
+    ).objects.countries.geometries.map((g) => g.id),
+  ),
   borderRemovals: readJson<{ remove: string[] }>('data/overrides/borders.json').remove,
   overrides: readJson<Overrides>('data/overrides/overrides.json'),
   aliases: readJson<AliasMap>('data/overrides/aliases.json'),

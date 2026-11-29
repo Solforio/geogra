@@ -47,6 +47,34 @@ interface MledozeRow {
 const ID_REMAP: Record<string, string> = { UNK: 'XKX' };
 const INCLUDE_OVERRIDE_STATUSES: Status[] = ['observer', 'partially_recognized'];
 
+/** Whether a source row belongs to the dataset (UN member, recognized observer/partial, or whitelisted dependency). */
+function isIncluded(
+  m: { cca3: string; unMember: boolean },
+  overrides: Overrides,
+  dependencies: Record<string, string>,
+): boolean {
+  const id = ID_REMAP[m.cca3] ?? m.cca3;
+  const status = overrides[id]?.status;
+  return (
+    m.unMember ||
+    id in dependencies ||
+    (status !== undefined && INCLUDE_OVERRIDE_STATUSES.includes(status))
+  );
+}
+
+/** Ids of the dataset, derived from the same inputs as buildCountries (no generated files involved). */
+export function datasetIds(
+  mledoze: unknown[],
+  overrides: Overrides,
+  dependencies: Record<string, string>,
+): Set<string> {
+  const ids = new Set<string>();
+  for (const m of mledoze as MledozeRow[]) {
+    if (isIncluded(m, overrides, dependencies)) ids.add(ID_REMAP[m.cca3] ?? m.cca3);
+  }
+  return ids;
+}
+
 const countrySchema = z.object({
   id: z.string().regex(/^[A-Z]{3}$/),
   iso2: z.string().regex(/^[A-Z]{2}$/),
@@ -74,6 +102,7 @@ const countrySchema = z.object({
     .regex(/^[A-Z]{3}$/)
     .optional(),
   flagKey: z.string().regex(/^[0-9a-f]{12}$/),
+  hasShape: z.boolean(),
   difficulty: z.union([z.literal(1), z.literal(2), z.literal(3), z.literal(4), z.literal(5)]),
 });
 
@@ -129,18 +158,17 @@ export function buildCountries(sources: {
   flagKeys: Record<string, string>;
   /** Edges to drop, written "AAA-BBB" (either order): known bogus entries in the source. */
   borderRemovals: string[];
+  /** Ids that have a polygon in the world topology. */
+  shapeIds: ReadonlySet<string>;
 }): Country[] {
-  const { overrides, aliases, dependencies, flagKeys, borderRemovals } = sources;
+  const { overrides, aliases, dependencies, flagKeys, borderRemovals, shapeIds } = sources;
   const wd = new Map((sources.wikidata as WikidataRow[]).map((r) => [r.iso3, r]));
 
   const partial = (sources.mledoze as MledozeRow[]).flatMap((m) => {
     const id = ID_REMAP[m.cca3] ?? m.cca3;
     const ov = overrides[id] ?? {};
     const isDependency = id in dependencies;
-    const included =
-      m.unMember ||
-      isDependency ||
-      (ov.status !== undefined && INCLUDE_OVERRIDE_STATUSES.includes(ov.status));
+    const included = isIncluded(m, overrides, dependencies);
     if (!included) return [];
     const w = wd.get(id);
 
@@ -183,6 +211,7 @@ export function buildCountries(sources: {
           area: Math.max(0, ov.area ?? m.area ?? 0), // mledoze uses -1 for unknown
           flagKey: flagKeys[id],
           latlng: m.latlng,
+          hasShape: shapeIds.has(id),
         },
         isDependency,
         rowBorders: (m.borders ?? []).map((b) => ID_REMAP[b] ?? b),

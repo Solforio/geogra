@@ -9,3 +9,9 @@
 
 Attribution (also to be shown on an in-app Credits page): country data © mledoze/countries contributors (ODbL),
 Wikidata (CC0), flags © flag-icons contributors (MIT).
+
+## Map data (M3)
+
+| Data | Source | License | Notes |
+| --- | --- | --- | --- |
+| Country boundaries | [Natural Earth](https://www.naturalearthdata.com) 1:50m `admin_0_map_units` (via nvkelso/natural-earth-vector) | Public domain | Snapshot `data/sources/ne_50m_admin_0_map_units.geojson`; `npm run data:fetch:map` refreshes it by hand. Output: `public/map/world-50m.topo.json`. |

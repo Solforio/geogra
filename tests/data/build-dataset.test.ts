@@ -42,6 +42,7 @@ const build = (
     dependencies: d,
     flagKeys,
     borderRemovals: r,
+    shapeIds: new Set(['ITA', 'USA']),
   });
 const byId = (id: string) => build().find((c) => c.id === id)!;
 
@@ -209,5 +210,13 @@ describe('borders and coordinates', () => {
   });
   test('latlng is copied from the source', () => {
     expect(build().find((c) => c.id === 'ITA')!.latlng).toEqual([42.83333333, 12.83333333]);
+  });
+});
+
+describe('hasShape', () => {
+  test('is true exactly for ids in shapeIds', () => {
+    expect(byId('ITA').hasShape).toBe(true);
+    expect(byId('USA').hasShape).toBe(true);
+    expect(byId('VAT').hasShape).toBe(false);
   });
 });

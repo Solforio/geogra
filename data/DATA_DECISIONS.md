@@ -72,3 +72,24 @@ Western Sahara are dropped) and minus the bogus edge LKA-IND (`data/overrides/bo
 islands have none; dependencies keep their land borders (GIB-ESP, GUF-BRA/SUR, HKG/MAC-CHN, MAF-SXM). Questions only
 use neighbors that are in the current pool. `latlng` is [lat, lng] from mledoze. Svalbard has an explicit area override
 (62422 km2) because the source reports it as unknown.
+
+## World map (M3)
+
+Source: Natural Earth 50m *map units*, joined to our ids by `ISO_A3_EH`. Units sharing an id are dissolved
+(England/Scotland/Wales/N. Ireland -> GBR; Madeira and Azores -> PRT; Zanzibar -> TZA; Gaza + West Bank -> PSE;
+Vojvodina -> SRB; Republika Srpska + Federation -> BIH; the Belgian regions; Antigua + Barbuda; Bougainville -> PNG).
+Kosovo has no ISO code in the source: unit `KOS` -> `XKX`.
+
+- **Somaliland and Northern Cyprus** are part of Somalia and Cyprus (UN-based scope): units `SOL` and `CYN` are dissolved
+  into `SOM` and `CYP`, so silhouettes are complete and clicks count.
+- **Western Sahara** (`SAH`) is the only neutral area: drawn with a hatch, not an answer, attributed to no country.
+- **Crimea** follows the internationally recognized borders (user decision): the Russian polygons that contain Crimea
+  or Sevastopol are moved to Ukraine (`moveCrimea` in `scripts/data/map-ids.ts`; the source already has them as separate
+  polygons, so the split follows its own border). A test pins that lon 34.1, lat 45.0 lies in Ukraine.
+- **Excluded units:** Jan Mayen (`NJM`, part of our Svalbard unit), Ashmore and Cartier (`ATC`), Siachen (`KAS`), Antarctica
+  and uninhabited territories (`ATA`, `SGS`, `IOT`, `ATF`, `HMD`).
+- **Gibraltar** has no polygon at 50m: `hasShape` is false; it can still be answered on the map through its ring marker.
+- **Simplification:** polygons are exploded so that `keep-shapes` protects every island, simplified with Visvalingam
+  keeping 35 % of the vertices, quantized at 1e5 and re-assembled per country. Result: 241 geometries, 111,907 bytes
+  gzipped (budget pinned in `tests/data/map.test.ts` at 125,000). Natural Earth's own subregions and tiny islands are kept
+  (Kiribati 19 polygons, Indonesia 133).
