@@ -1,0 +1,121 @@
+import { describe, expect, test } from 'vitest';
+import {
+  assignDifficulty,
+  buildCountries,
+  datasetHash,
+  type AliasMap,
+  type Overrides,
+} from '../../scripts/data/build-dataset';
+import mledoze from '../fixtures/mledoze.sample.json';
+import wikidata from '../fixtures/wikidata.sample.json';
+
+const overrides: Overrides = {
+  VAT: { status: 'observer' },
+  PSE: { status: 'observer' },
+  TWN: { status: 'partially_recognized' },
+  XKX: { status: 'partially_recognized' },
+  RUS: { continent: 'europe' },
+};
+const aliases: AliasMap = {
+  MMR: { it: ['Myanmar'], en: ['Burma'] },
+  CIV: { it: [], en: ["Côte d'Ivoire", 'Ivory Coast'] },
+};
+const build = (o: Overrides = overrides, a: AliasMap = aliases) =>
+  buildCountries({ mledoze, wikidata, overrides: o, aliases: a });
+const byId = (id: string) => build().find((c) => c.id === id)!;
+
+describe('assignDifficulty', () => {
+  const items = Array.from({ length: 10 }, (_, i) => ({
+    id: `C${String(i).padStart(2, '0')}`,
+    sitelinks: 100 - i,
+  }));
+  test('ranks by sitelinks descending into 5 bands', () => {
+    const d = assignDifficulty(items);
+    expect(d.C00).toBe(1);
+    expect(d.C01).toBe(1);
+    expect(d.C08).toBe(5);
+    expect(d.C09).toBe(5);
+  });
+  test('ties are broken by id; missing sitelinks count as 0', () => {
+    const d = assignDifficulty([
+      { id: 'BBB', sitelinks: 5 },
+      { id: 'AAA', sitelinks: 5 },
+      { id: 'CCC', sitelinks: undefined as unknown as number },
+    ]);
+    expect(d.AAA).toBeLessThan(d.BBB);
+    expect(d.CCC).toBeGreaterThan(d.BBB);
+  });
+});
+
+describe('buildCountries', () => {
+  test('keeps UN members plus the four override entities, drops dependencies, sorted by id', () => {
+    const ids = build().map((c) => c.id);
+    expect(ids).toEqual(['CIV', 'ITA', 'MMR', 'PSE', 'RUS', 'TWN', 'VAT', 'XKX', 'ZAF']);
+  });
+  test('remaps Kosovo mledoze code UNK to XKX', () => {
+    expect(byId('XKX').names.en).toBe('Kosovo');
+  });
+  test('status mapping', () => {
+    expect(byId('ITA').status).toBe('un_member');
+    expect(byId('VAT').status).toBe('observer');
+    expect(byId('PSE').status).toBe('observer');
+    expect(byId('TWN').status).toBe('partially_recognized');
+    expect(byId('XKX').status).toBe('partially_recognized');
+  });
+  test('names: it from translations.ita, en from name.common', () => {
+    expect(byId('CIV').names.it).toBe("Costa d'Avorio");
+    expect(byId('ITA').names).toEqual({ it: 'Italia', en: 'Italy' });
+  });
+  test('aliases merged from alias map and official names, deduplicated, without the primary name', () => {
+    const mmr = byId('MMR');
+    expect(mmr.aliases.it).toContain('Myanmar');
+    expect(mmr.aliases.it).not.toContain(mmr.names.it);
+    expect(mmr.aliases.en).toContain('Burma');
+    expect(new Set(mmr.aliases.en).size).toBe(mmr.aliases.en.length);
+    expect(mmr.aliases.en).not.toContain(mmr.names.en);
+    expect(byId('CIV').aliases.en).toContain("Côte d'Ivoire");
+  });
+  test('multiple capitals: exactly one primary, first by default, override can change it', () => {
+    const zaf = byId('ZAF');
+    expect(zaf.capitals).toHaveLength(3);
+    expect(zaf.capitals.filter((c) => c.primary)).toHaveLength(1);
+    expect(zaf.capitals.find((c) => c.primary)!.names.en).toBe('Pretoria');
+    const o: Overrides = {
+      ...overrides,
+      ZAF: {
+        capitals: [
+          { names: { it: 'Città del Capo', en: 'Cape Town' }, primary: true },
+          { names: { it: 'Pretoria', en: 'Pretoria' }, primary: false },
+        ],
+      },
+    };
+    const z2 = build(o).find((c) => c.id === 'ZAF')!;
+    expect(z2.capitals.find((c) => c.primary)!.names.en).toBe('Cape Town');
+  });
+  test('transcontinental overrides apply; default continent from region', () => {
+    expect(byId('RUS').continent).toBe('europe');
+    expect(byId('ITA').continent).toBe('europe');
+    expect(byId('ZAF').continent).toBe('africa');
+    expect(byId('MMR').continent).toBe('asia');
+  });
+  test('population from wikidata, area from mledoze', () => {
+    expect(byId('ITA').population).toBe(59000000);
+    expect(byId('ITA').area).toBeGreaterThan(300000);
+  });
+  test('difficulty is 1..5 and most famous country is easiest', () => {
+    const all = build();
+    for (const c of all) expect([1, 2, 3, 4, 5]).toContain(c.difficulty);
+    expect(byId('RUS').difficulty).toBe(1);
+  });
+});
+
+describe('datasetHash', () => {
+  test('stable for identical input and sensitive to changes', () => {
+    const a = build();
+    expect(datasetHash(a)).toBe(datasetHash(build()));
+    const b = build();
+    b[0] = { ...b[0], names: { ...b[0].names, en: 'Changed' } };
+    expect(datasetHash(b)).not.toBe(datasetHash(a));
+    expect(datasetHash(a)).toMatch(/^[0-9a-f]{12}$/);
+  });
+});

@@ -1,0 +1,202 @@
+[
+  {
+    "name": {
+      "common": "Italy",
+      "official": "Italian Republic"
+    },
+    "cca2": "IT",
+    "cca3": "ITA",
+    "independent": true,
+    "unMember": true,
+    "capital": ["Rome"],
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "translations": {
+      "ita": {
+        "official": "Repubblica italiana",
+        "common": "Italia"
+      }
+    },
+    "area": 301336
+  },
+  {
+    "name": {
+      "common": "Vatican City",
+      "official": "Vatican City State"
+    },
+    "cca2": "VA",
+    "cca3": "VAT",
+    "independent": true,
+    "unMember": true,
+    "capital": ["Vatican City"],
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "translations": {
+      "ita": {
+        "official": "Città del Vaticano",
+        "common": "Città del Vaticano"
+      }
+    },
+    "area": 0.44
+  },
+  {
+    "name": {
+      "common": "Taiwan",
+      "official": "Republic of China (Taiwan)"
+    },
+    "cca2": "TW",
+    "cca3": "TWN",
+    "independent": false,
+    "unMember": false,
+    "capital": ["Taipei"],
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "translations": {
+      "ita": {
+        "official": "Repubblica cinese (Taiwan)",
+        "common": "Taiwan"
+      }
+    },
+    "area": 36193
+  },
+  {
+    "name": {
+      "common": "Kosovo",
+      "official": "Republic of Kosovo"
+    },
+    "cca2": "XK",
+    "cca3": "UNK",
+    "independent": null,
+    "unMember": false,
+    "capital": ["Pristina"],
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "translations": {
+      "ita": {
+        "official": "Repubblica del Kosovo",
+        "common": "Kosovo"
+      }
+    },
+    "area": 10908
+  },
+  {
+    "name": {
+      "common": "South Africa",
+      "official": "Republic of South Africa"
+    },
+    "cca2": "ZA",
+    "cca3": "ZAF",
+    "independent": true,
+    "unMember": true,
+    "capital": ["Pretoria", "Bloemfontein", "Cape Town"],
+    "region": "Africa",
+    "subregion": "Southern Africa",
+    "translations": {
+      "ita": {
+        "official": "Repubblica del Sud Africa",
+        "common": "Sud Africa"
+      }
+    },
+    "area": 1221037
+  },
+  {
+    "name": {
+      "common": "Myanmar",
+      "official": "Republic of the Union of Myanmar"
+    },
+    "cca2": "MM",
+    "cca3": "MMR",
+    "independent": true,
+    "unMember": true,
+    "capital": ["Naypyidaw"],
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "translations": {
+      "ita": {
+        "official": "Repubblica dell'Unione di Myanmar",
+        "common": "Birmania"
+      }
+    },
+    "area": 676578
+  },
+  {
+    "name": {
+      "common": "Ivory Coast",
+      "official": "Republic of Côte d'Ivoire"
+    },
+    "cca2": "CI",
+    "cca3": "CIV",
+    "independent": true,
+    "unMember": true,
+    "capital": ["Yamoussoukro"],
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "translations": {
+      "ita": {
+        "official": "Repubblica della Costa d'Avorio",
+        "common": "Costa d'Avorio"
+      }
+    },
+    "area": 322463
+  },
+  {
+    "name": {
+      "common": "Russia",
+      "official": "Russian Federation"
+    },
+    "cca2": "RU",
+    "cca3": "RUS",
+    "independent": true,
+    "unMember": true,
+    "capital": ["Moscow"],
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "translations": {
+      "ita": {
+        "official": "Federazione russa",
+        "common": "Russia"
+      }
+    },
+    "area": 17098242
+  },
+  {
+    "name": {
+      "common": "Guam",
+      "official": "Guam"
+    },
+    "cca2": "GU",
+    "cca3": "GUM",
+    "independent": false,
+    "unMember": false,
+    "capital": ["Hagåtña"],
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "translations": {
+      "ita": {
+        "official": "Guam",
+        "common": "Guam"
+      }
+    },
+    "area": 549
+  },
+  {
+    "name": {
+      "common": "Palestine",
+      "official": "State of Palestine"
+    },
+    "cca2": "PS",
+    "cca3": "PSE",
+    "independent": false,
+    "unMember": false,
+    "capital": ["Ramallah"],
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "translations": {
+      "ita": {
+        "official": "Stato di Palestina",
+        "common": "Palestina"
+      }
+    },
+    "area": 6220
+  }
+]

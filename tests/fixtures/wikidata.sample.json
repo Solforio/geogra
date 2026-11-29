@@ -1,0 +1,69 @@
+[
+  {
+    "iso3": "ITA",
+    "qid": "Q38",
+    "sitelinks": 400,
+    "population": 59000000,
+    "capitals": [{ "it": "Roma", "en": "Rome" }]
+  },
+  {
+    "iso3": "VAT",
+    "qid": "Q237",
+    "sitelinks": 300,
+    "population": 800,
+    "capitals": [{ "it": "Città del Vaticano", "en": "Vatican City" }]
+  },
+  {
+    "iso3": "TWN",
+    "qid": "Q865",
+    "sitelinks": 250,
+    "population": 23000000,
+    "capitals": [{ "it": "Taipei", "en": "Taipei" }]
+  },
+  {
+    "iso3": "XKX",
+    "qid": "Q1246",
+    "sitelinks": 200,
+    "population": 1700000,
+    "capitals": [{ "it": "Pristina", "en": "Pristina" }]
+  },
+  {
+    "iso3": "ZAF",
+    "qid": "Q258",
+    "sitelinks": 350,
+    "population": 60000000,
+    "capitals": [
+      { "it": "Pretoria", "en": "Pretoria" },
+      { "it": "Città del Capo", "en": "Cape Town" },
+      { "it": "Bloemfontein", "en": "Bloemfontein" }
+    ]
+  },
+  {
+    "iso3": "MMR",
+    "qid": "Q836",
+    "sitelinks": 280,
+    "population": 54000000,
+    "capitals": [{ "it": "Naypyidaw", "en": "Naypyidaw" }]
+  },
+  {
+    "iso3": "CIV",
+    "qid": "Q1008",
+    "sitelinks": 260,
+    "population": 28000000,
+    "capitals": [{ "it": "Yamoussoukro", "en": "Yamoussoukro" }]
+  },
+  {
+    "iso3": "RUS",
+    "qid": "Q159",
+    "sitelinks": 450,
+    "population": 146000000,
+    "capitals": [{ "it": "Mosca", "en": "Moscow" }]
+  },
+  {
+    "iso3": "PSE",
+    "qid": "Q219060",
+    "sitelinks": 240,
+    "population": 5000000,
+    "capitals": [{ "it": "Ramallah", "en": "Ramallah" }]
+  }
+]
