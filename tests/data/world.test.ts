@@ -24,7 +24,10 @@ describe('world.json', () => {
       expect(c.names.it.length, c.id).toBeGreaterThan(0);
       expect(c.names.en.length, c.id).toBeGreaterThan(0);
       expect(c.capitals.length, c.id).toBeGreaterThanOrEqual(1);
-      expect(c.capitals.filter((x) => x.primary), c.id).toHaveLength(1);
+      expect(
+        c.capitals.filter((x) => x.primary),
+        c.id,
+      ).toHaveLength(1);
       for (const cap of c.capitals) {
         expect(cap.names.it.length, c.id).toBeGreaterThan(0);
         expect(cap.names.en.length, c.id).toBeGreaterThan(0);
