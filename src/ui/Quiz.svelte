@@ -17,7 +17,8 @@
     app,
     ensureMap,
     expire,
-    mapReady,
+    delayClock,
+    questionNeedsMap,
     mapState,
     retryMap,
     sessionNeedsMap,
@@ -38,9 +39,9 @@
 
   // Map-dependent sessions wait for the topology; no timer runs or expires meanwhile.
   const needsMap = $derived(sessionNeedsMap(session));
-  const mapBlocked = $derived(needsMap && mapState.status !== 'ready');
+  const mapBlocked = $derived(questionNeedsMap(q) && mapState.status !== 'ready');
   const sessionPool = $derived(filterPool(getAllCountries(), session.config.filter));
-  let clockRestarted = false;
+  let blockedSince: number | null = null;
 
   let typed = $state('');
   let recorded = $state(false);
@@ -57,12 +58,18 @@
   });
   const remaining = $derived(remainingMs(session, now));
 
+  // Start loading as soon as the quiz opens, so the map is usually ready by the first map question.
   $effect(() => {
-    if (!needsMap) return;
-    if (mapState.status === 'idle') void ensureMap();
-    if (mapState.status === 'ready' && !clockRestarted) {
-      clockRestarted = true;
-      mapReady();
+    if (needsMap && mapState.status === 'idle') void ensureMap();
+  });
+  // Time spent waiting for the map on a map question is given back: no timer runs or expires meanwhile.
+  $effect(() => {
+    if (mapBlocked) {
+      blockedSince ??= Date.now();
+    } else if (blockedSince !== null) {
+      const waited = Date.now() - blockedSince;
+      blockedSince = null;
+      delayClock(waited);
       now = Date.now();
     }
   });
@@ -138,6 +145,9 @@
 
 {#if mapBlocked}
   <section class="quiz map-status" aria-live="polite">
+    <p class="progress">
+      {t('quiz.progress', { current: shown + 1, total: session.questions.length })}
+    </p>
     {#if mapState.status === 'error'}
       <p>{t('map.error')}</p>
       <button type="button" class="primary" onclick={() => retryMap()}>{t('map.retry')}</button>

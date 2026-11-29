@@ -34,10 +34,25 @@ export function parseTopology(topo: Topology): WorldMap {
   return { countries, neutral: toFeatures(topo.objects.neutral as GeometryCollection | undefined) };
 }
 
+/** A request that never answers must end in the error state (with Retry), not hang forever. */
+const LOAD_TIMEOUT_MS = 20_000;
+
 async function fetchWorldMap(): Promise<WorldMap> {
-  const res = await fetch(`${import.meta.env.BASE_URL}map/world-50m.topo.json`);
-  if (!res.ok) throw new Error(`Could not load the map (HTTP ${res.status})`);
-  return parseTopology((await res.json()) as Topology);
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), LOAD_TIMEOUT_MS);
+  try {
+    const res = await fetch(`${import.meta.env.BASE_URL}map/world-50m.topo.json`, {
+      signal: controller.signal,
+    });
+    if (!res.ok) throw new Error(`Could not load the map (HTTP ${res.status})`);
+    return parseTopology((await res.json()) as Topology);
+  } catch (e) {
+    if (controller.signal.aborted)
+      throw new Error('Could not load the map (timed out)', { cause: e });
+    throw e;
+  } finally {
+    clearTimeout(timer);
+  }
 }
 
 let loaded: WorldMap | null = null;

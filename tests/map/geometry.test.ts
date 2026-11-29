@@ -79,6 +79,24 @@ describe('real data', () => {
     expect(Math.max(...v.map((p) => p[1]))).toBeGreaterThan(60);
     expect(v.some((p) => p[0] < -154 && p[1] < 25)).toBe(false);
   });
+  test('Italy keeps Sardinia', () => {
+    expect(
+      vertices(main('ITA')).some((v) => v[0] > 8 && v[0] < 9.9 && v[1] > 38.9 && v[1] < 41.2),
+    ).toBe(true);
+  });
+  test('Australia keeps Tasmania', () => {
+    expect(Math.min(...vertices(main('AUS')).map((v) => v[1]))).toBeLessThan(-41);
+  });
+  test('Canada keeps Baffin Island and Newfoundland', () => {
+    const v = vertices(main('CAN'));
+    expect(v.some((p) => p[0] > -80 && p[0] < -62 && p[1] > 65 && p[1] < 72)).toBe(true);
+    expect(v.some((p) => p[0] > -59 && p[0] < -53 && p[1] > 47 && p[1] < 50)).toBe(true);
+  });
+  test('Papua New Guinea keeps New Britain', () => {
+    expect(
+      vertices(main('PNG')).some((p) => p[0] > 148 && p[0] < 152.5 && p[1] < -4 && p[1] > -6.5),
+    ).toBe(true);
+  });
   test.each(['RUS', 'FJI', 'USA', 'IDN', 'ITA', 'JPN'])(
     '%s projects to a finite silhouette',
     (id) => {

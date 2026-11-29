@@ -399,8 +399,10 @@ dialog.card dd {
   border-radius: 0.75rem;
   overflow: hidden;
   background: var(--surface);
-  touch-action: none;
   user-select: none;
+}
+.map.interactive {
+  touch-action: none; /* the card mini-map must not block scrolling */
 }
 .map:focus-visible {
   outline: 3px solid var(--primary);
@@ -420,7 +422,7 @@ dialog.card dd {
   stroke-width: 0.8px;
   vector-effect: non-scaling-stroke;
 }
-.map .country:hover {
+.map .country:not([data-state]):hover {
   fill: var(--border);
 }
 .map .neutral {
@@ -438,7 +440,7 @@ dialog.card dd {
   stroke: var(--primary);
   stroke-width: 1.5px;
   vector-effect: non-scaling-stroke;
-  cursor: pointer;
+  pointer-events: none; /* clicks are resolved in code, so a ring never hides the country beneath */
 }
 .map [data-state='subject'],
 .map .subject {

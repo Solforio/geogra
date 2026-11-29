@@ -103,7 +103,9 @@ export function score(s: QuizSession): { correct: number; total: number } {
   return { correct, total: s.config.suddenDeath ? s.answers.length : s.questions.length };
 }
 
-/** Restarts both clocks (used once the map has loaded, so loading time never counts against the player). */
-export function restartClock(s: QuizSession, now: number): QuizSession {
-  return { ...s, startedAt: now, questionStartedAt: now };
+/** Moves both clocks later by `ms` (time spent waiting for something the player cannot act on, e.g. the map). */
+export function delayClock(s: QuizSession, ms: number): QuizSession {
+  return ms > 0
+    ? { ...s, startedAt: s.startedAt + ms, questionStartedAt: s.questionStartedAt + ms }
+    : s;
 }

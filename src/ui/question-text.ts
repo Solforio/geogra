@@ -77,10 +77,12 @@ export function promptFlagId(q: Question): string | null {
   return null;
 }
 
-/** Id of the country whose silhouette is shown with the prompt, or null. */
+/**
+ * Id of the country whose silhouette is shown with the prompt, or null. It is always the subject: for true/false
+ * the statement names the candidate (as for flags), so the answer depends on the pair.
+ */
 export function promptShapeId(q: Question): string | null {
-  if (q.typeId !== 'shape-to-country') return null;
-  return q.mode === 'boolean' ? (q.candidateId ?? q.subjectId) : q.subjectId;
+  return q.typeId === 'shape-to-country' ? q.subjectId : null;
 }
 
 /** The right answer as text (capital, country or continent name, or True/False). */

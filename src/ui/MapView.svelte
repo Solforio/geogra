@@ -3,7 +3,8 @@
   import type { Country } from '../data/types';
   import { t } from '../i18n/locale.svelte';
   import { moveCursor, type CursorTarget, type Direction } from '../map/cursor';
-  import { nearestRing, resolvePick, ringRadius } from '../map/hit';
+  import { largestPart, mainParts, sphericalCentroid } from '../map/geometry';
+  import { needsRing, nearestRing, resolvePick, ringRadius } from '../map/hit';
   import { clientToMap, fitBounds, identityView, panBy, zoomAt, type View } from '../map/view';
   import type { WorldMap } from '../map/world';
 
@@ -28,6 +29,8 @@
   const H = 420;
   const size = { w: W, h: H };
   const DRAG_THRESHOLD = 5;
+  /** Share of a ring radius that wins over the large country underneath. */
+  const RING_CORE = 0.5;
   const uid = Math.random().toString(36).slice(2, 8); // DOM ids only (not quiz logic)
 
   const projection = geoNaturalEarth1().fitExtent(
@@ -49,8 +52,19 @@
   const infos = $derived.by(() => {
     const out: Record<string, Info> = {};
     for (const [id, f] of world.countries) {
-      const [cx, cy] = path.centroid(f);
-      out[id] = { d: path(f) ?? '', area: path.area(f), cx, cy, bounds: path.bounds(f) };
+      // Spherical centroid and bounds of the main parts: a flat average is wrong across the antimeridian
+      // (Kiribati) and far-flung islands would stretch the bounds (New Zealand, Fiji).
+      const main = mainParts(f);
+      const c = projection(sphericalCentroid(main));
+      let bounds = path.bounds(main);
+      if (bounds[1][0] - bounds[0][0] > 0.6 * W) bounds = path.bounds(largestPart(main));
+      out[id] = {
+        d: path(f) ?? '',
+        area: path.area(f),
+        cx: c ? c[0] : NaN,
+        cy: c ? c[1] : NaN,
+        bounds,
+      };
     }
     return out;
   });
@@ -61,16 +75,17 @@
     pool.flatMap((c) => {
       const info = infos[c.id];
       if (info && Number.isFinite(info.cx))
-        return [{ id: c.id, x: info.cx, y: info.cy, area: info.area }];
+        return [{ id: c.id, x: info.cx, y: info.cy, area: info.area, ring: needsRing(c) }];
       const p = projection([c.latlng[1], c.latlng[0]]);
-      return p ? [{ id: c.id, x: p[0], y: p[1], area: 0 }] : [];
+      return p ? [{ id: c.id, x: p[0], y: p[1], area: 0, ring: needsRing(c) }] : [];
     }),
   );
 
   let view = $state<View>(identityView);
   const rings = $derived(
     spots
-      .map((s) => ({ id: s.id, x: s.x, y: s.y, r: ringRadius(s.area, view.k) }))
+      .filter((s) => s.ring) // only genuine micro-states: mid-size countries must stay clickable all over
+      .map((s) => ({ id: s.id, x: s.x, y: s.y, r: ringRadius(s.area, view.k, pxScale) }))
       .filter((r) => r.r > 0),
   );
   const ringIds = $derived(new Set(rings.map((r) => r.id)));
@@ -79,6 +94,22 @@
   let moves = $state(0);
   let wrapperEl: HTMLDivElement | undefined = $state();
   let svgEl: SVGSVGElement | undefined = $state();
+
+  // Rendered size over viewBox size, so rings are about 8 real pixels on any device.
+  let pxScale = $state(1);
+  $effect(() => {
+    const el = svgEl;
+    if (!el) return;
+    const measure = () => {
+      const w = el.getBoundingClientRect().width;
+      pxScale = w > 0 ? w / W : 1;
+    };
+    measure();
+    if (typeof ResizeObserver === 'undefined') return;
+    const observer = new ResizeObserver(measure);
+    observer.observe(el);
+    return () => observer.disconnect();
+  });
 
   const fmt = (n: number) => String(Math.round(n * 1000) / 1000 + 0);
   const transform = $derived(`translate(${fmt(view.x)} ${fmt(view.y)}) scale(${fmt(view.k)})`);
@@ -99,12 +130,15 @@
   /** The answer for a click: the ring with the nearest centroid if the pointer is inside rings, else the country under it. */
   function pickAt(e: MouseEvent): string | null {
     const point = clientToMap(view, svgEl!.getBoundingClientRect(), size, e.clientX, e.clientY);
-    const id =
-      nearestRing(point, rings) ??
+    const underId =
       (e.target as Element | null)
         ?.closest?.('[data-country-id]')
-        ?.getAttribute('data-country-id') ??
-      null;
+        ?.getAttribute('data-country-id') ?? null;
+    // Over a country without a ring only the inner half of a micro-state ring counts: clicking Italy
+    // near San Marino must not become San Marino. Over the sea or another ringed entity the full ring counts.
+    const bigUnder = underId !== null && !ringIds.has(underId);
+    const candidates = bigUnder ? rings.map((r) => ({ ...r, r: r.r * RING_CORE })) : rings;
+    const id = nearestRing(point, candidates) ?? underId;
     return id ? resolvePick(id, pool) : null;
   }
 
@@ -304,9 +338,10 @@
   <!-- svelte-ignore a11y_no_noninteractive_tabindex -->
   <div
     class="map"
+    class:interactive
     role={interactive ? 'application' : 'img'}
     aria-label={t('map.label')}
-    aria-describedby="map-help-{uid}"
+    aria-describedby={interactive ? `map-help-${uid}` : undefined}
     tabindex={interactive ? 0 : -1}
     bind:this={wrapperEl}
     {onkeydown}
@@ -357,7 +392,9 @@
       </g>
     </svg>
   </div>
-  <p id="map-help-{uid}" class="map-help">{t('map.instructions')}</p>
+  {#if interactive}
+    <p id="map-help-{uid}" class="map-help">{t('map.instructions')}</p>
+  {/if}
   <!-- Announces only that a region is selected, never its name (that would give the answer away). -->
   <div class="sr-only" aria-live="polite">
     {cursor ? t('map.regionSelected') : ''}{moves % 2 ? '​' : ''}

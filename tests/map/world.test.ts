@@ -89,6 +89,33 @@ describe('loadWorldMap', () => {
     );
     await expect(loadWorldMap()).rejects.toThrow(/404/);
   });
+  test('a request that never answers is aborted after 20 seconds and can be retried', async () => {
+    vi.useFakeTimers();
+    try {
+      const hang = vi.fn(
+        (_url: unknown, init?: RequestInit) =>
+          new Promise<Response>((_resolve, reject) => {
+            init?.signal?.addEventListener('abort', () =>
+              reject(new DOMException('aborted', 'AbortError')),
+            );
+          }),
+      );
+      vi.stubGlobal('fetch', hang);
+      const failing = loadWorldMap();
+      const assertion = expect(failing).rejects.toThrow(/timed out/i);
+      await vi.advanceTimersByTimeAsync(20_000);
+      await assertion;
+      expect(isWorldMapLoaded()).toBe(false);
+      vi.stubGlobal(
+        'fetch',
+        vi.fn(async () => ok()),
+      );
+      const world = await loadWorldMap();
+      expect(world.countries.has('ITA')).toBe(true);
+    } finally {
+      vi.useRealTimers();
+    }
+  });
   test('a custom loader replaces the network (tests)', async () => {
     const custom = { countries: new Map(), neutral: [] };
     setWorldMapLoader(async () => custom);

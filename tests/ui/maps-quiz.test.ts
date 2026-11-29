@@ -10,7 +10,7 @@ import { getCountry } from '../../src/data';
 import { countryName, translate } from '../../src/i18n';
 import { setLocale } from '../../src/i18n/locale.svelte';
 import { setWorldMapLoader } from '../../src/map/world';
-import { promptText } from '../../src/ui/question-text';
+import { promptShapeId, promptText } from '../../src/ui/question-text';
 import { app, mapState, settingsState, startQuizWith } from '../../src/ui/state.svelte';
 import { syntheticWorld } from '../fixtures/synthetic-map';
 
@@ -256,6 +256,88 @@ describe('prompt texts', () => {
     expect(promptText(b({ typeId: 'shape-to-country', candidateId: 'FRA' }), 'en')).toBe(
       'Is this the shape of France?',
     );
+  });
+});
+
+describe('boolean shape questions', () => {
+  test('the statement names the candidate and the silhouette shown is the subject (so true/false is consistent)', () => {
+    const q = {
+      id: 'x',
+      typeId: 'shape-to-country',
+      mode: 'boolean',
+      subjectId: 'ITA',
+      candidateId: 'FRA',
+      expected: false,
+      correctId: 'ITA',
+      promptKind: 'shape',
+      optionKind: 'country',
+      optionIds: [],
+    } as Question;
+    expect(promptShapeId(q)).toBe('ITA');
+    expect(promptText(q, 'it')).toBe('Questa è la sagoma di Francia?');
+  });
+});
+
+describe('mixed sessions and returning to a quiz', () => {
+  const twoQuestions = async (over: Partial<QuizSettings> = {}) => {
+    const config = { ...settings(over), seed: 'mixed' };
+    const questions: Question[] = [
+      {
+        id: '0:continent-of:ITA',
+        typeId: 'continent-of',
+        subjectId: 'ITA',
+        promptKind: 'country',
+        optionKind: 'continent',
+        mode: 'mcq',
+        optionIds: ['europe', 'asia', 'africa', 'oceania'],
+        correctId: 'europe',
+      },
+      {
+        id: '1:locate-on-map:FRA',
+        typeId: 'locate-on-map',
+        subjectId: 'FRA',
+        promptKind: 'country',
+        optionKind: 'country',
+        mode: 'map',
+        optionIds: [],
+        correctId: 'FRA',
+      },
+    ];
+    app.session = createSession(config, questions, Date.now());
+    const view = render(App);
+    await goTo('#/quiz');
+    await flush();
+    return view;
+  };
+
+  test('when the map fails, the questions that do not need it still work; the map question shows the error', async () => {
+    setWorldMapLoader(async () => {
+      throw new Error('offline');
+    });
+    const { container } = await twoQuestions();
+    expect(container.querySelectorAll('[data-option-id]')).toHaveLength(4);
+    await fireEvent.click(container.querySelector('[data-option-id="europe"]')!);
+    expect(status().textContent).toContain('Corretto');
+    await fireEvent.click(screen.getByRole('button', { name: 'Avanti' }));
+    expect(screen.getByText('Non riesco a caricare la mappa.')).toBeTruthy();
+    setWorldMapLoader(async () => syntheticWorld());
+    await fireEvent.click(screen.getByRole('button', { name: 'Riprova' }));
+    await flush();
+    expect(container.querySelectorAll('path[data-country-id]').length).toBeGreaterThan(0);
+  });
+  test('the clocks are not reset when the player leaves and comes back', async () => {
+    vi.useFakeTimers();
+    vi.setSystemTime(T0);
+    render(App);
+    startQuizWith(settings({ ...locate, timer: { mode: 'perQuestion', seconds: 20 } }), 'back');
+    await advance(0);
+    await advance(8_000);
+    const before = { s: app.session!.startedAt, q: app.session!.questionStartedAt };
+    await goTo('#/');
+    await goTo('#/quiz');
+    await advance(0);
+    expect(app.session!.startedAt).toBe(before.s);
+    expect(app.session!.questionStartedAt).toBe(before.q);
   });
 });
 

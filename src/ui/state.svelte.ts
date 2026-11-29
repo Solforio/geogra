@@ -2,13 +2,13 @@ import { buildQuiz, type QuizConfig } from '../core/quiz/engine';
 import {
   createSession,
   expireTotal,
-  restartClock,
+  delayClock as shiftSessionClock,
   startQuestion,
   submitAnswer,
   submitTimeout,
   type QuizSession,
 } from '../core/quiz/session';
-import type { QuestionTypeId } from '../core/questions/types';
+import type { Question, QuestionTypeId } from '../core/questions/types';
 import { defaultSettings, normalizeSettings, type QuizSettings } from '../core/quiz/settings';
 import { loadWorldMap, type WorldMap } from '../map/world';
 import { navigate } from './router.svelte';
@@ -81,6 +81,7 @@ export const mapState = $state<{
 });
 
 const MAP_TYPES = new Set<string>(['shape-to-country', 'locate-on-map']);
+export const questionNeedsMap = (q: Question): boolean => MAP_TYPES.has(q.typeId);
 export const sessionNeedsMap = (s: QuizSession): boolean =>
   s.questions.some((q) => MAP_TYPES.has(q.typeId));
 
@@ -101,7 +102,7 @@ export function retryMap(): Promise<void> {
   return ensureMap();
 }
 
-/** The map is on screen: timers start now, so the loading time never counts against the player. */
-export function mapReady(): void {
-  if (app.session) app.session = restartClock(app.session, Date.now());
+/** The player waited `ms` for the map: neither timer may run during that time. */
+export function delayClock(ms: number): void {
+  if (app.session) app.session = shiftSessionClock(app.session, ms);
 }

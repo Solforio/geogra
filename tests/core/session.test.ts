@@ -6,7 +6,7 @@ import {
   expireTotal,
   isFinished,
   remainingMs,
-  restartClock,
+  delayClock,
   score,
   startQuestion,
   submitAnswer,
@@ -167,15 +167,19 @@ describe('remainingMs', () => {
   });
 });
 
-describe('restartClock', () => {
-  test('sets both timestamps and keeps answers and config', () => {
+describe('delayClock', () => {
+  test('moves both timestamps later by the waited time and keeps answers and config', () => {
     const { session, questions } = make({ timer: { mode: 'total', seconds: 60 } }, 1000);
     const answered = submitAnswer(session, questions[0].correctId, 10, questions[0].id);
-    const restarted = restartClock(answered, 9000);
-    expect(restarted.startedAt).toBe(9000);
-    expect(restarted.questionStartedAt).toBe(9000);
-    expect(restarted.answers).toBe(answered.answers);
-    expect(restarted.config).toBe(answered.config);
-    expect(remainingMs(restarted, 9000)).toBe(60_000);
+    const delayed = delayClock(answered, 40_000);
+    expect(delayed.startedAt).toBe(41_000);
+    expect(delayed.questionStartedAt).toBe(41_000);
+    expect(delayed.answers).toBe(answered.answers);
+    expect(delayed.config).toBe(answered.config);
+    expect(remainingMs(delayed, 41_000)).toBe(60_000);
+  });
+  test('a zero delay changes nothing', () => {
+    const { session } = make();
+    expect(delayClock(session, 0)).toEqual(session);
   });
 });

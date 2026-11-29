@@ -4,17 +4,22 @@ import type { Country } from '../data/types';
 const MIN_SCREEN_RADIUS = 8;
 const MAX_SCREEN_RADIUS = 16;
 
+/** Only entities smaller than this (real area, km2) or without a polygon get a marker ring. */
+export const RING_MAX_AREA_KM2 = 2000;
+export const needsRing = (c: Country): boolean => !c.hasShape || c.area < RING_MAX_AREA_KM2;
+
 /** On-screen radius of a marker ring: 8 px at zoom 1, growing with zoom up to 16 px. */
 const screenRadius = (k: number) => Math.min(MAX_SCREEN_RADIUS, MIN_SCREEN_RADIUS + 2 * (k - 1));
 
 /**
- * Radius in map units of the ring drawn for a tiny entity; 0 when the shape is already bigger than the ring
- * would be on screen (so only micro-states and small islands get rings).
+ * Radius in map (viewBox) units of the ring drawn for a tiny entity; 0 when the shape is already bigger than the
+ * ring would be on screen. `scale` is the rendered size of the map over its viewBox size, so the ring is about
+ * 8 real screen pixels whatever the device width.
  */
-export function ringRadius(projectedAreaPx2: number, k: number): number {
+export function ringRadius(projectedAreaPx2: number, k: number, scale = 1): number {
   const s = screenRadius(k);
-  if (projectedAreaPx2 * k * k >= Math.PI * s * s) return 0;
-  return s / k;
+  if (projectedAreaPx2 * k * k * scale * scale >= Math.PI * s * s) return 0;
+  return s / (k * scale);
 }
 
 /** Among the rings that contain the point, the one with the nearest centroid; null when none does. */

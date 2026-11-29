@@ -3,7 +3,8 @@ import { cleanup, fireEvent, render, screen } from '@testing-library/svelte';
 import { afterEach, describe, expect, test, vi } from 'vitest';
 import { getAllCountries, getCountries } from '../../src/data';
 import MapView from '../../src/ui/MapView.svelte';
-import { syntheticWorld } from '../fixtures/synthetic-map';
+import { geoNaturalEarth1 } from 'd3-geo';
+import { realWorld, syntheticWorld } from '../fixtures/synthetic-map';
 
 afterEach(() => cleanup());
 
@@ -249,5 +250,99 @@ describe('initial view', () => {
     const { container, onpick } = mount({ pool: europe });
     await fireEvent.click(countryPath(container, 'ITA'), { clientX: 0, clientY: 0 });
     expect(onpick).toHaveBeenCalledWith('ITA');
+  });
+});
+
+describe('rings only for genuine micro-states', () => {
+  test('mid-size countries never get a ring, even when they look small on the map', () => {
+    const { container } = mount();
+    for (const id of ['DEU', 'SVN', 'BEL', 'PRT']) expect(ring(container, id), id).toBeNull();
+    for (const id of ['VAT', 'SMR', 'MCO', 'KIR']) expect(ring(container, id), id).toBeTruthy();
+  });
+  test('ring size follows the rendered scale: about 8 screen px on a narrow map', () => {
+    const spy = vi.spyOn(Element.prototype, 'getBoundingClientRect').mockReturnValue({
+      left: 0,
+      top: 0,
+      right: 400,
+      bottom: 210,
+      width: 400,
+      height: 210,
+      x: 0,
+      y: 0,
+      toJSON: () => ({}),
+    } as DOMRect);
+    try {
+      const { container } = mount();
+      const r = Number(ring(container, 'VAT').getAttribute('r'));
+      expect(r * 0.5).toBeCloseTo(8, 0);
+    } finally {
+      spy.mockRestore();
+    }
+  });
+});
+
+describe('real geography', () => {
+  const real = realWorld();
+  const europe = sovereign.filter((c) => c.continent === 'europe');
+  const projection = geoNaturalEarth1().fitExtent(
+    [
+      [4, 4],
+      [796, 416],
+    ],
+    { type: 'Sphere' },
+  );
+  const clientAt = (container: HTMLElement, lon: number, lat: number) => {
+    const [px, py] = projection([lon, lat])!;
+    const m = /translate\(([-\d.]+) ([-\d.]+)\) scale\(([\d.]+)\)/.exec(transform(container))!;
+    return { clientX: Number(m[1]) + Number(m[3]) * px, clientY: Number(m[2]) + Number(m[3]) * py };
+  };
+
+  test.each([
+    ['ITA', 'Florence', 11.25, 43.77],
+    ['ITA', 'Turin', 7.69, 45.07],
+    ['ITA', 'Palermo', 13.36, 38.11],
+    ['ITA', 'Milan', 9.19, 45.46],
+    ['ITA', 'Naples', 14.27, 40.85],
+    ['ITA', 'Bari', 16.87, 41.12],
+    ['FRA', 'Paris', 2.35, 48.86],
+    ['DEU', 'Berlin', 13.4, 52.52],
+    ['AUT', 'Vienna', 16.37, 48.2],
+    ['HRV', 'Zagreb', 15.98, 45.8],
+  ])('on the Europe map a click on %s (%s) answers that country', async (id, _city, lon, lat) => {
+    const onpick = vi.fn();
+    const { container } = render(MapView, { props: { world: real, pool: europe, onpick } });
+    await fireEvent.click(countryPath(container, id), clientAt(container, lon, lat));
+    expect(onpick).toHaveBeenCalledWith(id);
+  });
+  test('a click on Rome itself is the Vatican ring (documented: it is the Vatican)', async () => {
+    const onpick = vi.fn();
+    const { container } = render(MapView, { props: { world: real, pool: europe, onpick } });
+    await fireEvent.click(countryPath(container, 'ITA'), clientAt(container, 12.45, 41.9));
+    expect(onpick).toHaveBeenCalledWith('VAT');
+  });
+  test('Kiribati ring sits in the Pacific, not on the other side of the map', () => {
+    const { container } = render(MapView, { props: { world: real, pool: sovereign } });
+    expect(Number(ring(container, 'KIR').getAttribute('cx'))).toBeLessThan(100);
+  });
+  test.each(['KIR', 'FJI', 'NZL'])(
+    'feedback zooms in on %s instead of showing the whole world',
+    async (id) => {
+      const { container, rerender } = render(MapView, { props: { world: real, pool: sovereign } });
+      expect(scaleOf(container)).toBe(1);
+      await rerender({ world: real, pool: sovereign, focusId: id });
+      expect(scaleOf(container)).toBeGreaterThan(2);
+    },
+  );
+});
+
+describe('non-interactive mini-map', () => {
+  test('has no instructions and does not capture touch gestures', () => {
+    const { container } = mount({ interactive: false });
+    expect(container.querySelector('.map-help')).toBeNull();
+    expect(container.querySelector('.map')!.classList.contains('interactive')).toBe(false);
+  });
+  test('the interactive map is marked interactive', () => {
+    const { container } = mount();
+    expect(container.querySelector('.map')!.classList.contains('interactive')).toBe(true);
   });
 });
