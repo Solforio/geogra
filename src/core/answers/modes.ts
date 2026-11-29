@@ -8,6 +8,7 @@ const ALL: AnswerModeId[] = ['mcq', 'typed', 'boolean'];
 
 /** Which answer modes can be used with a question type (typed needs a text answer, so not for flags as answers). */
 export function compatibleModes(typeId: QuestionTypeId): AnswerModeId[] {
+  if (typeId === 'locate-on-map') return ['map'];
   return typeId === 'country-to-flag' ? ALL.filter((m) => m !== 'typed') : [...ALL];
 }
 
@@ -19,6 +20,7 @@ export function validateAnswer(
 ): boolean {
   switch (q.mode) {
     case 'mcq':
+    case 'map':
       return given === q.correctId;
     case 'boolean':
       return (given === 'true' || given === 'false') && (given === 'true') === q.expected;

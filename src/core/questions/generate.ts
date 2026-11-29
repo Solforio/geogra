@@ -103,7 +103,7 @@ export function generateQuestion(
     correctId: subject.id,
   };
 
-  if (mode === 'typed') return { ...base, optionIds: [] };
+  if (mode === 'typed' || mode === 'map') return { ...base, optionIds: [] };
 
   if (mode === 'boolean') {
     // A true statement half of the time; otherwise a plausible (same region first) wrong candidate.

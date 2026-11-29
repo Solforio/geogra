@@ -118,5 +118,11 @@
   "quiz.statement.continent": "Is {country} in {continent}?",
   "quiz.statement.neighbor": "Does {country} border {other}?",
   "config.type.continentOf": "Country → continent",
-  "config.type.neighborOf": "Neighbors"
+  "config.type.neighborOf": "Neighbors",
+  "quiz.question.shapeToCountry": "Which country has this shape?",
+  "quiz.question.locate": "Click {country} on the map",
+  "quiz.statement.shape": "Is this the shape of {country}?",
+  "config.type.shapeToCountry": "Shape → country",
+  "config.type.locate": "Click on the map",
+  "config.mode.map": "Click on the map"
 }

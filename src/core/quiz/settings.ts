@@ -28,10 +28,12 @@ const TYPE_IDS: QuestionTypeId[] = [
   'country-to-flag',
   'continent-of',
   'neighbor-of',
+  'shape-to-country',
+  'locate-on-map',
 ];
 /** The default selection stays the four original types; map-free extras are opt-in. */
 const DEFAULT_TYPE_IDS: QuestionTypeId[] = TYPE_IDS.slice(0, 4);
-const MODE_IDS: AnswerModeId[] = ['mcq', 'typed', 'boolean'];
+const MODE_IDS: AnswerModeId[] = ['mcq', 'typed', 'boolean', 'map'];
 const CONTINENTS: Continent[] = [
   'africa',
   'asia',

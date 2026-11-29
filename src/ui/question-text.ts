@@ -29,6 +29,10 @@ export function promptText(q: Question, locale: Locale): string {
           country: countryName(subject, locale),
           continent: translate(locale, `continent.${candidate}`),
         });
+      case 'shape-to-country':
+        return translate(locale, 'quiz.statement.shape', { country: name(candidate) });
+      case 'locate-on-map':
+        return translate(locale, 'quiz.question.locate', { country: countryName(subject, locale) });
       case 'neighbor-of':
         return translate(locale, 'quiz.statement.neighbor', {
           country: countryName(subject, locale),
@@ -55,6 +59,10 @@ export function promptText(q: Question, locale: Locale): string {
       return translate(locale, 'quiz.question.continentOf', {
         country: countryName(subject, locale),
       });
+    case 'shape-to-country':
+      return translate(locale, 'quiz.question.shapeToCountry');
+    case 'locate-on-map':
+      return translate(locale, 'quiz.question.locate', { country: countryName(subject, locale) });
     case 'neighbor-of':
       return translate(locale, 'quiz.question.neighborOf', {
         country: countryName(subject, locale),
@@ -67,6 +75,12 @@ export function promptFlagId(q: Question): string | null {
   if (q.typeId === 'flag-to-country') return q.subjectId;
   if (q.typeId === 'country-to-flag' && q.mode === 'boolean') return q.candidateId ?? q.subjectId;
   return null;
+}
+
+/** Id of the country whose silhouette is shown with the prompt, or null. */
+export function promptShapeId(q: Question): string | null {
+  if (q.typeId !== 'shape-to-country') return null;
+  return q.mode === 'boolean' ? (q.candidateId ?? q.subjectId) : q.subjectId;
 }
 
 /** The right answer as text (capital, country or continent name, or True/False). */

@@ -12,6 +12,9 @@ const sameNameAsCountry = (c: Country) => {
 const hasCapital = (c: Country) => c.capitals.length > 0 && !sameNameAsCountry(c);
 const always = isFlagUnique;
 
+/** Silhouettes of smaller entities are unrecognizable, so shape questions skip them. */
+export const SHAPE_MIN_AREA = 2000;
+
 export const questionTypes: Record<QuestionTypeId, QuestionType> = {
   'capital-of': {
     id: 'capital-of',
@@ -41,6 +44,19 @@ export const questionTypes: Record<QuestionTypeId, QuestionType> = {
     id: 'continent-of',
     promptKind: 'country',
     optionKind: 'continent',
+    eligible: () => true,
+  },
+  'shape-to-country': {
+    id: 'shape-to-country',
+    promptKind: 'shape',
+    optionKind: 'country',
+    eligible: (c) => c.hasShape && c.area >= SHAPE_MIN_AREA,
+  },
+  'locate-on-map': {
+    id: 'locate-on-map',
+    promptKind: 'country',
+    optionKind: 'country',
+    // Every entity has coordinates, so even polygon-less Gibraltar can be located (ring marker).
     eligible: () => true,
   },
   'neighbor-of': {

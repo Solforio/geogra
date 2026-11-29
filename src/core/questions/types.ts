@@ -6,12 +6,14 @@ export type QuestionTypeId =
   | 'flag-to-country'
   | 'country-to-flag'
   | 'continent-of'
-  | 'neighbor-of';
+  | 'neighbor-of'
+  | 'shape-to-country'
+  | 'locate-on-map';
 
-export type AnswerModeId = 'mcq' | 'typed' | 'boolean';
+export type AnswerModeId = 'mcq' | 'typed' | 'boolean' | 'map';
 
 /** What a prompt or an option shows; resolved to text/image by the UI per locale. */
-export type Kind = 'country' | 'capital' | 'flag' | 'continent';
+export type Kind = 'country' | 'capital' | 'flag' | 'continent' | 'shape';
 
 export interface QuestionType {
   id: QuestionTypeId;

@@ -118,5 +118,11 @@
   "quiz.statement.continent": "{country} si trova in {continent}?",
   "quiz.statement.neighbor": "{country} confina con {other}?",
   "config.type.continentOf": "Stato → continente",
-  "config.type.neighborOf": "Confinanti"
+  "config.type.neighborOf": "Confinanti",
+  "quiz.question.shapeToCountry": "Di quale stato è questa sagoma?",
+  "quiz.question.locate": "Clicca {country} sulla mappa",
+  "quiz.statement.shape": "Questa è la sagoma di {country}?",
+  "config.type.shapeToCountry": "Sagoma → stato",
+  "config.type.locate": "Clic sulla mappa",
+  "config.mode.map": "Clic sulla mappa"
 }
