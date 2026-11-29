@@ -1,1 +1,5 @@
-<h1>GeoGra</h1>
+<script lang="ts">
+  const title = 'GeoGra';
+</script>
+
+<h1>{title}</h1>
