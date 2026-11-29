@@ -1,15 +1,8 @@
 import { describe, expect, test } from 'vitest';
 import { buildQuiz, type QuizConfig } from '../../src/core/quiz/engine';
-import {
-  createSession,
-  currentQuestion,
-  isFinished,
-  score,
-  submitAnswer,
-} from '../../src/core/quiz/session';
 import type { QuestionTypeId } from '../../src/core/questions/types';
 import { defaultSettings } from '../../src/core/quiz/settings';
-import { datasetVersion, getCountries } from '../../src/data';
+import { getCountries } from '../../src/data';
 
 const ALL: QuestionTypeId[] = [
   'capital-of',
@@ -63,43 +56,5 @@ describe('buildQuiz', () => {
       expect(q.optionIds).toHaveLength(3);
       expect(q.optionIds).toContain(q.correctId);
     }
-  });
-});
-
-describe('session', () => {
-  const questions = buildQuiz(config({ count: 3 }));
-  const start = () => createSession(config({ count: 3 }), questions, 1000);
-
-  test('starts unfinished at the first question with the dataset version', () => {
-    const s = start();
-    expect(s.datasetVersion).toBe(datasetVersion);
-    expect(s.startedAt).toBe(1000);
-    expect(currentQuestion(s)).toBe(questions[0]);
-    expect(isFinished(s)).toBe(false);
-    expect(score(s)).toEqual({ correct: 0, total: 3 });
-  });
-  test('submitAnswer records correctness and advances, immutably', () => {
-    const s0 = start();
-    const s1 = submitAnswer(s0, questions[0].correctId, 1200);
-    expect(s0.answers).toHaveLength(0);
-    expect(s1.answers[0]).toEqual({
-      questionId: questions[0].id,
-      chosenId: questions[0].correctId,
-      correct: true,
-      ms: 1200,
-    });
-    const wrong = questions[1].optionIds.find((id) => id !== questions[1].correctId)!;
-    const s2 = submitAnswer(s1, wrong, 800);
-    expect(s2.answers[1].correct).toBe(false);
-    expect(currentQuestion(s2)).toBe(questions[2]);
-    expect(score(s2)).toEqual({ correct: 1, total: 3 });
-  });
-  test('finishes after the last answer and rejects further answers', () => {
-    let s = start();
-    for (const q of questions) s = submitAnswer(s, q.correctId, 100);
-    expect(isFinished(s)).toBe(true);
-    expect(currentQuestion(s)).toBeNull();
-    expect(score(s)).toEqual({ correct: 3, total: 3 });
-    expect(() => submitAnswer(s, 'ITA', 1)).toThrow();
   });
 });

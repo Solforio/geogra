@@ -24,8 +24,8 @@ export function startQuiz(kind: QuizKind, seed: string = randomSeed()): void {
   navigate('/quiz');
 }
 
-export function answer(chosenId: string, ms: number): void {
-  if (app.session) app.session = submitAnswer(app.session, chosenId, ms);
+export function answer(given: string, ms: number, questionId: string): void {
+  if (app.session) app.session = submitAnswer(app.session, given, ms, questionId);
 }
 
 export function reset(): void {

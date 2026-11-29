@@ -28,7 +28,7 @@
         <li data-mistake>
           <strong>{countryName(getCountry(q.subjectId), localeState.current)}</strong>
           <span>
-            {t('summary.yourAnswer')}: <OptionLabel kind={q.optionKind} id={a.chosenId} named />
+            {t('summary.yourAnswer')}: <OptionLabel kind={q.optionKind} id={a.given!} named />
           </span>
           <span>
             {t('summary.correctAnswer')}: <OptionLabel kind={q.optionKind} id={q.correctId} named />

@@ -45,7 +45,7 @@
 
   async function choose(id: string) {
     if (record) return;
-    answer(id, Math.round(performance.now() - startedAt));
+    answer(id, Math.round(performance.now() - startedAt), q.id);
     await tick();
     statusEl?.focus();
   }
@@ -78,14 +78,14 @@
         data-option-id={id}
         disabled={!!record}
         class:correct={!!record && id === q.correctId}
-        class:wrong={!!record && id === record.chosenId && !record.correct}
+        class:wrong={!!record && id === record.given && !record.correct}
         aria-label={q.optionKind === 'flag' ? t('quiz.optionFlag', { n: i + 1 }) : undefined}
         onclick={() => choose(id)}
       >
         <OptionLabel kind={q.optionKind} {id} />
         {#if record && id === q.correctId}
           <span class="mark" aria-hidden="true">✓</span>
-        {:else if record && id === record.chosenId}
+        {:else if record && id === record.given}
           <span class="mark" aria-hidden="true">✗</span>
         {/if}
       </button>
