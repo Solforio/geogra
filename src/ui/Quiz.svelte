@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { tick } from 'svelte';
+  import { onMount, tick } from 'svelte';
   import { isFinished, remainingMs } from '../core/quiz/session';
   import { localeState, t } from '../i18n/locale.svelte';
   import Countdown from './Countdown.svelte';
@@ -49,6 +49,8 @@
   const locale = $derived(localeState.current);
   const flagId = $derived(promptFlagId(q));
   const correctText = $derived(correctAnswerText(q, locale));
+
+  onMount(() => headingEl?.focus());
 
   async function submit(given: string) {
     if (record || finished) return;

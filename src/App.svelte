@@ -9,6 +9,10 @@
   import { app } from './ui/state.svelte';
   import Summary from './ui/Summary.svelte';
 
+  $effect(() => {
+    document.title = t('app.documentTitle');
+  });
+
   // Deep links / reloads without an active session go back to the right screen.
   // Redirects replace the history entry so the Back button is never trapped.
   $effect(() => {

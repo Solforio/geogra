@@ -316,3 +316,67 @@ button[aria-pressed='true'] {
   display: flex;
   gap: 0.6rem;
 }
+
+.rows {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 0.6rem;
+  margin: 0 0 1.5rem;
+}
+.rows li {
+  display: grid;
+  gap: 0.25rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  padding: 0.7rem 0.9rem;
+}
+.rows li[data-mistake] {
+  border-color: var(--bad);
+}
+.rows .row-head {
+  display: flex;
+  gap: 0.5rem;
+  margin: 0;
+  font-weight: 600;
+}
+.rows .flag {
+  width: 4rem;
+  margin: 0.2rem 0;
+}
+.rows button {
+  justify-self: start;
+  min-height: 2.25rem;
+  padding: 0.25rem 0.8rem;
+}
+dialog.card {
+  max-width: min(32rem, 92vw);
+  background: var(--surface);
+  color: var(--text);
+  border: 2px solid var(--border);
+  border-radius: 1rem;
+  padding: 1rem 1.25rem;
+}
+dialog.card::backdrop {
+  background: rgb(0 0 0 / 0.5);
+}
+dialog.card h3 {
+  margin: 0;
+}
+dialog.card .other-name {
+  color: var(--muted);
+  margin: 0 0 0.5rem;
+}
+dialog.card dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.25rem 0.8rem;
+  margin: 0.75rem 0 1rem;
+}
+dialog.card dt {
+  font-weight: 700;
+}
+dialog.card dd {
+  margin: 0;
+}
