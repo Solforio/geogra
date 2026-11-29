@@ -70,7 +70,10 @@ async function main() {
       ?item wikibase:sitelinks ?sl .
       OPTIONAL { ?item wdt:P1082 ?pop }
     }`)
-  ).map((r) => ({ ...r, iso3: { value: qidToIso.get(qidOf(r.item.value))! } }));
+  ).map((r): Record<string, { value: string }> => ({
+    ...r,
+    iso3: { value: qidToIso.get(qidOf(r.item.value))! },
+  }));
   const itemRows = [...rows1, ...rows2];
 
   // One item per ISO3: highest sitelinks wins (drops "Kingdom of …" duplicates), ties -> lowest QID.
