@@ -6,6 +6,7 @@ import App from '../../src/App.svelte';
 import { buildQuiz } from '../../src/core/quiz/engine';
 import { createSession } from '../../src/core/quiz/session';
 import { getCountry } from '../../src/data';
+import { capitalName, countryName } from '../../src/i18n';
 import { setLocale } from '../../src/i18n/locale.svelte';
 import { app, startQuiz } from '../../src/ui/state.svelte';
 
@@ -81,16 +82,31 @@ describe('quiz flow', () => {
       [...container.querySelectorAll('[data-option-id]')].map((e) =>
         e.getAttribute('data-option-id'),
       );
-    const q0 = app.session!.questions[0];
-    await fireEvent.click(optionButton(container, q0.correctId));
-    await fireEvent.click(screen.getByRole('button', { name: 'Avanti' }));
+    for (let i = 0; i < 2; i++) {
+      await fireEvent.click(optionButton(container, app.session!.questions[i].correctId));
+      await fireEvent.click(screen.getByRole('button', { name: 'Avanti' }));
+    }
+    const q = app.session!.questions[2];
+    const subject = getCountry(q.subjectId);
+    const label = (kind: string, id: string, l: 'it' | 'en') =>
+      kind === 'capital' ? capitalName(getCountry(id), l) : countryName(getCountry(id), l);
     const before = ids();
     const sessionBefore = app.session;
-    setLocale('en');
-    await tick();
+    expect(optionButton(container, q.correctId).textContent).toContain(
+      label(q.optionKind, q.correctId, 'it'),
+    );
+    // Switch through the real UI (the toggle must be reachable mid-quiz).
+    await fireEvent.click(screen.getByRole('button', { name: 'English' }));
     expect(ids()).toEqual(before);
     expect(app.session).toBe(sessionBefore);
-    expect(screen.getByText('Question 2 of 10')).toBeTruthy();
+    expect(screen.getByText('Question 3 of 10')).toBeTruthy();
+    expect(optionButton(container, q.correctId).textContent).toContain(
+      label(q.optionKind, q.correctId, 'en'),
+    );
+    const prompt = container.querySelector('h2')!.textContent!;
+    expect(prompt).toContain(
+      q.promptKind === 'capital' ? capitalName(subject, 'en') : countryName(subject, 'en'),
+    );
   });
 
   test('flag question image is lazy and its alt does not reveal the country', async () => {
@@ -118,6 +134,21 @@ describe('routing guards', () => {
     await goTo(hash);
     await waitFor(() => expect(location.hash).toBe('#/'));
     expect(screen.getByRole('button', { name: 'Capitali' })).toBeTruthy();
+  });
+  test('guard redirects replace history instead of pushing (no back-button trap)', async () => {
+    render(App);
+    location.hash = '#/summary';
+    const lengthAfterVisit = history.length;
+    window.dispatchEvent(new HashChangeEvent('hashchange'));
+    await waitFor(() => expect(location.hash).toBe('#/'));
+    expect(history.length).toBe(lengthAfterVisit);
+  });
+  test('#/summary with an unfinished session redirects to #/quiz', async () => {
+    const config = { seed: 's', typeIds: ['capital-of' as const], count: 3, optionCount: 4 };
+    app.session = createSession(config, buildQuiz(config), Date.now());
+    render(App);
+    await goTo('#/summary');
+    await waitFor(() => expect(location.hash).toBe('#/quiz'));
   });
   test('unknown hash shows home', async () => {
     render(App);

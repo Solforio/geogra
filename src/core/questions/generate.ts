@@ -10,8 +10,10 @@ export function generateQuestion(
   optionCount: number,
   rng: Rng,
 ): Omit<Question, 'id'> {
-  const wanted = Math.min(optionCount, pool.length);
-  const distractors = pickDistractors(subject, pool, wanted - 1, type.optionKind, rng);
+  // Options must also have the field this type needs (e.g. a capital): skip ineligible countries.
+  const candidates = pool.filter(type.eligible);
+  const wanted = Math.min(optionCount, candidates.length);
+  const distractors = pickDistractors(subject, candidates, wanted - 1, type.optionKind, rng);
   return {
     typeId: type.id,
     subjectId: subject.id,

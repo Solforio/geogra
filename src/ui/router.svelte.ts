@@ -14,7 +14,12 @@ if (typeof window !== 'undefined') {
   });
 }
 
-export function navigate(path: Path): void {
-  location.hash = path;
+/**
+ * User-initiated navigation pushes a history entry; guard redirects pass `replace: true`
+ * so the Back button never bounces the user off an invalid route.
+ */
+export function navigate(path: Path, opts: { replace?: boolean } = {}): void {
+  if (opts.replace) history.replaceState(null, '', `#${path}`);
+  else location.hash = path;
   router.path = path;
 }

@@ -86,6 +86,15 @@ describe('generateQuestion', () => {
     expect(q.optionIds).not.toContain('AAA');
     expect(new Set(q.optionIds).size).toBe(q.optionIds.length);
   });
+  test('countries ineligible for the type (no capital) are never offered as options', () => {
+    const italy = getCountry('ITA');
+    const noCapital = { ...clone(italy, 'ZZZ'), capitals: [] };
+    const p = [italy, noCapital, getCountry('ESP'), getCountry('GRC'), getCountry('PRT')];
+    for (let s = 0; s < 30; s++) {
+      const q = generateQuestion(questionTypes['capital-of'], italy, p, 4, createRng(`ne${s}`));
+      expect(q.optionIds).not.toContain('ZZZ');
+    }
+  });
   test('same seed gives the same question; different seeds vary the option order', () => {
     const gen = (s: string) =>
       generateQuestion(questionTypes['capital-of'], getCountry('DEU'), pool, 4, createRng(s));

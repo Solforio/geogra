@@ -190,3 +190,21 @@ button[aria-pressed='true'] {
   width: 3rem;
   vertical-align: middle;
 }
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+.topbar .lang {
+  margin-left: auto;
+}
+.topbar .lang button {
+  min-height: 2.25rem;
+  padding: 0.3rem 0.7rem;
+}
+.home-link {
+  margin-bottom: 0;
+}
