@@ -14,7 +14,8 @@
   import { getCountry } from '../data';
   import { countryName } from '../i18n';
   import { localeState, t } from '../i18n/locale.svelte';
-  import { listSessions } from '../storage/history';
+  import { exportHistory, MAX_IMPORT_BYTES, parseImport } from '../core/stats/codec';
+  import { clearHistory, listSessions, saveMany } from '../storage/history';
   import CountryCard from './CountryCard.svelte';
   import { historyState } from './state.svelte';
 
@@ -35,6 +36,8 @@
   let storageOk = $state(true);
   let loaded = $state(false);
   let headingEl: HTMLElement | undefined = $state();
+  let message = $state('');
+  let confirmingClear = $state(false);
   let cardId = $state<string | null>(null);
   let opener: HTMLElement | null = null;
 
@@ -106,6 +109,57 @@
     void load();
   });
   onMount(() => headingEl?.focus());
+
+  function exportFile() {
+    const text = exportHistory(sessions, Date.now());
+    const url = URL.createObjectURL(new Blob([text], { type: 'application/json' }));
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = `geogra-history-${new Date().toISOString().slice(0, 10)}.json`;
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(url), 0);
+  }
+
+  async function importFile(e: Event) {
+    const input = e.currentTarget as HTMLInputElement;
+    const file = input.files?.[0];
+    input.value = ''; // the same file can be chosen again
+    if (!file) return;
+    if (file.size > MAX_IMPORT_BYTES) {
+      message = t('stats.importError.too-large');
+      return;
+    }
+    let text: string;
+    try {
+      text = await file.text();
+    } catch {
+      message = t('stats.importError.read');
+      return;
+    }
+    const parsed = parseImport(text);
+    if (!parsed.ok) {
+      message = t(`stats.importError.${parsed.reason}`);
+      return;
+    }
+    const saved = await saveMany(parsed.sessions);
+    if (!saved.ok) {
+      message = t('stats.importError.storage');
+      return;
+    }
+    message = t('stats.importDone', {
+      added: saved.added,
+      skipped: parsed.skipped + (parsed.sessions.length - saved.added),
+    });
+    historyState.revision++;
+  }
+
+  async function clearAll() {
+    confirmingClear = false;
+    if (await clearHistory()) {
+      message = t('stats.cleared');
+      historyState.revision++;
+    } else message = t('stats.importError.storage');
+  }
 
   function openCard(id: string, e: MouseEvent) {
     opener = e.currentTarget as HTMLElement;
@@ -212,6 +266,35 @@
       {/each}
     </ul>
   {/if}
+
+  {#if loaded && storageOk}
+    <h3>{t('stats.data')}</h3>
+    <div class="data-actions">
+      <button type="button" onclick={exportFile} disabled={sessions.length === 0}>
+        {t('stats.export')}
+      </button>
+      <label class="button">
+        {t('stats.import')}
+        <input type="file" accept="application/json,.json" onchange={importFile} />
+      </label>
+      {#if confirmingClear}
+        <p>{t('stats.clearWarning')}</p>
+        <button type="button" class="danger" onclick={clearAll}>{t('stats.clearConfirm')}</button>
+        <button type="button" onclick={() => (confirmingClear = false)}>
+          {t('stats.clearCancel')}
+        </button>
+      {:else}
+        <button
+          type="button"
+          onclick={() => (confirmingClear = true)}
+          disabled={sessions.length === 0}
+        >
+          {t('stats.clear')}
+        </button>
+      {/if}
+    </div>
+  {/if}
+  <p class="notice" role="status" aria-live="polite">{message}</p>
 
   {#if cardId}
     <CountryCard id={cardId} onclose={closeCard} />

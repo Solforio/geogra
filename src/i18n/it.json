@@ -159,5 +159,19 @@
   "stats.recent": "Ultimi quiz",
   "stats.suddenDeath": "A oltranza",
   "stats.noTime": "—",
-  "stats.seconds": "{s} s"
+  "stats.seconds": "{s} s",
+  "stats.data": "Dati",
+  "stats.export": "Esporta storico",
+  "stats.import": "Importa storico",
+  "stats.clear": "Cancella storico",
+  "stats.clearConfirm": "Sì, cancella tutto",
+  "stats.clearCancel": "Annulla",
+  "stats.clearWarning": "Verranno cancellati tutti i quiz salvati su questo dispositivo. Non si può annullare.",
+  "stats.importDone": "{added} aggiunti, {skipped} scartati",
+  "stats.importError.not-json": "Il file non è un JSON valido.",
+  "stats.importError.wrong-file": "Il file non è un export di GeoGra.",
+  "stats.importError.too-large": "Il file è troppo grande (massimo 5 MB).",
+  "stats.importError.storage": "Non è stato possibile salvare i dati su questo dispositivo.",
+  "stats.importError.read": "Non è stato possibile leggere il file.",
+  "stats.cleared": "Storico cancellato."
 }

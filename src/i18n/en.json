@@ -159,5 +159,19 @@
   "stats.recent": "Recent quizzes",
   "stats.suddenDeath": "Sudden death",
   "stats.noTime": "—",
-  "stats.seconds": "{s} s"
+  "stats.seconds": "{s} s",
+  "stats.data": "Data",
+  "stats.export": "Export history",
+  "stats.import": "Import history",
+  "stats.clear": "Clear history",
+  "stats.clearConfirm": "Yes, clear everything",
+  "stats.clearCancel": "Cancel",
+  "stats.clearWarning": "All quizzes saved on this device will be deleted. This cannot be undone.",
+  "stats.importDone": "{added} added, {skipped} skipped",
+  "stats.importError.not-json": "The file is not valid JSON.",
+  "stats.importError.wrong-file": "The file is not a GeoGra export.",
+  "stats.importError.too-large": "The file is too large (5 MB at most).",
+  "stats.importError.storage": "The data could not be saved on this device.",
+  "stats.importError.read": "The file could not be read.",
+  "stats.cleared": "History cleared."
 }
