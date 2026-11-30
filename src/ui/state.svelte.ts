@@ -20,15 +20,15 @@ export type QuizKind = 'capitals' | 'flags' | 'mixed';
 
 /** Bumped after every history write, so screens showing statistics can refresh. */
 export const historyState = $state({ revision: 0 });
-const recordedIds = new Set<string>();
+const recordedIds: Record<string, true> = {};
 
 /** Saves the session the moment it is finished, once; storage trouble never reaches the player. */
 function recordIfFinished(): void {
   const s = app.session;
-  if (!s || !isFinished(s) || recordedIds.has(s.id)) return;
+  if (!s || !isFinished(s) || recordedIds[s.id]) return;
   const record = toRecord(s, Date.now());
   if (!record) return;
-  recordedIds.add(s.id);
+  recordedIds[s.id] = true;
   void saveSession(record).then((ok) => {
     if (ok) historyState.revision++;
   });
