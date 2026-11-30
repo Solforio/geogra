@@ -79,6 +79,17 @@ describe('tallies', () => {
   });
 });
 
+describe('hostile keys', () => {
+  test('a prototype-like subject id never touches Object.prototype', () => {
+    const polluted = [rec('p', 1, [a('__proto__', false), a('constructor', false)])];
+    byCountry(polluted);
+    byContinent(polluted, () => '__proto__');
+    mostMissed(polluted, 10, 1);
+    expect(({} as Record<string, unknown>).attempts).toBeUndefined();
+    expect(Object.keys(byCountry(polluted)).sort()).toEqual(['__proto__', 'constructor']);
+  });
+});
+
 describe('trend', () => {
   test('is chronological with accuracy per session', () => {
     expect(trend(records)).toEqual([

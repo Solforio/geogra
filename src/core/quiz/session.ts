@@ -10,6 +10,8 @@ export interface AnswerRecord {
   correct: boolean;
   ms: number;
   timedOut: boolean;
+  /** Filled in when the total timer ended the quiz: the player never saw this question. */
+  unseen?: boolean;
 }
 
 export interface QuizSession {
@@ -89,6 +91,7 @@ export function expireTotal(s: QuizSession): QuizSession {
     correct: false,
     ms: 0,
     timedOut: true,
+    unseen: true,
   }));
   return { ...s, answers: [...s.answers, ...rest] };
 }

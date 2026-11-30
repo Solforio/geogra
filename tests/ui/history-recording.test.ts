@@ -59,13 +59,13 @@ describe('recording finished sessions', () => {
     expect(historyState.revision).toBe(1);
   });
 
-  test('an expired total timer records the timed-out answers', async () => {
+  test('an expired total timer records only the answers given', async () => {
     const qs = start();
     answer(qs[0].correctId, 500, qs[0].id);
     expire();
     await vi.waitFor(async () => expect(await stored()).toHaveLength(1));
     const [r] = await stored();
-    expect(r.answers.map((a) => a.timedOut)).toEqual([false, true, true]);
+    expect(r.answers.map((a) => a.timedOut)).toEqual([false]);
   });
 
   test('sudden death ends the quiz and is recorded', async () => {

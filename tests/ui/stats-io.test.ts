@@ -159,4 +159,28 @@ describe('clear', () => {
     expect(screen.getByRole('button', { name: 'Cancella storico' })).toBeTruthy();
     expect((await listSessions()).sessions).toHaveLength(1);
   });
+
+  test('focus moves to Cancel when asking to confirm and back to Clear when cancelled', async () => {
+    await saveMany([rec('a', 1_000_000)]);
+    await open();
+    await fireEvent.click(await screen.findByRole('button', { name: 'Cancella storico' }));
+    await waitFor(() =>
+      expect(document.activeElement).toBe(screen.getByRole('button', { name: 'Annulla' })),
+    );
+    expect(screen.getByRole('alert').textContent).toContain('Non si può annullare');
+    await fireEvent.click(screen.getByRole('button', { name: 'Annulla' }));
+    await waitFor(() =>
+      expect(document.activeElement).toBe(screen.getByRole('button', { name: 'Cancella storico' })),
+    );
+  });
+
+  test('after clearing, focus goes to the heading instead of being lost', async () => {
+    await saveMany([rec('a', 1_000_000)]);
+    await open();
+    await fireEvent.click(await screen.findByRole('button', { name: 'Cancella storico' }));
+    await fireEvent.click(screen.getByRole('button', { name: 'Sì, cancella tutto' }));
+    await waitFor(() =>
+      expect(document.activeElement).toBe(screen.getByRole('heading', { name: 'Statistiche' })),
+    );
+  });
 });

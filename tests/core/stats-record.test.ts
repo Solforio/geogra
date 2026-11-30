@@ -61,9 +61,14 @@ describe('toRecord', () => {
       },
     ]);
   });
-  test('records timed-out answers of an expired total timer', () => {
-    const r = toRecord(expireTotal(make().session), 9000)!;
-    expect(r.answers).toHaveLength(3);
-    expect(r.answers.every((a) => a.timedOut && !a.correct)).toBe(true);
+  test('questions the player never saw (total timer expired) are not recorded', () => {
+    const { session, questions } = make();
+    const answered = submitAnswer(session, questions[0].correctId, 800, questions[0].id);
+    const r = toRecord(expireTotal(answered), 9000)!;
+    expect(r.answers).toHaveLength(1);
+    expect(r.answers[0].correct).toBe(true);
+  });
+  test('nothing is recorded when the timer expired before any answer', () => {
+    expect(toRecord(expireTotal(make().session), 9000)).toBeNull();
   });
 });

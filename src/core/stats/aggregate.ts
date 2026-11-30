@@ -29,7 +29,8 @@ function tallyBy(
   records: SessionRecord[],
   key: (a: AnswerSummary) => string | undefined,
 ): Record<string, Tally> {
-  const out: Record<string, Tally> = {};
+  // No prototype: an id like "__proto__" must be an ordinary key, never Object.prototype.
+  const out: Record<string, Tally> = Object.create(null);
   for (const r of records) {
     for (const a of r.answers) {
       const k = key(a);

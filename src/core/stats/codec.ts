@@ -9,6 +9,12 @@ const MODES: readonly string[] = ['mcq', 'typed', 'boolean', 'map'] satisfies An
 const isObject = (x: unknown): x is Record<string, unknown> =>
   typeof x === 'object' && x !== null && !Array.isArray(x);
 const isTime = (x: unknown): x is number => typeof x === 'number' && Number.isFinite(x) && x >= 0;
+/** A moment that `new Date()` can represent (anything else would throw when shown). */
+const isStamp = (x: unknown): x is number =>
+  typeof x === 'number' && Number.isInteger(x) && x >= 0 && x <= 8.64e15;
+/** Country ids are short upper-case codes; this also keeps `__proto__` and friends out of the tallies. */
+const isCountryId = (x: unknown): x is string =>
+  typeof x === 'string' && /^[A-Z0-9-]{2,8}$/.test(x);
 const isText = (x: unknown): x is string => typeof x === 'string' && x.length > 0;
 
 function readAnswer(raw: unknown): AnswerSummary | null {
@@ -16,7 +22,7 @@ function readAnswer(raw: unknown): AnswerSummary | null {
   const { typeId, mode, subjectId, correct, ms, timedOut } = raw;
   if (!isText(typeId) || !Object.hasOwn(questionTypes, typeId)) return null;
   if (!isText(mode) || !MODES.includes(mode)) return null;
-  if (!isText(subjectId) || typeof correct !== 'boolean' || typeof timedOut !== 'boolean')
+  if (!isCountryId(subjectId) || typeof correct !== 'boolean' || typeof timedOut !== 'boolean')
     return null;
   if (!isTime(ms)) return null;
   return { typeId, mode, subjectId, correct, ms, timedOut } as AnswerSummary;
@@ -25,7 +31,8 @@ function readAnswer(raw: unknown): AnswerSummary | null {
 function readV1(raw: Record<string, unknown>): SessionRecord | null {
   const { id, startedAt, finishedAt, seed, datasetVersion, suddenDeath, answers } = raw;
   if (!isText(id) || typeof seed !== 'string' || typeof datasetVersion !== 'string') return null;
-  if (!isTime(startedAt) || !isTime(finishedAt) || typeof suddenDeath !== 'boolean') return null;
+  if (!isStamp(startedAt) || !isStamp(finishedAt) || startedAt > finishedAt) return null;
+  if (typeof suddenDeath !== 'boolean') return null;
   if (!Array.isArray(answers) || answers.length === 0 || answers.length > MAX_ANSWERS) return null;
   const read = answers.map(readAnswer);
   if (read.some((a) => a === null)) return null;

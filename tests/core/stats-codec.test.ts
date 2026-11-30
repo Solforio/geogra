@@ -66,6 +66,22 @@ describe('migrateRecord', () => {
       expect(migrateRecord({ ...good(), answers: [bad] })).toBeNull();
     }
   });
+  test('rejects timestamps outside the valid Date range or out of order', () => {
+    for (const bad of [
+      { finishedAt: 1e20 },
+      { startedAt: 8.64e15 + 1 },
+      { startedAt: 3000, finishedAt: 2000 },
+      { finishedAt: 2000.5 },
+    ]) {
+      expect(migrateRecord({ ...good(), ...bad })).toBeNull();
+    }
+  });
+  test('rejects ids that could collide with object prototype keys', () => {
+    for (const subjectId of ['__proto__', 'constructor', 'toString', 'ita', 'A'.repeat(20)]) {
+      const base = good().answers[0];
+      expect(migrateRecord({ ...good(), answers: [{ ...base, subjectId }] })).toBeNull();
+    }
+  });
   test('unknown or newer schema versions are skipped', () => {
     expect(migrateRecord({ ...good(), schemaVersion: 2 })).toBeNull();
     expect(migrateRecord({ ...good(), schemaVersion: undefined })).toBeNull();

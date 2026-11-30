@@ -542,8 +542,8 @@ dialog.card dd {
   outline-offset: 2px;
 }
 .stats .danger {
-  border-color: #c0392b;
-  color: #c0392b;
+  border-color: var(--bad);
+  color: var(--bad);
 }
 .stats .totals {
   font-weight: 600;

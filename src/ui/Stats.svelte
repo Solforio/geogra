@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { onMount } from 'svelte';
+  import { onMount, tick } from 'svelte';
   import {
     accuracy,
     avgMs,
@@ -38,6 +38,8 @@
   let headingEl: HTMLElement | undefined = $state();
   let message = $state('');
   let confirmingClear = $state(false);
+  let clearEl: HTMLButtonElement | undefined = $state();
+  let cancelEl: HTMLButtonElement | undefined = $state();
   let cardId = $state<string | null>(null);
   let opener: HTMLElement | null = null;
 
@@ -153,12 +155,25 @@
     historyState.revision++;
   }
 
+  // The focused button disappears at every step, so focus is moved on purpose (keyboard and screen-reader users).
+  async function askClear() {
+    confirmingClear = true;
+    await tick();
+    cancelEl?.focus();
+  }
+  async function cancelClear() {
+    confirmingClear = false;
+    await tick();
+    clearEl?.focus();
+  }
   async function clearAll() {
     confirmingClear = false;
     if (await clearHistory()) {
       message = t('stats.cleared');
       historyState.revision++;
     } else message = t('stats.importError.storage');
+    await tick();
+    headingEl?.focus();
   }
 
   function openCard(id: string, e: MouseEvent) {
@@ -278,15 +293,16 @@
         <input type="file" accept="application/json,.json" onchange={importFile} />
       </label>
       {#if confirmingClear}
-        <p>{t('stats.clearWarning')}</p>
+        <p role="alert">{t('stats.clearWarning')}</p>
         <button type="button" class="danger" onclick={clearAll}>{t('stats.clearConfirm')}</button>
-        <button type="button" onclick={() => (confirmingClear = false)}>
+        <button type="button" bind:this={cancelEl} onclick={cancelClear}>
           {t('stats.clearCancel')}
         </button>
       {:else}
         <button
           type="button"
-          onclick={() => (confirmingClear = true)}
+          bind:this={clearEl}
+          onclick={askClear}
           disabled={sessions.length === 0}
         >
           {t('stats.clear')}
