@@ -9,7 +9,8 @@ import {
   submitTimeout,
   type QuizSession,
 } from '../core/quiz/session';
-import type { Question, QuestionTypeId } from '../core/questions/types';
+import { catalogSettings, getCatalogEntry } from '../core/catalog';
+import type { Question } from '../core/questions/types';
 import { defaultSettings, normalizeSettings, type QuizSettings } from '../core/quiz/settings';
 import { toRecord } from '../core/stats/record';
 import { saveSession } from '../storage/history';
@@ -41,12 +42,6 @@ export const settingsState = $state<{ current: QuizSettings }>({
   current: structuredClone(defaultSettings),
 });
 
-const TYPES: Record<QuizKind, QuestionTypeId[]> = {
-  capitals: ['capital-of', 'country-of-capital'],
-  flags: ['flag-to-country', 'country-to-flag'],
-  mixed: ['capital-of', 'country-of-capital', 'flag-to-country', 'country-to-flag'],
-};
-
 function randomSeed(): string {
   return Array.from(crypto.getRandomValues(new Uint32Array(2)), (n) => n.toString(36)).join('');
 }
@@ -62,8 +57,20 @@ export function startQuizWith(settings: QuizSettings, seed: string = randomSeed(
   return true;
 }
 
+/** Starts a catalog quiz with the chosen round size and answer mode; false when it cannot be built. */
+export function startCatalogQuiz(
+  id: string,
+  count: number | 'all',
+  modeIndex = 0,
+  seed: string = randomSeed(),
+): boolean {
+  const entry = getCatalogEntry(id);
+  if (!entry) return false;
+  return startQuizWith(catalogSettings(entry, count, modeIndex), seed);
+}
+
 export function startQuiz(kind: QuizKind, seed: string = randomSeed()): void {
-  startQuizWith({ ...structuredClone(defaultSettings), typeIds: TYPES[kind] }, seed);
+  startCatalogQuiz(kind, 10, 0, seed);
 }
 
 export function answer(given: string, ms: number, questionId: string): void {
