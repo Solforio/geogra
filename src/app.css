@@ -483,3 +483,37 @@ dialog.card dd {
   stroke-width: 1px;
   stroke-linejoin: round;
 }
+
+/* ----- statistics ----- */
+.stats table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+  font-size: 0.95rem;
+}
+.stats th,
+.stats td {
+  text-align: left;
+  padding: 0.4rem 0.5rem;
+  border-bottom: 1px solid var(--border, currentColor);
+}
+.stats td {
+  font-variant-numeric: tabular-nums;
+}
+.stats .trend {
+  width: 100%;
+  max-width: 24rem;
+  height: auto;
+  color: var(--primary);
+}
+.stats .missed,
+.stats .recent {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+.stats .note,
+.stats .notice {
+  opacity: 0.8;
+}

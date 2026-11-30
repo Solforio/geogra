@@ -19,5 +19,6 @@
       {t('home.mixed')}
     </button>
     <button type="button" onclick={() => navigate('/config')}>{t('home.custom')}</button>
+    <button type="button" onclick={() => navigate('/stats')}>{t('home.stats')}</button>
   </div>
 </section>

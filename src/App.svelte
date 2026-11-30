@@ -5,6 +5,7 @@
   import Home from './ui/Home.svelte';
   import LanguageSwitch from './ui/LanguageSwitch.svelte';
   import Quiz from './ui/Quiz.svelte';
+  import Stats from './ui/Stats.svelte';
   import { navigate, router } from './ui/router.svelte';
   import { app } from './ui/state.svelte';
   import Summary from './ui/Summary.svelte';
@@ -33,6 +34,8 @@
 
   {#if router.path === '/config'}
     <Config />
+  {:else if router.path === '/stats'}
+    <Stats />
   {:else if router.path === '/quiz' && app.session}
     <Quiz />
   {:else if router.path === '/summary' && app.session && isFinished(app.session)}

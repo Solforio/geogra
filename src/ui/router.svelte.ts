@@ -1,8 +1,8 @@
-export type Path = '/' | '/config' | '/quiz' | '/summary';
+export type Path = '/' | '/config' | '/quiz' | '/summary' | '/stats';
 
 function parse(): Path {
   const h = typeof location === 'undefined' ? '' : location.hash.replace(/^#/, '');
-  return h === '/config' || h === '/quiz' || h === '/summary' ? h : '/';
+  return h === '/config' || h === '/quiz' || h === '/summary' || h === '/stats' ? h : '/';
 }
 
 /** Hash-based router state: GitHub Pages cannot serve deep links, so routes live after the #. */
