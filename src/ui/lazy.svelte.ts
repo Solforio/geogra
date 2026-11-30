@@ -7,7 +7,7 @@ export interface LazyScreen {
   load(): Promise<void>;
 }
 
-/** Loads a screen's code on demand; a failed load (offline, stale deploy) can be retried. */
+/** Loads a screen's code on demand. A failed load can be retried (brief offline); a stale deploy needs a full reload, which LazyRoute offers. */
 export function lazyScreen(loader: () => Promise<{ default: Component }>): LazyScreen {
   let component = $state.raw<Component | null>(null);
   let failed = $state(false);

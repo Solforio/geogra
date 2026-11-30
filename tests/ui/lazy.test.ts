@@ -5,6 +5,7 @@ import { afterEach, describe, expect, test, vi } from 'vitest';
 import { setLocale } from '../../src/i18n/locale.svelte';
 import { lazyScreen } from '../../src/ui/lazy.svelte';
 import LazyRoute from '../../src/ui/LazyRoute.svelte';
+import HeadingScreen from './HeadingScreen.svelte';
 import Marker from './Marker.svelte';
 
 const Fake = (() => {}) as never;
@@ -57,5 +58,37 @@ describe('LazyRoute', () => {
     expect(await screen.findByText('loaded-marker')).toBeTruthy();
     await tick();
     expect(screen.queryByRole('alert')).toBeNull();
+  });
+});
+
+describe('LazyRoute focus and reload', () => {
+  test('after a lazy screen loads, focus moves to its heading', async () => {
+    setLocale('en');
+    const s = lazyScreen(() => Promise.resolve({ default: HeadingScreen }));
+    render(LazyRoute, { screen: s });
+    const h = await screen.findByRole('heading', { name: 'screen heading' });
+    await tick();
+    expect(document.activeElement).toBe(h);
+  });
+
+  test('focus already inside the screen is left alone', async () => {
+    setLocale('en');
+    const s = lazyScreen(() => Promise.resolve({ default: HeadingScreen }));
+    await s.load();
+    render(LazyRoute, { screen: s });
+    const b = screen.getByRole('button', { name: 'inner' });
+    b.focus();
+    await tick();
+    expect(document.activeElement).toBe(b);
+  });
+
+  test('the failure box offers a full reload (stale deploys cannot be retried)', async () => {
+    setLocale('en');
+    const reload = vi.fn();
+    const s = lazyScreen(() => Promise.reject(new Error('404')));
+    render(LazyRoute, { screen: s, reload });
+    await screen.findByRole('alert');
+    await fireEvent.click(screen.getByRole('button', { name: 'Reload page' }));
+    expect(reload).toHaveBeenCalledOnce();
   });
 });

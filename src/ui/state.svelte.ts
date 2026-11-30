@@ -137,6 +137,20 @@ export function retryMap(): Promise<void> {
   return ensureMap();
 }
 
+const armedIds: Record<string, true> = {};
+
+/**
+ * Called when the Quiz screen first appears for a session: everything since the session was
+ * created (lazy chunk load, Retry) was waiting, not playing, so the clocks start now.
+ * Coming back to an unfinished quiz later does not reset them.
+ */
+export function armClock(): void {
+  const s = app.session;
+  if (!s || armedIds[s.id] || s.answers.length > 0) return;
+  armedIds[s.id] = true;
+  delayClock(Date.now() - s.questionStartedAt);
+}
+
 /** The player waited `ms` for the map: neither timer may run during that time. */
 export function delayClock(ms: number): void {
   if (app.session) app.session = shiftSessionClock(app.session, ms);

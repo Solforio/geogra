@@ -179,6 +179,7 @@
   "lazy.loading": "Loading…",
   "lazy.failed": "This screen could not be loaded. Check your connection and try again.",
   "lazy.retry": "Retry",
+  "lazy.reload": "Reload page",
   "catalog.capitals.title": "Capitals",
   "catalog.capitals.desc": "Name the capital of a country, or the country of a capital.",
   "catalog.flags.title": "Flags",

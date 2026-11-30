@@ -179,6 +179,7 @@
   "lazy.loading": "Caricamento…",
   "lazy.failed": "Non riesco a caricare questa schermata. Controlla la connessione e riprova.",
   "lazy.retry": "Riprova",
+  "lazy.reload": "Ricarica la pagina",
   "catalog.capitals.title": "Capitali",
   "catalog.capitals.desc": "Indovina la capitale di un paese o il paese di una capitale.",
   "catalog.flags.title": "Bandiere",

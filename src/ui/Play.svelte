@@ -5,6 +5,7 @@
   import { getAllCountries } from '../data';
   import { t } from '../i18n/locale.svelte';
   import { navigate, router } from './router.svelte';
+  import { screens } from './screens';
   import { settingsState, startCatalogQuiz } from './state.svelte';
 
   const entry = $derived(getCatalogEntry(router.arg));
@@ -15,7 +16,11 @@
 
   const countries = filterPool(getAllCountries(), defaultFilter).length;
 
-  onMount(() => headingEl?.focus());
+  onMount(() => {
+    headingEl?.focus();
+    // Warm the quiz screen so Start does not wait for its code.
+    void screens.quiz.load();
+  });
 
   function start() {
     failed = !startCatalogQuiz(router.arg, count, modeIndex);

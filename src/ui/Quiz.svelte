@@ -17,6 +17,7 @@
     app,
     ensureMap,
     expire,
+    armClock,
     delayClock,
     questionNeedsMap,
     mapState,
@@ -50,6 +51,9 @@
   let inputEl: HTMLInputElement | undefined = $state();
 
   // Wall-clock for the timers (UI layer only; the core takes time as an argument).
+  // Time spent before this screen first appeared (its code loading, a failed load and Retry) is
+  // never charged to the first question. Runs in the script body, before any timer effect.
+  armClock();
   let now = $state(Date.now());
   $effect(() => {
     if (timerMode === 'off' || mapBlocked) return;
