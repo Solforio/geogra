@@ -22,14 +22,19 @@
   });
 </script>
 
-<main>
-  <header class="topbar">
-    {#if router.path !== '/'}
-      <a class="home-link" href="#/">{t('nav.home')}</a>
-    {/if}
-    <LanguageSwitch />
-  </header>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#/">{t('app.title')}</a>
+    <div class="topbar-nav">
+      {#if router.path !== '/'}
+        <a class="home-link" href="#/">{t('nav.home')}</a>
+      {/if}
+      <LanguageSwitch />
+    </div>
+  </div>
+</header>
 
+<main>
   {#if router.path === '/config'}
     <LazyRoute screen={screens.config} />
   {:else if router.path === '/stats'}
