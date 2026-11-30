@@ -182,7 +182,7 @@
   {:else if sessions.length === 0}
     <p>{t('stats.empty')}</p>
   {:else}
-    <p class="score">
+    <p class="totals">
       {t('stats.sessions', { n: total.sessions })} ·
       {t('stats.overall', {
         correct: total.correct,
