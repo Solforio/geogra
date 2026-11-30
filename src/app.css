@@ -218,7 +218,8 @@ button[aria-pressed='true'] {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 0.75rem;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.75rem;
 }
 .brand {
   font-family: var(--heading-font);
@@ -234,7 +235,9 @@ button[aria-pressed='true'] {
 .topbar-nav {
   display: flex;
   align-items: center;
-  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.5rem 1rem;
   margin-left: auto;
 }
 .topbar button {
