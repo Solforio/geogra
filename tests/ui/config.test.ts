@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-import { cleanup, fireEvent, render, screen, within } from '@testing-library/svelte';
+import { cleanup, waitFor, fireEvent, render, screen, within } from '@testing-library/svelte';
 import { tick } from 'svelte';
 import { afterEach, beforeEach, describe, expect, test, vi } from 'vitest';
 import App from '../../src/App.svelte';
@@ -38,10 +38,10 @@ afterEach(() => {
 });
 
 describe('navigation', () => {
-  test('Home has a custom quiz button that opens the config screen', async () => {
+  test('Home has a custom quiz link that opens the config screen', async () => {
     render(App);
-    await fireEvent.click(screen.getByRole('button', { name: 'Quiz personalizzato' }));
-    expect(location.hash).toBe('#/config');
+    await fireEvent.click(screen.getByRole('link', { name: 'Quiz personalizzato' }));
+    await waitFor(() => expect(location.hash).toBe('#/config'));
     expect(screen.getByRole('heading', { name: 'Quiz personalizzato' })).toBeTruthy();
   });
   test('#/config is reachable by deep link', async () => {

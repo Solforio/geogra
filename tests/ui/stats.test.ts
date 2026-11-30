@@ -75,10 +75,10 @@ const open = async () => {
 };
 
 describe('statistics screen', () => {
-  test('Home has a Statistics button that opens the screen', async () => {
+  test('Home has a Statistics link that opens the screen', async () => {
     render(App);
-    await fireEvent.click(screen.getByRole('button', { name: 'Statistiche' }));
-    expect(location.hash).toBe('#/stats');
+    await fireEvent.click(screen.getByRole('link', { name: 'Statistiche' }));
+    await waitFor(() => expect(location.hash).toBe('#/stats'));
     expect(await screen.findByRole('heading', { name: 'Statistiche' })).toBeTruthy();
   });
 

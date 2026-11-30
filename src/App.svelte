@@ -35,7 +35,7 @@
   </div>
 </header>
 
-<main>
+<main class:wide={router.path === '/'}>
   {#if router.path === '/config'}
     <LazyRoute screen={screens.config} />
   {:else if router.path === '/play'}

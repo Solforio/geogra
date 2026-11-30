@@ -139,6 +139,8 @@
   "preset.worldShapes": "World shapes",
   "summary.shapeAlt": "Shape of the question",
   "home.stats": "Statistics",
+  "home.quizzes": "Quizzes",
+  "home.yourWay": "Your way",
   "stats.title": "Statistics",
   "stats.private": "Your data stays on this device: no account, nothing is sent over the network.",
   "stats.empty": "No finished quizzes yet. Finish a quiz and your results will show up here.",

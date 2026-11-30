@@ -29,22 +29,23 @@ const optionButton = (container: HTMLElement, id: string) =>
 const status = () => screen.getByRole('status');
 
 describe('home', () => {
-  test('shows three start buttons and switches language', async () => {
+  test('shows the quiz cards and switches language', async () => {
     render(App);
-    expect(screen.getByRole('button', { name: 'Capitali' })).toBeTruthy();
-    expect(screen.getByRole('button', { name: 'Bandiere' })).toBeTruthy();
-    expect(screen.getByRole('button', { name: 'Misto' })).toBeTruthy();
+    expect(screen.getByRole('link', { name: 'Capitali' })).toBeTruthy();
+    expect(screen.getByRole('link', { name: 'Bandiere' })).toBeTruthy();
+    expect(screen.getByRole('link', { name: 'Misto' })).toBeTruthy();
     expect(screen.getByText('Impara la geografia con i quiz')).toBeTruthy();
     await fireEvent.click(screen.getByRole('button', { name: 'English' }));
     expect(screen.getByText('Learn geography with quizzes')).toBeTruthy();
-    expect(screen.getByRole('button', { name: 'Capitals' })).toBeTruthy();
+    expect(screen.getByRole('link', { name: 'Capitals' })).toBeTruthy();
   });
 });
 
 describe('quiz flow', () => {
   test('plays a capitals quiz with feedback, summary and play again', async () => {
     const { container } = render(App);
-    await fireEvent.click(screen.getByRole('button', { name: 'Capitali' }));
+    await fireEvent.click(screen.getByRole('link', { name: 'Capitali' }));
+    await fireEvent.click(await screen.findByRole('button', { name: 'Inizia' }));
     expect(screen.getByText('Domanda 1 di 10')).toBeTruthy();
     expect(container.querySelectorAll('[data-option-id]')).toHaveLength(4);
 
@@ -71,7 +72,7 @@ describe('quiz flow', () => {
     expect(screen.getByText('9 su 10')).toBeTruthy();
     expect(container.querySelectorAll('[data-mistake]')).toHaveLength(1);
     await fireEvent.click(screen.getByRole('button', { name: 'Gioca ancora' }));
-    expect(screen.getByRole('button', { name: 'Capitali' })).toBeTruthy();
+    expect(screen.getByRole('link', { name: 'Capitali' })).toBeTruthy();
     expect(app.session).toBeNull();
   });
 
@@ -134,7 +135,7 @@ describe('routing guards', () => {
     render(App);
     await goTo(hash);
     await waitFor(() => expect(location.hash).toBe('#/'));
-    expect(screen.getByRole('button', { name: 'Capitali' })).toBeTruthy();
+    expect(screen.getByRole('link', { name: 'Capitali' })).toBeTruthy();
   });
   test('guard redirects replace history instead of pushing (no back-button trap)', async () => {
     render(App);
@@ -159,6 +160,6 @@ describe('routing guards', () => {
   test('unknown hash shows home', async () => {
     render(App);
     await goTo('#/nonsense');
-    expect(screen.getByRole('button', { name: 'Capitali' })).toBeTruthy();
+    expect(screen.getByRole('link', { name: 'Capitali' })).toBeTruthy();
   });
 });
