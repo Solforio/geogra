@@ -604,3 +604,41 @@ dialog.card dd {
 .stats .totals {
   font-weight: 600;
 }
+
+.play .field {
+  margin: 1.25rem 0;
+}
+.field-label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+.toggles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.toggles button {
+  text-align: center;
+  min-width: 3.5rem;
+}
+.chips {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0 0 1rem;
+  padding: 0;
+}
+.chip {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 99px;
+  color: var(--muted);
+  font-size: 0.85rem;
+  padding: 0.15rem 0.7rem;
+}
+.error {
+  color: var(--bad);
+  font-weight: 600;
+}

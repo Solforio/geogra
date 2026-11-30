@@ -4,6 +4,7 @@
   import Home from './ui/Home.svelte';
   import LanguageSwitch from './ui/LanguageSwitch.svelte';
   import LazyRoute from './ui/LazyRoute.svelte';
+  import Play from './ui/Play.svelte';
   import { navigate, router } from './ui/router.svelte';
   import { screens } from './ui/screens';
   import { app } from './ui/state.svelte';
@@ -37,6 +38,8 @@
 <main>
   {#if router.path === '/config'}
     <LazyRoute screen={screens.config} />
+  {:else if router.path === '/play'}
+    <Play />
   {:else if router.path === '/stats'}
     <LazyRoute screen={screens.stats} />
   {:else if router.path === '/quiz' && app.session}
