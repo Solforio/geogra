@@ -13,6 +13,8 @@ export interface AnswerRecord {
 }
 
 export interface QuizSession {
+  /** Immutable: `delayClock` moves startedAt, never this. Used to record and de-duplicate history. */
+  id: string;
   config: QuizConfig;
   questions: Question[];
   answers: AnswerRecord[];
@@ -24,6 +26,7 @@ export interface QuizSession {
 
 export function createSession(config: QuizConfig, questions: Question[], now: number): QuizSession {
   return {
+    id: `${now.toString(36)}-${config.seed}`,
     config,
     questions,
     answers: [],
