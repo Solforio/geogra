@@ -1,14 +1,12 @@
 <script lang="ts">
   import { isFinished } from './core/quiz/session';
   import { t } from './i18n/locale.svelte';
-  import Config from './ui/Config.svelte';
   import Home from './ui/Home.svelte';
   import LanguageSwitch from './ui/LanguageSwitch.svelte';
-  import Quiz from './ui/Quiz.svelte';
-  import Stats from './ui/Stats.svelte';
+  import LazyRoute from './ui/LazyRoute.svelte';
   import { navigate, router } from './ui/router.svelte';
+  import { screens } from './ui/screens';
   import { app } from './ui/state.svelte';
-  import Summary from './ui/Summary.svelte';
 
   $effect(() => {
     document.title = t('app.documentTitle');
@@ -33,13 +31,13 @@
   </header>
 
   {#if router.path === '/config'}
-    <Config />
+    <LazyRoute screen={screens.config} />
   {:else if router.path === '/stats'}
-    <Stats />
+    <LazyRoute screen={screens.stats} />
   {:else if router.path === '/quiz' && app.session}
-    <Quiz />
+    <LazyRoute screen={screens.quiz} />
   {:else if router.path === '/summary' && app.session && isFinished(app.session)}
-    <Summary />
+    <LazyRoute screen={screens.summary} />
   {:else}
     <Home />
   {/if}

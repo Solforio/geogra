@@ -173,5 +173,8 @@
   "stats.importError.too-large": "The file is too large (5 MB at most).",
   "stats.importError.storage": "The data could not be saved on this device.",
   "stats.importError.read": "The file could not be read.",
-  "stats.cleared": "History cleared."
+  "stats.cleared": "History cleared.",
+  "lazy.loading": "Loading…",
+  "lazy.failed": "This screen could not be loaded. Check your connection and try again.",
+  "lazy.retry": "Retry"
 }

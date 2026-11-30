@@ -12,6 +12,7 @@
     "preview": "vite preview",
     "build:pages": "cross-env BASE_PATH=/geogra/ vite build",
     "preview:pages": "cross-env BASE_PATH=/geogra/ vite preview",
+    "size": "node scripts/bundle-size.mjs",
     "lint": "eslint . && svelte-check --tsconfig ./tsconfig.json",
     "format": "prettier --write .",
     "test": "vitest run",

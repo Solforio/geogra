@@ -173,5 +173,8 @@
   "stats.importError.too-large": "Il file è troppo grande (massimo 5 MB).",
   "stats.importError.storage": "Non è stato possibile salvare i dati su questo dispositivo.",
   "stats.importError.read": "Non è stato possibile leggere il file.",
-  "stats.cleared": "Storico cancellato."
+  "stats.cleared": "Storico cancellato.",
+  "lazy.loading": "Caricamento…",
+  "lazy.failed": "Non riesco a caricare questa schermata. Controlla la connessione e riprova.",
+  "lazy.retry": "Riprova"
 }
