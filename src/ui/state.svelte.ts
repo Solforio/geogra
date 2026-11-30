@@ -2,6 +2,7 @@ import { buildQuiz, type QuizConfig } from '../core/quiz/engine';
 import {
   createSession,
   expireTotal,
+  isFinished,
   delayClock as shiftSessionClock,
   startQuestion,
   submitAnswer,
@@ -10,10 +11,28 @@ import {
 } from '../core/quiz/session';
 import type { Question, QuestionTypeId } from '../core/questions/types';
 import { defaultSettings, normalizeSettings, type QuizSettings } from '../core/quiz/settings';
+import { toRecord } from '../core/stats/record';
+import { saveSession } from '../storage/history';
 import { loadWorldMap, type WorldMap } from '../map/world';
 import { navigate } from './router.svelte';
 
 export type QuizKind = 'capitals' | 'flags' | 'mixed';
+
+/** Bumped after every history write, so screens showing statistics can refresh. */
+export const historyState = $state({ revision: 0 });
+const recordedIds = new Set<string>();
+
+/** Saves the session the moment it is finished, once; storage trouble never reaches the player. */
+function recordIfFinished(): void {
+  const s = app.session;
+  if (!s || !isFinished(s) || recordedIds.has(s.id)) return;
+  const record = toRecord(s, Date.now());
+  if (!record) return;
+  recordedIds.add(s.id);
+  void saveSession(record).then((ok) => {
+    if (ok) historyState.revision++;
+  });
+}
 
 export const app = $state<{ session: QuizSession | null }>({ session: null });
 
@@ -48,17 +67,26 @@ export function startQuiz(kind: QuizKind, seed: string = randomSeed()): void {
 }
 
 export function answer(given: string, ms: number, questionId: string): void {
-  if (app.session) app.session = submitAnswer(app.session, given, ms, questionId);
+  if (app.session) {
+    app.session = submitAnswer(app.session, given, ms, questionId);
+    recordIfFinished();
+  }
 }
 
 /** Per-question time ran out for `questionId` (ignored if it is no longer the current question). */
 export function timeoutCurrent(questionId: string): void {
-  if (app.session) app.session = submitTimeout(app.session, questionId);
+  if (app.session) {
+    app.session = submitTimeout(app.session, questionId);
+    recordIfFinished();
+  }
 }
 
 /** Total time ran out: remaining questions count as wrong and the quiz finishes. */
 export function expire(): void {
-  if (app.session) app.session = expireTotal(app.session);
+  if (app.session) {
+    app.session = expireTotal(app.session);
+    recordIfFinished();
+  }
 }
 
 /** The player moved to the next question: restart the per-question clock. */
